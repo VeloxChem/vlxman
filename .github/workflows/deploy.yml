@@ -38,7 +38,7 @@ jobs:
         with:
           node-version: 22.x
       - name: Install Jupyter Book (via myst)
-        run: npm install -g jupyter-book@2.1.4
+        run: npm install -g jupyter-book@2.2.0
       - name: Show jupyter-book version
         run: jupyter-book --version
       - name: Show installed npm packages
