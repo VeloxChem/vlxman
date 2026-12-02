@@ -3,7 +3,7 @@ task: response
 @end
 
 @method settings
-xcfun: cam-b3lyp
+xcfun: cam-b3lyp-100
 basis: def2-svp
 @end
 

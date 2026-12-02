@@ -25,6 +25,7 @@ molecule = vlx.Molecule.read_xyz_string(pna_xyz_string)
 basis = vlx.MolecularBasis.read(molecule, 'def2-svp')
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.filename = 'pna-GS-dipole'
 scf_drv.xcfun = "b3lyp"
 scf_results = scf_drv.compute(molecule, basis)

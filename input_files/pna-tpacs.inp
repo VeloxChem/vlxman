@@ -9,7 +9,7 @@ basis: def2-svpd
 
 @response
 property: tpa
-frequencies: 0.3-0.5 (0.1)
+frequencies: 0.05-0.1075 (0.0025)
 @end
 
 
@@ -34,4 +34,3 @@ H   -1.9154   -2.1557   -0.0006
 H   -3.9970    0.8755   -0.0016   
 H   -3.9970   -0.8756   -0.0019   
 @end
-

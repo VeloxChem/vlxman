@@ -22,11 +22,13 @@ molecule = vlx.Molecule.read_xyz_string(xyz)
 basis = vlx.MolecularBasis.read(molecule, 'def2-svp')
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.xcfun = 'cam-b3lyp'
 scf_drv.filename = 'alanine-ecd'
 results = scf_drv.compute(molecule, basis)
 
 rsp_drv = vlx.lreigensolver.LinearResponseEigenSolver()
+rsp_drv.print_level = 2
 rsp_drv.nstates=10
 rsp_drv.nto = True
 rsp_drv.filename = 'alanine-ecd'

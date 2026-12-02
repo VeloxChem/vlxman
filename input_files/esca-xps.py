@@ -22,6 +22,7 @@ basis = vlx.MolecularBasis.read(molecule, "def2-svp")
 
 # Ground state SCF
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.filename ='esca-xps'
 scf_drv.xcfun = "pbe"
 scf_drv.ri_coulomb = True
@@ -32,3 +33,4 @@ xps_drv = vlx.XPSDriver()
 xps_drv.filename = 'esca-xps'
 
 xps_results_c = xps_drv.compute(molecule, basis, scf_drv, element=['C','O'])
+xps_drv.print_results(xps_results_c)

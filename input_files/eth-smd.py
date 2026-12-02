@@ -14,10 +14,12 @@ Ethanol
   H     -1.8540      0.0626     -0.4252
 """
 mol = vlx.Molecule.read_xyz_string(xyz)
-basis = vlx.MolecularBasis.read(mol, '6-31g*')
+basis = vlx.MolecularBasis.read(mol, 'def2-svp')
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
+scf_drv.xcfun = "B3LYP"
 scf_drv.solvation_model = 'smd'
 scf_drv.smd_solvent = 'water'
-scf_drv.filename = 'ethanol-smd'
+scf_drv.filename = 'eth-smd'
 
 scf_results = scf_drv.compute(mol, basis)

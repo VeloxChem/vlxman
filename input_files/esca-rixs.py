@@ -23,10 +23,14 @@ basis = vlx.MolecularBasis.read(molecule, "def2-svp")
 xcfun = "cam-b3lyp"
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
+scf_drv.filename = "esca-rixs"
 scf_drv.xcfun = xcfun
 scf_results = scf_drv.compute(molecule, basis)
 
 rixs_drv = vlx.RixsDriver()
+rixs_drv.print_level = 2
+rixs_drv.filename = "esca-rixs"
 rixs_drv.nstates = 20   # number of final valence-excited states
 rixs_drv.num_core_orbitals = 8   # number of core orbitals
 rixs_drv.num_core_states = 10  # number of intermediate core-excited states

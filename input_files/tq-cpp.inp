@@ -10,7 +10,7 @@ basis: def2-svp
 @response
 property: absorption (cpp)
 ! frequency region (and resolution)
-frequencies: 0.10-0.25 (0.0025)
+frequencies: 0.10-0.2475 (0.0025)
 damping: 0.0045563  ! this is the default value
 @end
 
@@ -43,4 +43,3 @@ xyz:
  H     5.014508     1.702048    -2.682606
  H     7.461494     1.563897    -2.077711
 @end
-

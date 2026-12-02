@@ -18,9 +18,13 @@ molecule = vlx.Molecule.read_xyz_string(xyz)
 basis = vlx.MolecularBasis.read(molecule, "def2-svp")
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.xcfun = "B3LYP"
+scf_drv.dispersion = True
+scf_drv.filename = 'Sn2-ts'
 scf_results = scf_drv.compute(molecule, basis)
 
 opt_drv = vlx.OptimizationDriver(scf_drv)
+opt_drv.filename = 'Sn2-ts'
 opt_drv.transition = True
 opt_results = opt_drv.compute(molecule, basis, scf_results)

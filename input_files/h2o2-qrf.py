@@ -10,6 +10,7 @@ H   0.97628735 -0.65082652  0.57474201
 basis = vlx.MolecularBasis.read(molecule, "def2-svpd")
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.filename="h2o2-qrf"
 
 scf_drv.xcfun = "b3lyp"

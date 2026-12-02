@@ -12,11 +12,15 @@ H       -1.21655197    0.92414474    0.00000000
 basis = vlx.MolecularBasis.read(molecule, "def2-svpd")
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 
+scf_drv.filename = "eth-res"
 scf_drv.xcfun = "b3lyp"
 scf_results = scf_drv.compute(molecule, basis)
 
 crs = vlx.ComplexResponse()
+crs.print_level = 2
+crs.filename = "eth-res"
 
 # to be implemented (together with a plot function)
 #crs.property = "polarizability"

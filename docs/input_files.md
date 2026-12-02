@@ -344,7 +344,7 @@
         <a href="../input_files/pna-ES-dipole.py" download>pna-ES-dipole.py</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-        <a href="../input_files/pna-ES-dipole.inp" download>pna-ES-dipole.inp</a>
+        <!-- Python state 1 is the supported excited-state dipole; the text input is not equivalent. -->
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
         <a href="../output_files/pna-ES-dipole.out" download>pna-ES-dipole.out</a>
@@ -764,4 +764,3 @@
   </tbody>
 </table>
 </div>
-

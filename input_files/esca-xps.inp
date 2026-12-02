@@ -3,8 +3,9 @@ task: xps
 @end
 
 @method settings
-xcfun: b3lyp
+xcfun: pbe
 basis: def2-svp
+ri_coulomb: yes
 @end
 
 @xps

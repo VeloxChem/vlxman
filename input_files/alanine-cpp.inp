@@ -10,7 +10,7 @@ basis: def2-svp
 @response
 property: ecd (cpp)
 ! frequency region (and resolution)
-frequencies: 0.20-0.35 (0.0025)
+frequencies: 0.20-0.3475 (0.0025)
 damping: 0.0045563  ! this is the default value
 @end
 
@@ -32,5 +32,4 @@ H   -0.9750    1.8923   -0.7175
 H   -1.3418    1.4251    0.8055    
 H    2.4015   -0.9395   -0.0294    
 @end
-
 

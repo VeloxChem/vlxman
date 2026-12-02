@@ -4,7 +4,7 @@ task: uscf
 
 @method settings
 basis: CC-PVDZ 
-xcfun: PBE0
+xcfun: b3lyp
 @end
 
 @molecule

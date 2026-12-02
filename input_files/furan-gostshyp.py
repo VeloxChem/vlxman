@@ -16,6 +16,7 @@ H              1.631419000000        -1.463477000000        -2.711184000000
 mol = vlx.Molecule.read_xyz_string(xyz)
 basis = vlx.MolecularBasis.read(mol, 'def2-svp')
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.xcfun = 'b3lyp'
 scf_drv.pressure = 50
 scf_drv.pressure_units = 'GPa'

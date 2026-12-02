@@ -40,9 +40,11 @@ H       -7.8085678845    1.6284781442   -0.9060973811
 """
 
 molecule = vlx.Molecule.read_xyz_string(solute_xyz)
-basis = vlx.MolecularBasis.read(molecule, "def2-svp")
+basis = vlx.MolecularBasis.read(molecule, "cc-pvdz")
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
+scf_drv.filename = "hs276-pe"
 
 scf_drv.potfile = "hs276-pe.pot"
 

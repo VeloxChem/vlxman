@@ -25,6 +25,7 @@ molecule = vlx.Molecule.read_xyz_string(xyz)
 basis = vlx.MolecularBasis.read(molecule, 'def2-svp')
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.filename = 'bithio-S0-opt'
 scf_drv.xcfun = 'b3lyp'
 scf_drv.dispersion = True

@@ -11,6 +11,7 @@ molecule = vlx.Molecule.read_xyz_string(solute_xyz)
 basis = vlx.MolecularBasis.read(molecule, "def2-svp")
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 
 # requires PyFraME until we get an internal PE module
 scf_drv.potfile = "solvent.pot"

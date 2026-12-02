@@ -3,6 +3,7 @@ task: response
 @end
 
 @method settings
+xcfun: b3lyp
 basis: aug-cc-pvdz
 @end
 

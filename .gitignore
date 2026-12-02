@@ -16,3 +16,5 @@ _build/
 # MyST build outputs
 _build
 docs/test_ord.ipynb
+.example-validation-results/
+/tools/example_validation/__pycache__/

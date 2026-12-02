@@ -39,6 +39,7 @@ molecule.set_multiplicity(2)
 basis = vlx.MolecularBasis.read(molecule, '6-31+G*')
 
 scfdrv = vlx.ScfRestrictedOpenDriver()
+scfdrv.print_level = 2
 scfdrv.filename = 'tempo-roscf'
 scfdrv.xcfun = 'b3lyp'
 scf_results = scfdrv.compute(molecule, basis)

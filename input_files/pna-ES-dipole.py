@@ -22,15 +22,16 @@ H   -3.9970   -0.8756   -0.0019
 """
 
 molecule = vlx.Molecule.read_xyz_string(pna_xyz_string)
-basis = vlx.MolecularBasis.read(molecule, 'def2-svp')
+basis = vlx.MolecularBasis.read(molecule, 'def2-svpd')
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.filename = 'pna-ES-dipole'
 scf_drv.xcfun = "cam-b3lyp"
 scf_results = scf_drv.compute(molecule, basis)
 
-excmom_drv = ExcitedStateMomentDriver()
+excmom_drv = vlx.ExcitedStateMomentDriver()
 
-excmom_drv.state = 3
+excmom_drv.state = 1
 
 excmom_results = excmom_drv.compute(molecule, basis, scf_results)

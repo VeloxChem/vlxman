@@ -22,15 +22,17 @@ H   -3.9970   -0.8756   -0.0019
 """
 
 molecule = vlx.Molecule.read_xyz_string(pna_xyz_string)
-basis = vlx.MolecularBasis.read(molecule, 'def2-svp')
+basis = vlx.MolecularBasis.read(molecule, 'def2-svpd')
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.filename = 'pna-tpa'
-scf_drv.xcfun = "cam-b3lyp"
+scf_drv.xcfun = "MN15"
 scf_results = scf_drv.compute(molecule, basis)
 
 
 tpa_drv = vlx.TpaTransitionDriver()
+tpa_drv.filename = 'pna-tpa'
 
 tpa_drv.nstates = 5
 

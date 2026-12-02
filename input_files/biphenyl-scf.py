@@ -31,5 +31,6 @@ molecule = vlx.Molecule.read_xyz_string(biphenyl_xyz_string)
 basis = vlx.MolecularBasis.read(molecule, 'def2-svp')
 
 scfdrv = vlx.ScfRestrictedDriver()
+scfdrv.print_level = 2
 scfdrv.filename = 'biphenyl-scf'
 scf_results = scfdrv.compute(molecule, basis)

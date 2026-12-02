@@ -9,7 +9,7 @@ basis: def2-svp
 
 @response
 property: rixs
-photon_energy: 10.106 - 10.290 (0.004)
+photon_energy: 10.142812920480777
 nstates: 20
 num_core_orbitals: 8
 num_core_states: 10

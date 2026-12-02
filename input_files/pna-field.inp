@@ -4,7 +4,7 @@ task: scf
 
 @method settings
 basis: def2-svp
-xcfun: b3lyp
+xcfun: hf
 electric field: 0.01, 0.0, 0.0
 @end
 
@@ -29,4 +29,3 @@ H   -1.9154   -2.1557   -0.0006
 H   -3.9970    0.8755   -0.0016   
 H   -3.9970   -0.8756   -0.0019   
 @end
-

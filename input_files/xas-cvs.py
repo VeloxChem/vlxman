@@ -20,10 +20,14 @@ H             -0.514670521097         1.267150587304        -0.270103071648""")
 basis = vlx.MolecularBasis.read(molecule, "def2-svp")
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
+scf_drv.filename = "xas-cvs"
 scf_drv.xcfun = "cam-b3lyp-100"
 scf_results = scf_drv.compute(molecule, basis)
 
 rsp_drv = vlx.LinearResponseEigenSolver()
+rsp_drv.print_level = 2
+rsp_drv.filename = "xas-cvs"
 rsp_drv.core_excitation = True
 
 # To get the C K-edge,

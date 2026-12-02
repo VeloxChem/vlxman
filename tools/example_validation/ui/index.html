@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>VeloxChem Example Validation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <p class="eyebrow">VELOXCHEM · EXAMPLE VALIDATION</p>
+      <h1>Run comparison</h1>
+      <p class="subtitle">Review batches, compare builds, and spot timing or result anomalies.</p>
+    </div>
+    <label class="folder-button">
+      <input id="folder-input" type="file" webkitdirectory multiple>
+      <span>Choose results folder</span>
+    </label>
+  </header>
+
+  <main>
+    <nav class="tabs" aria-label="Workspace views">
+      <button type="button" data-tab="prepare" aria-pressed="true">Prepare run</button>
+      <button type="button" data-tab="runs" aria-pressed="false">Runs &amp; logs</button>
+      <button type="button" data-tab="compare" aria-pressed="false">Compare</button>
+      <button type="button" data-tab="reviews" aria-pressed="false">VIAMD review</button>
+      <button type="button" data-tab="publish" aria-pressed="false">Publish</button>
+      <button type="button" data-tab="batches" aria-pressed="false">Batch management</button>
+    </nav>
+    <section class="card table-card" data-panel="prepare" hidden>
+      <div class="section-heading"><div><h2>Prepare a run</h2><p class="muted">Generate commands only. Nothing is launched from this page.</p></div></div>
+      <form id="prepare-form" class="filters">
+        <label>Load current manifest.csv<input id="prepare-manifest" type="file" accept=".csv" required></label>
+        <label>Load current input_files folder<input id="prepare-inputs" type="file" webkitdirectory multiple required></label>
+        <label>Systems (select one or more)<select id="prepare-cases" multiple required size="5"></select></label>
+        <label>Build<select name="build"><option value="master">master</option><option value="conda">conda</option></select></label>
+        <label>Exact build ID / commit<input name="build_id" required></label>
+        <label>Python command prefix<input name="python_prefix" placeholder="python" required></label>
+        <label>VeloxChem command prefix<input name="vlx_prefix" placeholder="vlx" required></label>
+        <label>Input form<select name="input_form"><option value="all">Python and .inp</option><option value="python">Python</option><option value="inp">.inp</option></select></label>
+        <label>Repetitions<input name="repeat" type="number" min="1" value="1" required></label>
+        <label>OpenMP threads<input name="threads" type="number" min="1" required></label>
+        <label><input name="allow_rerun" type="checkbox">I explicitly allow reruns of matching prior inputs/builds</label>
+        <button class="secondary-button" type="submit">Prepare commands</button>
+      </form>
+      <p id="prepare-report" role="status"></p>
+      <pre id="prepare-command" hidden></pre>
+      <p class="muted">Run from the repository root in the intended environment. Load results history above to check prior attempts. Verify build ID, executable paths, available resources, input coherence and a free Beast before executing. Missing .out artifacts remain warnings. No checkpoint is reused by the runner.</p>
+    </section>
+    <section class="card table-card" data-panel="batches" hidden>
+      <div class="section-heading"><div><h2>Batch management</h2><p class="muted">Inventory of the selected results folder, not a live filesystem monitor. Reselect it to refresh.</p></div><button id="batch-inventory-export" type="button" class="secondary-button">Export inventory CSV</button></div>
+      <p class="muted">CSV metrics preserve extracted values, not complete HDF5 datasets. Missing files are not “stored safely” merely because metrics exist. Keep archived HDF5/output files until canonical publication or an independently verified backup. No deletion is available in this version.</p>
+      <div class="table-wrap"><table><thead><tr><th>Batch</th><th>Recorded attempts</th><th>CSV / metadata</th><th>Artifacts / logs present</th><th>Work files</th><th>Cleanup preview</th></tr></thead><tbody id="batch-inventory-body"></tbody></table></div>
+      <p id="batch-inventory-report" role="status">Load the complete results root above to inspect batches.</p>
+      <div class="filters"><label>Inspect batch<select id="batch-files-select"></select></label><label>Files<select id="batch-files-filter"><option value="missing">Missing expected files</option><option value="all">All expected files</option><option value="work">Work / cleanup candidates</option></select></label></div>
+      <div class="table-wrap"><table><thead><tr><th>File</th><th>Role</th><th>Presence</th><th>Bytes</th></tr></thead><tbody id="batch-files-body"></tbody></table></div>
+    </section>
+    <section class="card table-card" data-panel="publish" hidden>
+      <div class="section-heading"><div><h2>Publish to manual</h2><p class="muted">One canonical conda HDF5/output pair per system. Preview and export only; this browser never writes to the repository.</p></div></div>
+      <form id="publish-form" class="filters">
+        <label>Candidate run<select id="publish-run" required></select></label>
+        <label>Current output_files folder<input id="publish-outputs" type="file" webkitdirectory multiple required></label>
+        <label>Scientific approver<input name="approver" required></label>
+        <label>Approval / comparison notes<input name="notes" required placeholder="Compared both forms; observables checked…"></label>
+        <label><input name="approved" type="checkbox" required>I approve the scientific results, not just numerical agreement</label>
+        <button class="secondary-button" type="submit">Verify &amp; preview</button>
+        <button id="publish-export" class="secondary-button" type="button" disabled>Export publication plan</button>
+      </form>
+      <p id="publish-report" role="status">Load results above. Only explicitly conda-labelled runs are candidates; exact build IDs are retained, including future conda-release-1.0 candidates.</p>
+      <div class="table-wrap"><table><thead><tr><th>Canonical destination</th><th>Change</th><th>Source / SHA-256</th></tr></thead><tbody id="publish-body"></tbody></table></div>
+      <pre id="publish-command" hidden></pre>
+      <p class="muted">Save passed VIAMD reviews as reviews.csv in the source batch before using the helper. It rechecks frozen inputs against current inputs, selected-case coherence, reviews, metrics, source hashes and destination hashes. Legacy batches without frozen inputs are blocked. Multi-HDF5/output runs require a separate mapping and are blocked, not guessed. Existing unrelated files are never deleted. Publication provenance is stored in output_files/publication.csv; previous datasets stay in ignored validation archives, not extra manual build folders.</p>
+    </section>
+    <section id="welcome" class="welcome card">
+      <h2>Load one or more result batches</h2>
+      <p>Select the <code>.example-validation-results</code> folder. Batch CSVs and logs are read locally in your browser; no files are uploaded.</p>
+      <p class="muted">Choose the results root to load several batches, or one batch folder. Run the post-run extractor to produce <code>metrics.csv</code>, then reselect the folder to refresh. Files stay local; no calculations are launched.</p>
+    </section>
+
+    <section id="dashboard" hidden>
+      <section id="batch-list" class="batch-strip" aria-label="Loaded batches"></section>
+
+      <section class="summary-grid" aria-label="Run summary">
+        <article class="summary-card card"><span class="summary-label">Runs loaded</span><strong id="runs-count">—</strong></article>
+        <article class="summary-card card"><span class="summary-label">Batches</span><strong id="batches-count">—</strong></article>
+        <article class="summary-card card"><span class="summary-label">Failures / warnings (latest)</span><strong id="issues-count">—</strong></article>
+        <article class="summary-card card"><span class="summary-label">Timing outliers</span><strong id="outliers-count">—</strong></article>
+      </section>
+
+      <section class="card table-card" data-panel="compare">
+        <div class="section-heading"><div><h2>Paired comparison</h2><p class="muted">A → B: Python / .inp, builds, or batches. Select a system for metric details.</p></div><button id="pair-export" type="button" class="secondary-button">Export comparison</button></div>
+        <div class="filters">
+          <label>Reference A<select id="pair-a"></select></label>
+          <label>Compare B<select id="pair-b"></select></label>
+          <button id="pair-swap" type="button" class="secondary-button">Swap A / B</button>
+          <label>System<input id="pair-search" type="search" placeholder="Search systems"></label>
+          <label>Show<select id="pair-show"><option value="all">All systems</option><option value="attention">Needs attention</option><option value="differences">Numerical differences</option></select></label>
+          <label>Validate scope<select id="pair-scope"><option value="all">All metric families</option></select></label>
+          <label>Attempts<select id="pair-attempts"><option value="latest">Latest attempt per case</option><option value="same">Same attempt number</option></select></label>
+          <label>Source<select id="pair-source"><option value="hdf5" selected>HDF5 saved results</option><option value="text">Printed log sequences</option></select></label>
+        </div>
+        <details id="pair-tolerances" class="compact-note">
+          <summary>Tolerances per metric family</summary>
+          <div class="table-wrap"><table><thead><tr><th>Family</th><th>Absolute</th><th>Relative</th></tr></thead><tbody id="pair-tolerance-body"></tbody></table></div>
+          <button id="pair-tolerance-reset" type="button" class="secondary-button">Reset defaults</button>
+        </details>
+        <p id="pair-summary" role="status"></p>
+        <p id="pair-coverage" class="muted compact-note"></p>
+        <p class="muted compact-note">Exploratory thresholds per metric family: |B − A| ≤ absolute + relative × max(|A|, |B|). Phase-arbitrary values (transition moments, normal modes) are compared by magnitude and marked “sign-free”. Applied in printed units, not scientific approval. Occurrences are paired, not silently reduced to a “final” energy. Different observable names, states or units remain missing.</p>
+        <div class="table-wrap"><table><thead><tr><th>System / attempt</th><th>Review</th><th>Metrics</th><th>A time</th><th>B time</th><th>Time Δ</th><th>Run / artifact warnings</th></tr></thead><tbody id="pair-body"></tbody></table></div>
+      </section>
+
+      <section class="card filters" data-panel="runs reviews">
+        <label data-panel="runs">Runs view<select id="run-view"><option value="list">Runs &amp; logs</option><option value="timing">Timing overview</option><option value="metrics">Raw metrics</option></select></label>
+        <label>Batch<select id="batch-filter"><option value="">All batches</option></select></label>
+        <label>Build<select id="build-filter"><option value="">All builds</option></select></label>
+        <label>System<input id="case-filter" type="search" placeholder="Filter systems"></label>
+        <label>Form<select id="form-filter"><option value="">Python and .inp</option><option value="python">Python</option><option value="inp">.inp</option></select></label>
+        <label>Status<select id="status-filter"><option value="">All statuses</option></select></label>
+        <label>Attempts<select id="attempt-filter"><option value="latest" selected>Latest attempt only</option><option value="all">All attempts (history)</option></select></label>
+      </section>
+
+      <section class="card table-card" data-panel="runs" data-run-view="list">
+        <div class="section-heading">
+          <div><h2>Runs</h2><p class="muted">Select a row to inspect its saved log and output.</p></div>
+          <button id="export-button" class="secondary-button" type="button">Export visible CSV</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Batch</th><th>System</th><th>Build</th><th>Input</th><th>Status</th><th>Wall time</th><th>Comparison</th></tr>
+            </thead>
+            <tbody id="runs-body"></tbody>
+          </table>
+        </div>
+        <p id="empty-state" class="empty-state" hidden>No runs match the selected filters.</p>
+      </section>
+
+      <section class="card table-card" data-panel="runs" data-run-view="timing">
+        <div class="section-heading">
+          <div><h2>Timing comparisons</h2><p class="muted">Same system and input form, compared across builds and batches.</p></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>System</th><th>Input</th><th>Comparison</th><th>Reference</th><th>Other</th><th>Difference</th><th>Review</th></tr></thead>
+            <tbody id="comparisons-body"></tbody>
+          </table>
+        </div>
+        <p id="comparisons-empty" class="empty-state" hidden>No comparable runs found for the selected filters.</p>
+      </section>
+
+      <section class="card metrics-card" data-panel="runs" data-run-view="metrics">
+        <div class="section-heading">
+          <div><h2>Scientific metrics</h2><p class="muted">Display of extracted metrics for later scientific review.</p></div>
+        </div>
+        <div id="metrics-message" class="notice">No scientific metrics loaded yet. The current runner records timings and artifacts; it does not extract SCF energies, excited-state energies, or properties.</div>
+        <div class="table-wrap" id="metrics-wrap" hidden>
+          <table>
+            <thead><tr><th>Batch</th><th>System</th><th>Build</th><th>Form</th><th>Metric</th><th>State</th><th>Value</th><th>Units</th><th>Source</th><th>Status</th></tr></thead>
+            <tbody id="metrics-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card table-card" data-panel="reviews">
+        <div class="section-heading">
+          <div><h2>Manual VIAMD review</h2><p class="muted">Open an HDF5 manually in VIAMD, then record its review. Partner files remain independent. Numerical equivalence is not inferred.</p></div>
+          <label class="secondary-button">Import reviews CSV<input id="review-import" type="file" accept=".csv" hidden></label>
+        </div>
+        <div class="filters">
+          <label>Export batch<select id="review-batch"></select></label>
+          <button id="review-export" class="secondary-button" type="button">Export reviews</button>
+          <span id="review-save-state" role="status">No unexported changes</span>
+        </div>
+        <p class="notice">Reviews are held in this browser tab. Export each changed batch and save its download as reviews.csv inside that batch. Export is not automatic disk saving. No manual synchronization or artifact deletion occurs.</p>
+        <p id="review-error" role="alert" hidden></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Batch / system</th><th>Build / form / attempt</th><th>HDF5</th><th>VIAMD status</th><th>Reviewer / date</th><th>Notes</th><th>Action</th></tr></thead>
+            <tbody id="reviews-body"></tbody>
+          </table>
+        </div>
+        <form id="review-form" class="filters" hidden>
+          <p id="review-artifact" class="mono"></p>
+          <label>Status<select name="review_status"><option value="not_reviewed">Not reviewed</option><option value="passed">Passed</option><option value="issues">Issues</option><option value="not_applicable">Not applicable</option></select></label>
+          <label>Reviewer (optional)<input name="reviewer"></label>
+          <label><input name="opens_correctly" type="checkbox">Opens correctly</label>
+          <label><input name="geometry_correct" type="checkbox">Geometry correct</label>
+          <label><input name="expected_data_accessible" type="checkbox">Expected data accessible</label>
+          <label>Notes<textarea name="notes" rows="3"></textarea></label>
+          <button class="secondary-button" type="submit">Record review</button>
+          <button id="review-cancel" class="secondary-button" type="button">Cancel</button>
+        </form>
+      </section>
+
+      <section id="detail-panel" class="card detail-card" data-panel="runs" hidden>
+        <div class="section-heading">
+          <div><h2 id="detail-title">Run details</h2><p id="detail-subtitle" class="muted"></p></div>
+          <button id="close-detail" class="secondary-button" type="button">Close</button>
+        </div>
+        <div id="detail-content"></div>
+      </section>
+    </section>
+  </main>
+  <dialog id="pair-dialog">
+    <div class="section-heading"><div><h2 id="pair-title"></h2><p id="pair-context" class="muted"></p></div><button id="pair-close" class="secondary-button" type="button">Close</button></div>
+    <div class="filters"><label>Metric<input id="pair-metric-search" type="search" placeholder="Energy, dipole, S1…"></label><label><input id="pair-metric-issues" type="checkbox">Differences / missing only</label><button id="pair-log-a" class="secondary-button" type="button">A log</button><button id="pair-log-b" class="secondary-button" type="button">B log</button><button id="pair-log-hide" class="secondary-button" type="button">Hide log</button></div>
+    <pre id="pair-log" hidden></pre>
+    <div class="table-wrap"><table><thead><tr><th>Metric / state / occurrence</th><th>Family</th><th>Units</th><th>A</th><th>B</th><th>B − A</th><th>Relative Δ</th><th>Status</th></tr></thead><tbody id="pair-detail-body"></tbody></table></div>
+    <p class="muted">Hover metric names for source paths. Run warnings remain independent of matching values. VIAMD checks are in the review tab.</p>
+  </dialog>
+  <script src="comparison.js"></script>
+  <script src="app.js"></script>
+  <script src="publication.js"></script>
+  <script src="batches.js"></script>
+  <script src="tablesort.js"></script>
+</body>
+</html>

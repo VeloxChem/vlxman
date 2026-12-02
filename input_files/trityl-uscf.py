@@ -44,6 +44,7 @@ molecule.set_multiplicity(2)
 basis = vlx.MolecularBasis.read(molecule, 'CC-PVDZ')
 
 scfdrv = vlx.ScfUnrestrictedDriver()
+scfdrv.print_level = 2
 scfdrv.filename = 'tritylradical-uscf'
 scfdrv.xcfun = 'b3lyp'
 scf_results = scfdrv.compute(molecule, basis)

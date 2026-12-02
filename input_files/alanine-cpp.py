@@ -23,11 +23,13 @@ molecule = vlx.Molecule.read_xyz_string(xyz)
 basis = vlx.MolecularBasis.read(molecule, 'def2-svp')
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.xcfun = 'cam-b3lyp'
 scf_drv.filename = 'alanine-cpp'
 scf_results = scf_drv.compute(molecule, basis)
 
 cpp_drv = vlx.ComplexResponse()
+cpp_drv.print_level = 2
 cpp_drv.frequencies = np.arange(0.2, 0.35, 0.0025)
 cpp_drv.damping = 0.0045563
 cpp_drv.property = "ecd"

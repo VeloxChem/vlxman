@@ -20,10 +20,14 @@ H             -0.514670521097         1.267150587304        -0.270103071648""")
 basis = vlx.MolecularBasis.read(molecule, "def2-svp")
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
+scf_drv.filename = "esca-nexafs"
 scf_drv.xcfun = "cam-b3lyp"
 scf_results = scf_drv.compute(molecule, basis)
 
 cpp_drv = vlx.ComplexResponse()
+cpp_drv.print_level = 2
+cpp_drv.filename = "esca-nexafs"
 cpp_drv.frequencies = np.arange(10.1, 10.4, 0.0025)
 cpp_drv.property = "absorption"
 

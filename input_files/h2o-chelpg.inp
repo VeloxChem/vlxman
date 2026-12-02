@@ -3,12 +3,13 @@ task: chelpg charges
 @end
 
 @method settings
-basis: 6-31g
+basis: 6-31g*
 @end
 
 @esp charges
 number layers: 5
 density: 10.0
+equal charges: 2 = 3
 @end
 
 @molecule
@@ -19,4 +20,3 @@ O    0.0000000    0.0000000   -0.1653507
 H    0.7493682    0.0000000    0.4424329
 H   -0.7493682    0.0000000    0.4424329
 @end
-

@@ -3,6 +3,7 @@ task: scf
 @end
 
 @method settings
+xcfun: b3lyp
 basis: def2-svp
 @end
 

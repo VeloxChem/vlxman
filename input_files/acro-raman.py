@@ -17,11 +17,13 @@ molecule = vlx.Molecule.read_xyz_string(xyz)
 basis = vlx.MolecularBasis.read(molecule, 'def2-svp')
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.filename = 'acro-raman'
 scf_drv.xcfun = 'b3lyp'
 results = scf_drv.compute(molecule, basis)
 
 vib_drv = vlx.VibrationalAnalysis(scf_drv)
+vib_drv.print_level = 2
 vib_drv.do_ir = False
 vib_drv.do_raman = True
 vib_drv.filename = 'acro-raman'

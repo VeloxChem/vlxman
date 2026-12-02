@@ -25,6 +25,7 @@ molecule = vlx.Molecule.read_xyz_string(pna_xyz_string)
 basis = vlx.MolecularBasis.read(molecule, 'def2-svp')
 
 scf_drv = vlx.ScfRestrictedDriver()
+scf_drv.print_level = 2
 scf_drv.filename = 'pna-field'
 scf_drv.electric_field = [0.01, 0.0, 0.0]
 scf_results = scf_drv.compute(molecule, basis)
