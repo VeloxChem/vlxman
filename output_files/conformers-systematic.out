@@ -1,0 +1,201 @@
+                                                                                                                          
+                                            Self Consistent Field Driver Setup                                            
+                                           ====================================                                           
+                                                                                                                          
+                   Wave Function Model             : Spin-Restricted Hartree-Fock                                         
+                   Initial Guess Model             : Superposition of Atomic Densities                                    
+                   Convergence Accelerator         : Direct Inversion of Iterative Subspace                               
+                   Max. Number of Iterations       : 50                                                                   
+                   Max. Number of Error Vectors    : 10                                                                   
+                   Convergence Threshold           : 1.0e-06                                                              
+                   ERI Screening Threshold         : 1.0e-12                                                              
+                   Linear Dependence Threshold     : 1.0e-06                                                              
+                                                                                                                          
+* Info * Starting SCF calculation...                                                                                      
+                                                                                                                          
+* Info * Using the SIMD resolution of the identity (RI-JK) driver.                                                        
+* Info * Dimension of RI auxiliary basis set (DEF2-UNIVERSAL-JKFIT): 2114                                                 
+* Info * RI-JK needs roughly 3.27 GB of 252.00 GB available (B vectors 995.67 MB).                                        
+                                                                                                                          
+* Info * RI metric inverted by Cholesky factorization.                                                                    
+* Info * B vectors are held in memory.                                                                                    
+* Info * RI setup done in 2.43 sec, including 2.40 sec for the metric and the B vectors.                                  
+                                                                                                                          
+                                                                                                                          
+               Iter. | Hartree-Fock Energy | Energy Change | Gradient Norm | Max. Gradient | Density Change               
+               --------------------------------------------------------------------------------------------               
+                  1     -1421.790532076981    0.0000000000      1.50887622      0.04771039      0.00000000                
+                  2     -1422.067765692730   -0.2772336157      0.86714698      0.03160027      0.92756189                
+                  3     -1422.147115968293   -0.0793502756      0.26158228      0.00654767      0.36229920                
+                  4     -1422.157179403323   -0.0100634350      0.09813651      0.00338519      0.13851896                
+                  5     -1422.158736613028   -0.0015572097      0.02368287      0.00095159      0.05519813                
+                  6     -1422.158907750314   -0.0001711373      0.01270291      0.00058304      0.01797424                
+                  7     -1422.158958337698   -0.0000505874      0.00497986      0.00024937      0.01105945                
+                  8     -1422.158967328729   -0.0000089910      0.00222567      0.00008048      0.00467235                
+                  9     -1422.158968967960   -0.0000016392      0.00085061      0.00003287      0.00205008                
+                 10     -1422.158969205776   -0.0000002378      0.00028253      0.00001092      0.00071714                
+                 11     -1422.158969239983   -0.0000000342      0.00011168      0.00000563      0.00026513                
+                 12     -1422.158969244322   -0.0000000043      0.00004940      0.00000177      0.00008503                
+                 13     -1422.158969245317   -0.0000000010      0.00002132      0.00000113      0.00004007                
+                 14     -1422.158969245564   -0.0000000002      0.00000951      0.00000057      0.00002085                
+                 15     -1422.158969245617   -0.0000000001      0.00000452      0.00000021      0.00001035                
+                 16     -1422.158969245624   -0.0000000000      0.00000206      0.00000015      0.00000414                
+                 17     -1422.158969245624    0.0000000000      0.00000074      0.00000003      0.00000209                
+                                                                                                                          
+               *** SCF converged in 17 iterations. Time: 9.52 sec.                                                        
+                                                                                                                          
+               Spin-Restricted Hartree-Fock:                                                                              
+               -----------------------------                                                                              
+               Total Energy                       :    -1422.1589692456 a.u.                                              
+               Electronic Energy                  :    -3631.0482482064 a.u.                                              
+               Nuclear Repulsion Energy           :     2208.8892789608 a.u.                                              
+               ------------------------------------                                                                       
+               Gradient Norm                      :        0.0000007360 a.u.                                              
+                                                                                                                          
+                                                                                                                          
+               Ground State Information                                                                                   
+               ------------------------                                                                                   
+               Charge of Molecule            :  0.0                                                                       
+               Multiplicity (2S+1)           :  1                                                                         
+               Magnetic Quantum Number (M_S) :  0.0                                                                       
+                                                                                                                          
+                                                                                                                          
+                                                RESP Charges Driver Setup                                                 
+                                               ===========================                                                
+                                                                                                                          
+                                         Number of Conformers         :  1                                                
+                                         Number of Layers             :  4                                                
+                                         Points per Square Angstrom   :  1.0                                              
+                                         Total Number of Grid Points  :  1542                                             
+                                                                                                                          
+                                                                                                                          
+                                                     First Stage Fit                                                      
+                                                    -----------------                                                     
+                                                                                                                          
+                                         Restraint Strength           :  0.0005                                           
+                                         Restrained Hydrogens         :  No                                               
+                                         Max. Number of Iterations    :  50                                               
+                                         Convergence Threshold (a.u.) :  1e-06                                            
+                                                                                                                          
+                                      *** Charge fitting converged in 18 iterations.                                      
+                                                                                                                          
+                                        No. | Atom |  Constraints | Charges (a.u.)                                        
+                                       --------------------------------------------                                       
+                                          1     C                     -0.354836                                           
+                                          2     C                      0.166823                                           
+                                          3     C                      0.024789                                           
+                                          4     N                     -0.306617                                           
+                                          5     C                      0.137315                                           
+                                          6     S                     -0.196922                                           
+                                          7     C                      0.025503                                           
+                                          8     C                      0.476735                                           
+                                          9     O                     -0.493296                                           
+                                         10     N                     -0.478978                                           
+                                         11     C                      0.457188                                           
+                                         12     O                     -0.501290                                           
+                                         13     C                     -0.039295                                           
+                                         14     C                      0.013277                                           
+                                         15     C                     -0.134469                                           
+                                         16     C                     -0.124456                                           
+                                         17     C                     -0.079673                                           
+                                         18     C                     -0.197843                                           
+                                         19     C                     -0.181784                                           
+                                         20     C                      0.686016                                           
+                                         21     O                     -0.562676                                           
+                                         22     O                     -0.710936                                           
+                                         23     C                     -0.286344                                           
+                                         24     H                      0.135699                                           
+                                         25     H                      0.120824                                           
+                                         26     H                      0.088881                                           
+                                         27     H                      0.150172                                           
+                                         28     H                      0.089320                                           
+                                         29     H                      0.128177                                           
+                                         30     H                      0.310998                                           
+                                         31     H                      0.057502                                           
+                                         32     H                      0.073656                                           
+                                         33     H                      0.154484                                           
+                                         34     H                      0.130724                                           
+                                         35     H                      0.121232                                           
+                                         36     H                      0.153241                                           
+                                         37     H                      0.147887                                           
+                                         38     H                      0.515064                                           
+                                         39     H                      0.061018                                           
+                                         40     H                      0.108273                                           
+                                         41     H                      0.114618                                           
+                                       --------------------------------------------                                       
+                                               Total Charge  :  0.000000                                                  
+                                                                                                                          
+                                                       Fit Quality                                                        
+                                                      -------------                                                       
+                                       Relative Root-Mean-Square Error  :  0.107393                                       
+                                                                                                                          
+                                                                                                                          
+                                                     Second Stage Fit                                                     
+                                                    ------------------                                                    
+                                                                                                                          
+                                         Restraint Strength           :  0.001                                            
+                                         Restrained Hydrogens         :  No                                               
+                                         Max. Number of Iterations    :  50                                               
+                                         Convergence Threshold (a.u.) :  1e-06                                            
+                                                                                                                          
+                                      *** Charge fitting converged in 18 iterations.                                      
+                                                                                                                          
+                                    No. | Atom | Frozen | Constraints | Charges (a.u.)                                    
+                                   ----------------------------------------------------                                   
+                                      1     C       No                    -0.523294                                       
+                                      2     C      Yes                     0.166823                                       
+                                      3     C      Yes                     0.024789                                       
+                                      4     N      Yes                    -0.306617                                       
+                                      5     C      Yes                     0.137315                                       
+                                      6     S      Yes                    -0.196922                                       
+                                      7     C      Yes                     0.025503                                       
+                                      8     C      Yes                     0.476735                                       
+                                      9     O      Yes                    -0.493296                                       
+                                     10     N      Yes                    -0.478978                                       
+                                     11     C      Yes                     0.457188                                       
+                                     12     O      Yes                    -0.501290                                       
+                                     13     C       No                     0.018876                                       
+                                     14     C      Yes                     0.013277                                       
+                                     15     C      Yes                    -0.134469                                       
+                                     16     C      Yes                    -0.124456                                       
+                                     17     C      Yes                    -0.079673                                       
+                                     18     C      Yes                    -0.197843                                       
+                                     19     C      Yes                    -0.181784                                       
+                                     20     C      Yes                     0.686016                                       
+                                     21     O      Yes                    -0.562676                                       
+                                     22     O      Yes                    -0.710936                                       
+                                     23     C       No                    -0.246361                                       
+                                     24     H       No                     0.161998                                       
+                                     25     H       No         24          0.161998                                       
+                                     26     H       No         25          0.161998                                       
+                                     27     H      Yes                     0.150172                                       
+                                     28     H      Yes                     0.089320                                       
+                                     29     H      Yes                     0.128177                                       
+                                     30     H      Yes                     0.310998                                       
+                                     31     H       No                     0.043535                                       
+                                     32     H       No         31          0.043535                                       
+                                     33     H      Yes                     0.154484                                       
+                                     34     H      Yes                     0.130724                                       
+                                     35     H      Yes                     0.121232                                       
+                                     36     H      Yes                     0.153241                                       
+                                     37     H      Yes                     0.147887                                       
+                                     38     H      Yes                     0.515064                                       
+                                     39     H       No                     0.085904                                       
+                                     40     H       No         39          0.085904                                       
+                                     41     H       No         40          0.085904                                       
+                                   ----------------------------------------------------                                   
+                                               Total Charge  :  0.000000                                                  
+                                                                                                                          
+                                                       Fit Quality                                                        
+                                                      -------------                                                       
+                                       Relative Root-Mean-Square Error  :  0.119934                                       
+                                                                                                                          
+                                       Reference:                                                                         
+                                       J. Phys. Chem. 1993, 97, 10269-10280.                                              
+                                                                                                                          
+* Info * 36 conformers will be generated.                                                                                 
+* Info * 36 conformers generated in 0.56 sec                                                                              
+* Info * Energy minimization of 36 conformers took 5.23 sec                                                               
+* Info * Global minimum energy: -174.926 kJ/mol                                                                           
+* Info * 11 conformers remain after removal of duplicate conformers.                                                      
+* Info * Total time spent in generating conformers: 17.01 sec                                                             

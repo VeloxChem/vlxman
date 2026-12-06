@@ -1,0 +1,135 @@
+* Info * Generating system...                                                                                             
+* Info * Generating force field for molecule 1...                                                                         
+* Info * Generating force field for molecule 2...                                                                         
+* Info * Water molecule detected. Using tip3p water model.                                                                
+***********                                                                                                               
+* Warning * CONECT records not found in the PDB file.The connectivity matrix will be used to determine the bonds.         
+***********                                                                                                               
+* Info * Unique Residues: [('M01', 1), ('M02', 2), ('M03', 3)], saved as molecules.                                       
+* Info * PBC detected from the PDB file.                                                                                  
+* Info * Added XML Files: ['molecule_1.xml', 'molecule_2.xml']                                                            
+* Info * Applying centroid bond force to the system...                                                                    
+* Info * Running high-temperature MD for 0.20 ns...                                                                       
+* Info * Saved coordinates for step 2500                                                                                  
+* Info * Energy for conformer 1/40: 425.4172 kJ/mol                                                                       
+* Info * Saved coordinates for step 5000                                                                                  
+* Info * Energy for conformer 2/40: 462.3682 kJ/mol                                                                       
+* Info * Saved coordinates for step 7500                                                                                  
+* Info * Energy for conformer 3/40: 446.4419 kJ/mol                                                                       
+* Info * Saved coordinates for step 10000                                                                                 
+* Info * Energy for conformer 4/40: 475.1215 kJ/mol                                                                       
+* Info * Saved coordinates for step 12500                                                                                 
+* Info * Energy for conformer 5/40: 449.1641 kJ/mol                                                                       
+* Info * Saved coordinates for step 15000                                                                                 
+* Info * Energy for conformer 6/40: 503.5081 kJ/mol                                                                       
+* Info * Saved coordinates for step 17500                                                                                 
+* Info * Energy for conformer 7/40: 365.3277 kJ/mol                                                                       
+* Info * Saved coordinates for step 20000                                                                                 
+* Info * Energy for conformer 8/40: 481.4869 kJ/mol                                                                       
+* Info * Saved coordinates for step 22500                                                                                 
+* Info * Energy for conformer 9/40: 458.3387 kJ/mol                                                                       
+* Info * Saved coordinates for step 25000                                                                                 
+* Info * Energy for conformer 10/40: 462.4700 kJ/mol                                                                      
+* Info * Saved coordinates for step 27500                                                                                 
+* Info * Energy for conformer 11/40: 457.6857 kJ/mol                                                                      
+* Info * Saved coordinates for step 30000                                                                                 
+* Info * Energy for conformer 12/40: 422.3840 kJ/mol                                                                      
+* Info * Saved coordinates for step 32500                                                                                 
+* Info * Energy for conformer 13/40: 454.2764 kJ/mol                                                                      
+* Info * Saved coordinates for step 35000                                                                                 
+* Info * Energy for conformer 14/40: 446.5876 kJ/mol                                                                      
+* Info * Saved coordinates for step 37500                                                                                 
+* Info * Energy for conformer 15/40: 419.2688 kJ/mol                                                                      
+* Info * Saved coordinates for step 40000                                                                                 
+* Info * Energy for conformer 16/40: 470.7454 kJ/mol                                                                      
+* Info * Saved coordinates for step 42500                                                                                 
+* Info * Energy for conformer 17/40: 499.7864 kJ/mol                                                                      
+* Info * Saved coordinates for step 45000                                                                                 
+* Info * Energy for conformer 18/40: 443.1357 kJ/mol                                                                      
+* Info * Saved coordinates for step 47500                                                                                 
+* Info * Energy for conformer 19/40: 450.5259 kJ/mol                                                                      
+* Info * Saved coordinates for step 50000                                                                                 
+* Info * Energy for conformer 20/40: 474.2932 kJ/mol                                                                      
+* Info * Saved coordinates for step 52500                                                                                 
+* Info * Energy for conformer 21/40: 464.2308 kJ/mol                                                                      
+* Info * Saved coordinates for step 55000                                                                                 
+* Info * Energy for conformer 22/40: 435.9477 kJ/mol                                                                      
+* Info * Saved coordinates for step 57500                                                                                 
+* Info * Energy for conformer 23/40: 541.9471 kJ/mol                                                                      
+* Info * Saved coordinates for step 60000                                                                                 
+* Info * Energy for conformer 24/40: 406.8820 kJ/mol                                                                      
+* Info * Saved coordinates for step 62500                                                                                 
+* Info * Energy for conformer 25/40: 454.4841 kJ/mol                                                                      
+* Info * Saved coordinates for step 65000                                                                                 
+* Info * Energy for conformer 26/40: 433.0764 kJ/mol                                                                      
+* Info * Saved coordinates for step 67500                                                                                 
+* Info * Energy for conformer 27/40: 434.9324 kJ/mol                                                                      
+* Info * Saved coordinates for step 70000                                                                                 
+* Info * Energy for conformer 28/40: 404.1277 kJ/mol                                                                      
+* Info * Saved coordinates for step 72500                                                                                 
+* Info * Energy for conformer 29/40: 438.6472 kJ/mol                                                                      
+* Info * Saved coordinates for step 75000                                                                                 
+* Info * Energy for conformer 30/40: 430.2909 kJ/mol                                                                      
+* Info * Saved coordinates for step 77500                                                                                 
+* Info * Energy for conformer 31/40: 460.4079 kJ/mol                                                                      
+* Info * Saved coordinates for step 80000                                                                                 
+* Info * Energy for conformer 32/40: 432.5320 kJ/mol                                                                      
+* Info * Saved coordinates for step 82500                                                                                 
+* Info * Energy for conformer 33/40: 392.2376 kJ/mol                                                                      
+* Info * Saved coordinates for step 85000                                                                                 
+* Info * Energy for conformer 34/40: 478.7283 kJ/mol                                                                      
+* Info * Saved coordinates for step 87500                                                                                 
+* Info * Energy for conformer 35/40: 443.3112 kJ/mol                                                                      
+* Info * Saved coordinates for step 90000                                                                                 
+* Info * Energy for conformer 36/40: 405.8377 kJ/mol                                                                      
+* Info * Saved coordinates for step 92500                                                                                 
+* Info * Energy for conformer 37/40: 419.4672 kJ/mol                                                                      
+* Info * Saved coordinates for step 95000                                                                                 
+* Info * Energy for conformer 38/40: 490.3954 kJ/mol                                                                      
+* Info * Saved coordinates for step 97500                                                                                 
+* Info * Energy for conformer 39/40: 426.0408 kJ/mol                                                                      
+* Info * Saved coordinates for step 100000                                                                                
+* Info * Energy for conformer 40/40: 424.5189 kJ/mol                                                                      
+* Info * Recalculating energies for the conformations...                                                                  
+* Info * Minimized energy of conformer 0: 194.1051 kJ/mol                                                                 
+* Info * Minimized energy of conformer 1: 198.0493 kJ/mol                                                                 
+* Info * Minimized energy of conformer 2: 191.4286 kJ/mol                                                                 
+* Info * Minimized energy of conformer 3: 193.6992 kJ/mol                                                                 
+* Info * Minimized energy of conformer 4: 210.9360 kJ/mol                                                                 
+* Info * Minimized energy of conformer 5: 232.6307 kJ/mol                                                                 
+* Info * Minimized energy of conformer 6: 210.7730 kJ/mol                                                                 
+* Info * Minimized energy of conformer 7: 178.2887 kJ/mol                                                                 
+* Info * Minimized energy of conformer 8: 203.0063 kJ/mol                                                                 
+* Info * Minimized energy of conformer 9: 184.1165 kJ/mol                                                                 
+* Info * Minimized energy of conformer 10: 176.6102 kJ/mol                                                                
+* Info * Minimized energy of conformer 11: 212.7297 kJ/mol                                                                
+* Info * Minimized energy of conformer 12: 209.7558 kJ/mol                                                                
+* Info * Minimized energy of conformer 13: 212.2954 kJ/mol                                                                
+* Info * Minimized energy of conformer 14: 192.5854 kJ/mol                                                                
+* Info * Minimized energy of conformer 15: 211.7565 kJ/mol                                                                
+* Info * Minimized energy of conformer 16: 194.6231 kJ/mol                                                                
+* Info * Minimized energy of conformer 17: 196.8676 kJ/mol                                                                
+* Info * Minimized energy of conformer 18: 202.5204 kJ/mol                                                                
+* Info * Minimized energy of conformer 19: 209.3557 kJ/mol                                                                
+* Info * Minimized energy of conformer 20: 201.5424 kJ/mol                                                                
+* Info * Minimized energy of conformer 21: 211.5040 kJ/mol                                                                
+* Info * Minimized energy of conformer 22: 199.6232 kJ/mol                                                                
+* Info * Minimized energy of conformer 23: 182.9508 kJ/mol                                                                
+* Info * Minimized energy of conformer 24: 213.0512 kJ/mol                                                                
+* Info * Minimized energy of conformer 25: 185.5902 kJ/mol                                                                
+* Info * Minimized energy of conformer 26: 204.9203 kJ/mol                                                                
+* Info * Minimized energy of conformer 27: 198.0231 kJ/mol                                                                
+* Info * Minimized energy of conformer 28: 194.3892 kJ/mol                                                                
+* Info * Minimized energy of conformer 29: 230.5596 kJ/mol                                                                
+* Info * Minimized energy of conformer 30: 203.4877 kJ/mol                                                                
+* Info * Minimized energy of conformer 31: 189.8955 kJ/mol                                                                
+* Info * Minimized energy of conformer 32: 178.4883 kJ/mol                                                                
+* Info * Minimized energy of conformer 33: 217.3982 kJ/mol                                                                
+* Info * Minimized energy of conformer 34: 212.6602 kJ/mol                                                                
+* Info * Minimized energy of conformer 35: 193.7738 kJ/mol                                                                
+* Info * Minimized energy of conformer 36: 198.5130 kJ/mol                                                                
+* Info * Minimized energy of conformer 37: 180.5399 kJ/mol                                                                
+* Info * Minimized energy of conformer 38: 171.4811 kJ/mol                                                                
+* Info * Minimized energy of conformer 39: 205.5286 kJ/mol                                                                
+* Info * Saving the 3 lowest energy conformations                                                                         
+* Info * Conformational sampling completed!                                                                               

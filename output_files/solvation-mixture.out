@@ -1,0 +1,25 @@
+* Info * Using 6-31G* basis set for RESP charges...                                                                       
+* Info * Sum of partial charges is not a whole number.                                                                    
+* Info * Compensating by removing 1.000e-06 from the largest charge.                                                      
+                                                                                                                          
+* Info * Using GAFF (v2.11) parameters.                                                                                   
+         Reference: J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, D. A. Case, J. Comput. Chem. 2004,
+         25, 1157-1174.
+                                                                                                                          
+* Info * Updated bond length 13-15 (c -o ) to 0.139 nm                                                                    
+* Info * Updated bond angle 14-13-15 (o -c -o ) to 119.379 deg                                                            
+* Info * Solvated system with 64 solvent molecules out of 72 requested                                                    
+* Info * Solvated system with 63 solvent molecules out of 71 requested                                                    
+* Info * The density of the system after packing is: 653 kg/m^3                                                           
+                                                                                                                          
+* Info * Generating the ForceField for the solvent                                                                        
+* Info * Generating the ForceField for the solvent                                                                        
+* Info * solute.pdb, and solute.xml files written                                                                         
+* Info * solvent_1.xml file written                                                                                       
+* Info * solvent_2.xml file written                                                                                       
+* Info * system.pdb file written                                                                                          
+* Info * solute.itp file written                                                                                          
+* Info * solvent_1.itp file written                                                                                       
+* Info * solvent_2.itp file written                                                                                       
+* Info * system.top file written                                                                                          
+* Info * system.gro file written                                                                                          
