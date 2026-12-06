@@ -776,10 +776,10 @@
         <a href="#sec:mm-ff-gen">HS-276: GAFF/RESP force field</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-        <a href="../input_files/mm-hs276.py" download>mm-hs276.py</a>
+        <a href="../input_files/mm-hs276.py" download>mm-hs276.py</a><br>
+        <a href="../input_files/hs276_optim_b3lyp_dev2-svp.xyz" download>hs276_optim_b3lyp_dev2-svp.xyz</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-        <a href="../input_files/hs276_optim_b3lyp_dev2-svp.xyz" download>hs276_optim_b3lyp_dev2-svp.xyz</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
         <a href="../output_files/mm-hs276.out" download>mm-hs276.out</a>
@@ -793,10 +793,11 @@
         <a href="#sec:mm-ff-reparam">HS-276: three torsion fits</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-        <a href="../input_files/mm-hs276-reparam.py" download>mm-hs276-reparam.py</a>
+        <a href="../input_files/mm-hs276-reparam.py" download>mm-hs276-reparam.py</a><br>
+        <a href="../input_files/hs276_optim_b3lyp_dev2-svp.xyz" download>hs276_optim_b3lyp_dev2-svp.xyz</a><br>
+        <a href="../input_files/16-21-22-27.xyz" download>16-21-22-27.xyz</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-        <a href="../input_files/hs276_optim_b3lyp_dev2-svp.xyz" download>hs276_optim_b3lyp_dev2-svp.xyz</a><br><a href="../input_files/16-21-22-27.xyz" download>16-21-22-27.xyz</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
         <a href="../output_files/mm-hs276-reparam.out" download>mm-hs276-reparam.out</a>
@@ -904,10 +905,10 @@
         <a href="#sec:md_search">MD search: TQ polymer</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-        <a href="../input_files/conformers-tq-md.py" download>conformers-tq-md.py</a>
+        <a href="../input_files/conformers-tq-md.py" download>conformers-tq-md.py</a><br>
+        <a href="../input_files/tq-polymer.xyz" download>tq-polymer.xyz</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-        <a href="../input_files/tq-polymer.xyz" download>tq-polymer.xyz</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
         <a href="../output_files/conformers-tq-md.out" download>conformers-tq-md.out</a>
@@ -941,10 +942,10 @@
         <a href="#sec:mof_builder">UiO-66: pristine and missing-linker structures</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-        <a href="../input_files/mof-uio66.py" download>mof-uio66.py</a>
+        <a href="../input_files/mof-uio66.py" download>mof-uio66.py</a><br>
+        <a href="../input_files/linker.xyz" download>linker.xyz</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-        <a href="../input_files/linker.xyz" download>linker.xyz</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
         <a href="../output_files/mof-uio66.out" download>mof-uio66.out</a>
