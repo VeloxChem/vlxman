@@ -970,7 +970,7 @@
         <a href="../output_files/im-bithiophene.out" download>im-bithiophene.out</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-        <a href="../output_files/im-bithiophene.h5" download>im-bithiophene.h5</a><br><a href="../output_files/im-bithiophene-sampling.h5" download>im-bithiophene-sampling.h5</a><br><a href="../output_files/im-bithiophene-summary.h5" download>im-bithiophene-summary.h5</a>
+        <a href="../output_files/im-bithiophene.h5" download>im-bithiophene.h5</a>
       </td>
     </tr>
     <tr style="background-color: #f5f5f5;">
