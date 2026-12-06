@@ -1,0 +1,17 @@
+* Info * Using 6-31G* basis set for RESP charges...                                                                       
+* Info * Sum of partial charges is not a whole number.                                                                    
+* Info * Compensating by removing 2.000e-06 from the largest charge.                                                      
+                                                                                                                          
+* Info * Using GAFF (v2.11) parameters.                                                                                   
+         Reference: J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, D. A. Case, J. Comput. Chem. 2004,
+         25, 1157-1174.
+                                                                                                                          
+* Info * Updated bond angle 1-9-10 (ca-ca-cc) to 107.067 deg                                                              
+* Info * Updated bond angle 1-14-15 (ca-na-cc) to 126.448 deg                                                             
+* Info * Updated bond angle 2-1-14 (ca-ca-na) to 131.608 deg                                                              
+* Info * Updated bond angle 7-9-10 (ca-ca-cc) to 135.484 deg                                                              
+* Info * Updated bond angle 9-1-14 (ca-ca-na) to 107.725 deg                                                              
+* Info * Updated bond angle 14-15-17 (na-cc-cd) to 128.299 deg                                                            
+* Info * Updated bond angle 19-21-22 (cd-cc-cc) to 129.072 deg                                                            
+* Info * Updated bond angle 21-22-23 (cc-cc-cd) to 128.378 deg                                                            
+Rotatable bonds (one-based atom indices): [[14, 15], [21, 22], [28, 29], [29, 31], [31, 32]]

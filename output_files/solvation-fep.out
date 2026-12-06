@@ -1,0 +1,355 @@
+* Info * Using 6-31G* basis set for RESP charges...                                                                       
+* Info * Sum of partial charges is not a whole number.                                                                    
+* Info * Compensating by removing 1.000e-06 from the largest charge.                                                      
+                                                                                                                          
+* Info * Using GAFF (v2.11) parameters.                                                                                   
+         Reference: J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, D. A. Case, J. Comput. Chem. 2004,
+         25, 1157-1174.
+                                                                                                                          
+* Info * Updated bond length 13-15 (c -o ) to 0.139 nm                                                                    
+* Info * Updated bond angle 14-13-15 (o -c -o ) to 119.379 deg                                                            
+* Info * Solvated system with 66 solvent molecules out of 72 requested                                                    
+* Info * Solvated system with 65 solvent molecules out of 71 requested                                                    
+* Info * The density of the system after packing is: 673 kg/m^3                                                           
+                                                                                                                          
+* Info * solute.pdb, and solute.xml files written                                                                         
+* Info * solvent_1.xml file written                                                                                       
+* Info * solvent_2.xml file written                                                                                       
+* Info * system.pdb file written                                                                                          
+* Info * The box size after equilibration is: 2.23 x 2.23 x 2.23 nm^3                                                     
+* Info * The density of the system after equilibration is: 952 kg/m^3                                                     
+* Info * Generating the ForceField for the solvent                                                                        
+* Info * Generating the ForceField for the solvent                                                                        
+* Info * solute.itp file written                                                                                          
+* Info * solvent_1.itp file written                                                                                       
+* Info * solvent_2.itp file written                                                                                       
+* Info * system.top file written                                                                                          
+* Info * system.gro file written                                                                                          
+                                    VeloxChem/OpenMM Solvation Free Energy Calculation                                    
+                                    ==================================================                                    
+                                                                                                                          
+Simulation parameters:
+----------------------
+                                                                                                                          
+Temperature: 298.15
+Pressure: 1 atm
+Timestep: 2.0 fs
+Non-Bonded Cutoff: 1.0 nm
+Thermodynamic Ensemble: NPT
+                                                                                                                          
+Alchemical Parameters:
+----------------------
+Number of equilibration steps: 500
+Number of steps per lambda simulation: 500
+Number of snapshots per lambda simulation: 500
+Simulation time per lambda: 0.00 ns
+Lambdas in Stage 1: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0]
+Lambdas in Stage 2: [1.0, 0.8, 0.6, 0.4, 0.3, 0.2, 0.15, 0.1, 0.05, 0.03, 0.0]
+Lambdas in Stage 3: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0]
+Lambdas in Stage 4: [1.0, 0.5, 0.0]
+                                                                                                                          
+* Info * Starting solvated simulation (Stage 1)...
+                                                                       
+* Info * Generating systems for stage 1                                                                                   
+* Info * Running lambda = 0.0, stage = 1...                                                                               
+* Info * Time spent in energy minimization: 8.52 s                                                                        
+* Info * Time spent in pre-equilibration: 2.65 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.0_stage1.txt                                                      
+* Info * Equilibration detected at frame 406 with Neff_max = 24.79                                                        
+* Info * Frames saved = 94 | No subsampling (g=3.83 <= 20)                                                                
+* Info * Lambda = 0.0 completed. Elapsed time: 8.16 s                                                                     
+* Info * Performance: 0.44 ns/hour                                                                                        
+* Info * Running lambda = 0.2, stage = 1...                                                                               
+* Info * Time spent in energy minimization: 8.55 s                                                                        
+* Info * Time spent in pre-equilibration: 2.79 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.2_stage1.txt                                                      
+* Info * Equilibration detected at frame 263 with Neff_max = 63.86                                                        
+* Info * Frames saved = 237 | No subsampling (g=3.73 <= 20)                                                               
+* Info * Lambda = 0.2 completed. Elapsed time: 7.88 s                                                                     
+* Info * Performance: 0.46 ns/hour                                                                                        
+* Info * Running lambda = 0.4, stage = 1...                                                                               
+* Info * Time spent in energy minimization: 8.41 s                                                                        
+* Info * Time spent in pre-equilibration: 2.83 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.4_stage1.txt                                                      
+* Info * Equilibration detected at frame 232 with Neff_max = 43.75                                                        
+* Info * Frames saved = 268 | No subsampling (g=6.15 <= 20)                                                               
+* Info * Lambda = 0.4 completed. Elapsed time: 7.70 s                                                                     
+* Info * Performance: 0.47 ns/hour                                                                                        
+* Info * Running lambda = 0.6, stage = 1...                                                                               
+* Info * Time spent in energy minimization: 8.72 s                                                                        
+* Info * Time spent in pre-equilibration: 2.83 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.6_stage1.txt                                                      
+* Info * Equilibration detected at frame 445 with Neff_max = 17.07                                                        
+* Info * Frames saved = 55 | No subsampling (g=3.28 <= 20)                                                                
+* Info * Lambda = 0.6 completed. Elapsed time: 7.90 s                                                                     
+* Info * Performance: 0.46 ns/hour                                                                                        
+* Info * Running lambda = 0.8, stage = 1...                                                                               
+* Info * Time spent in energy minimization: 8.73 s                                                                        
+* Info * Time spent in pre-equilibration: 2.76 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.8_stage1.txt                                                      
+* Info * Equilibration detected at frame 420 with Neff_max = 20.60                                                        
+* Info * Frames saved = 80 | No subsampling (g=3.93 <= 20)                                                                
+* Info * Lambda = 0.8 completed. Elapsed time: 7.86 s                                                                     
+* Info * Performance: 0.46 ns/hour                                                                                        
+* Info * Running lambda = 1.0, stage = 1...                                                                               
+* Info * Time spent in energy minimization: 8.68 s                                                                        
+* Info * Time spent in pre-equilibration: 2.83 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_1.0_stage1.txt                                                      
+* Info * Equilibration detected at frame 389 with Neff_max = 35.45                                                        
+* Info * Frames saved = 111 | No subsampling (g=3.16 <= 20)                                                               
+* Info * Lambda = 1.0 completed. Elapsed time: 7.88 s                                                                     
+* Info * Performance: 0.46 ns/hour                                                                                        
+* Info * Total simulation time for stage 1: 47.37 s. Total simulated time: 0.01 ns.                                       
+* Info * Overall performance for stage 1: 0.46 ns/hour                                                                    
+* Info * Recalculating energies for stage 1...                                                                            
+* Info * Recalculating energies for Forcefield 0...                                                                       
+* Info * Forcefield 0 energy recalculation took 4.22 seconds.                                                             
+* Info * Recalculating energies for Forcefield 1...                                                                       
+* Info * Forcefield 1 energy recalculation took 4.32 seconds.                                                             
+* Info * Recalculating energies for Forcefield 2...                                                                       
+* Info * Forcefield 2 energy recalculation took 4.20 seconds.                                                             
+* Info * Recalculating energies for Forcefield 3...                                                                       
+* Info * Forcefield 3 energy recalculation took 4.02 seconds.                                                             
+* Info * Recalculating energies for Forcefield 4...                                                                       
+* Info * Forcefield 4 energy recalculation took 3.93 seconds.                                                             
+* Info * Recalculating energies for Forcefield 5...                                                                       
+* Info * Forcefield 5 energy recalculation took 4.05 seconds.                                                             
+* Info * Energy recalculation for stage 1 took 24.74 seconds.                                                             
+* Info * Calculating the free energy with MBAR for stage 1...                                                             
+
+******* JAX 64-bit mode is now on! *******
+*     JAX is now set to 64-bit mode!     *
+*   This MAY cause problems with other   *
+*      uses of JAX in the same code.     *
+******************************************
+
+Free energy for stage 1: -245.1266 +/- 0.7107 kJ/mol
+* Info * Removing GSC potential (Stage 2)...
+                                                                             
+* Info * Generating systems for stage 2                                                                                   
+* Info * Running lambda = 1.0, stage = 2...                                                                               
+* Info * Time spent in energy minimization: 8.74 s                                                                        
+* Info * Time spent in pre-equilibration: 2.84 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_1.0_stage2.txt                                                      
+* Info * Equilibration detected at frame 290 with Neff_max = 16.91                                                        
+* Info * Frames saved = 210 | No subsampling (g=12.48 <= 20)                                                              
+* Info * Lambda = 1.0 completed. Elapsed time: 7.66 s                                                                     
+* Info * Performance: 0.47 ns/hour                                                                                        
+* Info * Running lambda = 0.8, stage = 2...                                                                               
+* Info * Time spent in energy minimization: 10.52 s                                                                       
+* Info * Time spent in pre-equilibration: 3.13 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.8_stage2.txt                                                      
+* Info * Equilibration detected at frame 362 with Neff_max = 66.24                                                        
+* Info * Frames saved = 138 | No subsampling (g=2.10 <= 20)                                                               
+* Info * Lambda = 0.8 completed. Elapsed time: 8.46 s                                                                     
+* Info * Performance: 0.43 ns/hour                                                                                        
+* Info * Running lambda = 0.6, stage = 2...                                                                               
+* Info * Time spent in energy minimization: 9.60 s                                                                        
+* Info * Time spent in pre-equilibration: 3.08 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.6_stage2.txt                                                      
+* Info * Equilibration detected at frame 298 with Neff_max = 62.98                                                        
+* Info * Frames saved = 202 | No subsampling (g=3.22 <= 20)                                                               
+* Info * Lambda = 0.6 completed. Elapsed time: 8.51 s                                                                     
+* Info * Performance: 0.42 ns/hour                                                                                        
+* Info * Running lambda = 0.4, stage = 2...                                                                               
+* Info * Time spent in energy minimization: 9.67 s                                                                        
+* Info * Time spent in pre-equilibration: 2.91 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.4_stage2.txt                                                      
+* Info * Equilibration detected at frame 447 with Neff_max = 29.90                                                        
+* Info * Frames saved = 53 | No subsampling (g=1.81 <= 20)                                                                
+* Info * Lambda = 0.4 completed. Elapsed time: 8.13 s                                                                     
+* Info * Performance: 0.44 ns/hour                                                                                        
+* Info * Running lambda = 0.3, stage = 2...                                                                               
+* Info * Time spent in energy minimization: 9.11 s                                                                        
+* Info * Time spent in pre-equilibration: 2.85 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.3_stage2.txt                                                      
+* Info * Equilibration detected at frame 443 with Neff_max = 21.05                                                        
+* Info * Frames saved = 57 | No subsampling (g=2.76 <= 20)                                                                
+* Info * Lambda = 0.3 completed. Elapsed time: 7.83 s                                                                     
+* Info * Performance: 0.46 ns/hour                                                                                        
+* Info * Running lambda = 0.2, stage = 2...                                                                               
+* Info * Time spent in energy minimization: 8.71 s                                                                        
+* Info * Time spent in pre-equilibration: 2.79 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.2_stage2.txt                                                      
+* Info * Equilibration detected at frame 488 with Neff_max = 13.00                                                        
+* Info * Frames saved = 12 | No subsampling (g=1.00 <= 20)                                                                
+* Info * Lambda = 0.2 completed. Elapsed time: 7.76 s                                                                     
+* Info * Performance: 0.46 ns/hour                                                                                        
+* Info * Running lambda = 0.15, stage = 2...                                                                              
+* Info * Time spent in energy minimization: 8.66 s                                                                        
+* Info * Time spent in pre-equilibration: 2.81 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.15_stage2.txt                                                     
+* Info * Equilibration detected at frame 419 with Neff_max = 20.69                                                        
+* Info * Frames saved = 81 | No subsampling (g=3.96 <= 20)                                                                
+* Info * Lambda = 0.15 completed. Elapsed time: 7.69 s                                                                    
+* Info * Performance: 0.47 ns/hour                                                                                        
+* Info * Running lambda = 0.1, stage = 2...                                                                               
+* Info * Time spent in energy minimization: 8.34 s                                                                        
+* Info * Time spent in pre-equilibration: 2.78 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.1_stage2.txt                                                      
+* Info * Equilibration detected at frame 356 with Neff_max = 48.83                                                        
+* Info * Frames saved = 144 | No subsampling (g=2.97 <= 20)                                                               
+* Info * Lambda = 0.1 completed. Elapsed time: 7.80 s                                                                     
+* Info * Performance: 0.46 ns/hour                                                                                        
+* Info * Running lambda = 0.05, stage = 2...                                                                              
+* Info * Time spent in energy minimization: 7.10 s                                                                        
+* Info * Time spent in pre-equilibration: 2.77 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.05_stage2.txt                                                     
+* Info * Equilibration detected at frame 393 with Neff_max = 26.59                                                        
+* Info * Frames saved = 107 | No subsampling (g=4.06 <= 20)                                                               
+* Info * Lambda = 0.05 completed. Elapsed time: 7.38 s                                                                    
+* Info * Performance: 0.49 ns/hour                                                                                        
+* Info * Running lambda = 0.03, stage = 2...                                                                              
+* Info * Time spent in energy minimization: 9.12 s                                                                        
+* Info * Time spent in pre-equilibration: 3.07 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.03_stage2.txt                                                     
+* Info * Equilibration detected at frame 398 with Neff_max = 39.00                                                        
+* Info * Frames saved = 102 | No subsampling (g=2.64 <= 20)                                                               
+* Info * Lambda = 0.03 completed. Elapsed time: 8.00 s                                                                    
+* Info * Performance: 0.45 ns/hour                                                                                        
+* Info * Running lambda = 0.0, stage = 2...                                                                               
+* Info * Time spent in energy minimization: 8.80 s                                                                        
+* Info * Time spent in pre-equilibration: 2.72 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.0_stage2.txt                                                      
+* Info * Equilibration detected at frame 381 with Neff_max = 39.05                                                        
+* Info * Frames saved = 119 | No subsampling (g=3.07 <= 20)                                                               
+* Info * Lambda = 0.0 completed. Elapsed time: 7.65 s                                                                     
+* Info * Performance: 0.47 ns/hour                                                                                        
+* Info * Total simulation time for stage 2: 86.88 s. Total simulated time: 0.01 ns.                                       
+* Info * Overall performance for stage 2: 0.46 ns/hour                                                                    
+* Info * Recalculating energies for stage 2...                                                                            
+* Info * Recalculating energies for Forcefield 0...                                                                       
+* Info * Forcefield 0 energy recalculation took 6.14 seconds.                                                             
+* Info * Recalculating energies for Forcefield 1...                                                                       
+* Info * Forcefield 1 energy recalculation took 6.11 seconds.                                                             
+* Info * Recalculating energies for Forcefield 2...                                                                       
+* Info * Forcefield 2 energy recalculation took 5.88 seconds.                                                             
+* Info * Recalculating energies for Forcefield 3...                                                                       
+* Info * Forcefield 3 energy recalculation took 5.90 seconds.                                                             
+* Info * Recalculating energies for Forcefield 4...                                                                       
+* Info * Forcefield 4 energy recalculation took 5.82 seconds.                                                             
+* Info * Recalculating energies for Forcefield 5...                                                                       
+* Info * Forcefield 5 energy recalculation took 6.20 seconds.                                                             
+* Info * Recalculating energies for Forcefield 6...                                                                       
+* Info * Forcefield 6 energy recalculation took 6.26 seconds.                                                             
+* Info * Recalculating energies for Forcefield 7...                                                                       
+* Info * Forcefield 7 energy recalculation took 6.20 seconds.                                                             
+* Info * Recalculating energies for Forcefield 8...                                                                       
+* Info * Forcefield 8 energy recalculation took 7.00 seconds.                                                             
+* Info * Recalculating energies for Forcefield 9...                                                                       
+* Info * Forcefield 9 energy recalculation took 6.67 seconds.                                                             
+* Info * Recalculating energies for Forcefield 10...                                                                      
+* Info * Forcefield 10 energy recalculation took 6.46 seconds.                                                            
+* Info * Energy recalculation for stage 2 took 68.65 seconds.                                                             
+* Info * Calculating the free energy with MBAR for stage 2...                                                             
+Free energy for stage 2: 88.3436 +/- 0.2616 kJ/mol
+* Info * Starting vacuum simulation (Stage 3)...
+                                                                         
+* Info * Generating systems for stage 3                                                                                   
+* Info * Running lambda = 0.0, stage = 3...                                                                               
+* Info * Time spent in energy minimization: 0.49 s                                                                        
+* Info * Time spent in pre-equilibration: 0.98 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.0_stage3.txt                                                      
+* Info * Equilibration detected at frame 253 with Neff_max = 43.36                                                        
+* Info * Frames saved = 247 | No subsampling (g=5.72 <= 20)                                                               
+* Info * Lambda = 0.0 completed. Elapsed time: 2.63 s                                                                     
+* Info * Performance: 1.37 ns/hour                                                                                        
+* Info * Running lambda = 0.2, stage = 3...                                                                               
+* Info * Time spent in energy minimization: 0.22 s                                                                        
+* Info * Time spent in pre-equilibration: 0.88 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.2_stage3.txt                                                      
+* Info * Equilibration detected at frame 129 with Neff_max = 102.88                                                       
+* Info * Frames saved = 371 | No subsampling (g=3.62 <= 20)                                                               
+* Info * Lambda = 0.2 completed. Elapsed time: 2.47 s                                                                     
+* Info * Performance: 1.46 ns/hour                                                                                        
+* Info * Running lambda = 0.4, stage = 3...                                                                               
+* Info * Time spent in energy minimization: 0.41 s                                                                        
+* Info * Time spent in pre-equilibration: 0.94 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.4_stage3.txt                                                      
+* Info * Equilibration detected at frame 76 with Neff_max = 106.36                                                        
+* Info * Frames saved = 424 | No subsampling (g=4.00 <= 20)                                                               
+* Info * Lambda = 0.4 completed. Elapsed time: 2.47 s                                                                     
+* Info * Performance: 1.46 ns/hour                                                                                        
+* Info * Running lambda = 0.6, stage = 3...                                                                               
+* Info * Time spent in energy minimization: 0.26 s                                                                        
+* Info * Time spent in pre-equilibration: 0.97 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.6_stage3.txt                                                      
+* Info * Equilibration detected at frame 304 with Neff_max = 57.56                                                        
+* Info * Frames saved = 196 | No subsampling (g=3.42 <= 20)                                                               
+* Info * Lambda = 0.6 completed. Elapsed time: 2.40 s                                                                     
+* Info * Performance: 1.50 ns/hour                                                                                        
+* Info * Running lambda = 0.8, stage = 3...                                                                               
+* Info * Time spent in energy minimization: 0.30 s                                                                        
+* Info * Time spent in pre-equilibration: 0.93 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.8_stage3.txt                                                      
+* Info * Equilibration detected at frame 378 with Neff_max = 67.93                                                        
+* Info * Frames saved = 122 | No subsampling (g=1.81 <= 20)                                                               
+* Info * Lambda = 0.8 completed. Elapsed time: 2.29 s                                                                     
+* Info * Performance: 1.57 ns/hour                                                                                        
+* Info * Running lambda = 1.0, stage = 3...                                                                               
+* Info * Time spent in energy minimization: 0.28 s                                                                        
+* Info * Time spent in pre-equilibration: 0.96 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_1.0_stage3.txt                                                      
+* Info * Equilibration detected at frame 271 with Neff_max = 76.77                                                        
+* Info * Frames saved = 229 | No subsampling (g=3.00 <= 20)                                                               
+* Info * Lambda = 1.0 completed. Elapsed time: 2.27 s                                                                     
+* Info * Performance: 1.58 ns/hour                                                                                        
+* Info * Total simulation time for stage 3: 14.54 s. Total simulated time: 0.01 ns.                                       
+* Info * Overall performance for stage 3: 1.49 ns/hour                                                                    
+* Info * Recalculating energies for stage 3...                                                                            
+* Info * Recalculating energies for Forcefield 0...                                                                       
+* Info * Forcefield 0 energy recalculation took 2.24 seconds.                                                             
+* Info * Recalculating energies for Forcefield 1...                                                                       
+* Info * Forcefield 1 energy recalculation took 2.20 seconds.                                                             
+* Info * Recalculating energies for Forcefield 2...                                                                       
+* Info * Forcefield 2 energy recalculation took 2.03 seconds.                                                             
+* Info * Recalculating energies for Forcefield 3...                                                                       
+* Info * Forcefield 3 energy recalculation took 2.04 seconds.                                                             
+* Info * Recalculating energies for Forcefield 4...                                                                       
+* Info * Forcefield 4 energy recalculation took 2.04 seconds.                                                             
+* Info * Recalculating energies for Forcefield 5...                                                                       
+* Info * Forcefield 5 energy recalculation took 2.09 seconds.                                                             
+* Info * Energy recalculation for stage 3 took 12.64 seconds.                                                             
+* Info * Calculating the free energy with MBAR for stage 3...                                                             
+Free energy for stage 3: 244.6562 +/- 0.1391 kJ/mol
+* Info * Removing GSC potential in vacuum (Stage 4)...
+                                                                   
+* Info * Generating systems for stage 4                                                                                   
+* Info * Running lambda = 1.0, stage = 4...                                                                               
+* Info * Time spent in energy minimization: 0.26 s                                                                        
+* Info * Time spent in pre-equilibration: 0.94 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_1.0_stage4.txt                                                      
+* Info * Equilibration detected at frame 17 with Neff_max = 151.68                                                        
+* Info * Frames saved = 483 | No subsampling (g=3.19 <= 20)                                                               
+* Info * Lambda = 1.0 completed. Elapsed time: 2.46 s                                                                     
+* Info * Performance: 1.46 ns/hour                                                                                        
+* Info * Running lambda = 0.5, stage = 4...                                                                               
+* Info * Time spent in energy minimization: 0.26 s                                                                        
+* Info * Time spent in pre-equilibration: 0.91 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.5_stage4.txt                                                      
+* Info * Equilibration detected at frame 149 with Neff_max = 112.76                                                       
+* Info * Frames saved = 351 | No subsampling (g=3.12 <= 20)                                                               
+* Info * Lambda = 0.5 completed. Elapsed time: 2.36 s                                                                     
+* Info * Performance: 1.52 ns/hour                                                                                        
+* Info * Running lambda = 0.0, stage = 4...                                                                               
+* Info * Time spent in energy minimization: 0.29 s                                                                        
+* Info * Time spent in pre-equilibration: 0.89 s                                                                          
+* Info * Energies will be saved in fep_windows/energy_0.0_stage4.txt                                                      
+* Info * Equilibration detected at frame 247 with Neff_max = 63.21                                                        
+* Info * Frames saved = 253 | No subsampling (g=4.02 <= 20)                                                               
+* Info * Lambda = 0.0 completed. Elapsed time: 2.35 s                                                                     
+* Info * Performance: 1.53 ns/hour                                                                                        
+* Info * Total simulation time for stage 4: 7.17 s. Total simulated time: 0.00 ns.                                        
+* Info * Overall performance for stage 4: 1.51 ns/hour                                                                    
+* Info * Recalculating energies for stage 4...                                                                            
+* Info * Recalculating energies for Forcefield 0...                                                                       
+* Info * Forcefield 0 energy recalculation took 1.53 seconds.                                                             
+* Info * Recalculating energies for Forcefield 1...                                                                       
+* Info * Forcefield 1 energy recalculation took 1.49 seconds.                                                             
+* Info * Recalculating energies for Forcefield 2...                                                                       
+* Info * Forcefield 2 energy recalculation took 1.50 seconds.                                                             
+* Info * Energy recalculation for stage 4 took 4.52 seconds.                                                              
+* Info * Calculating the free energy with MBAR for stage 4...                                                             
+Free energy for stage 4: 16.5093 +/- 0.1818 kJ/mol
+Final free energy: -417.9484 kJ/mol
+Solvation free energy: -417.948 kJ/mol

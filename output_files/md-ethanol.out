@@ -1,0 +1,1266 @@
+* Info * Using 6-31G* basis set for RESP charges...                                                                       
+* Info * Using GAFF (v2.11) parameters.                                                                                   
+         Reference: J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, D. A. Case, J. Comput. Chem. 2004,
+         25, 1157-1174.
+                                                                                                                          
+                                               VeloxChem Solvation Builder                                                
+                                              =============================                                               
+                                                                                                                          
+* Info * Solvating the solute with tip3p molecules                                                                        
+* Info * Padding: 1.0 nm                                                                                                  
+                                                                                                                          
+* Info * NPT Equilibration of the box requested                                                                           
+                                                                                                                          
+* Info * The box size is: 2.29 x 2.29 x 2.29 nm^3                                                                         
+* Info * The volume of the solute is: 0.06 nm^3                                                                           
+* Info * The volume available for the solvent is: 11.91 nm^3                                                              
+* Info * The experimental density of tip3p is: 1000 kg/m^3                                                                
+* Info * The number of solvent molecules to be added to match the target density is: 396                                  
+* Info * The solute is neutral, no counterions will be added                                                              
+* Info * Solvated system with 396 solvent molecules out of 396 requested                                                  
+* Info * Time to solvate the system: 0.59 s                                                                               
+* Info * The density of the system after packing is: 996 kg/m^3                                                           
+                                                                                                                          
+* Info * Attempting equilibration of the system                                                                           
+                                                                                                                          
+* Info * Duration: 10.0 ps                                                                                                
+* Info * Temperature: 300 K                                                                                               
+* Info * Pressure: 1 bar                                                                                                  
+                                                                                                                          
+* Info * solute.pdb, and solute.xml files written                                                                         
+* Info * solvent_1.xml file written                                                                                       
+* Info * system.pdb file written                                                                                          
+* Info * The box size after equilibration is: 2.30 x 2.30 x 2.30 nm^3                                                     
+* Info * The density of the system after equilibration is: 981 kg/m^3                                                     
+* Info * Elapsed time to equilibrate the system: 66.48 s                                                                  
+* Info * Generating the ForceField for the solvent                                                                        
+* Info * solute.pdb, and solute.xml files written                                                                         
+* Info * solvent_1.xml file written                                                                                       
+* Info * system.pdb file written                                                                                          
+* Info * System parameters written to ethanol_system.xml                                                                  
+* Info * System coordinates written to ethanol_system.pdb                                                                 
+MD Simulation parameters:
+==================================================
+Ensemble: NVT
+Temperature: 300 K
+Friction: 1.0 1/ps
+Timestep: 2.0 fs
+Total simulation time in ns: 0.02
+==================================================
+Step: 0 / 10000 Time: 0.0 ps
+Potential Energy -19348.32851838286 kJ/mol
+Kinetic Energy: 3475.3701843841054 kJ/mol
+Temperature: 299.313252217078 K
+Total Energy: -15872.958333998755 kJ/mol
+------------------------------------------------------------
+Step: 50 / 10000 Time: 0.1 ps
+Potential Energy -17743.26180425856 kJ/mol
+Kinetic Energy: 1963.8535092017112 kJ/mol
+Temperature: 169.13518547125793 K
+Total Energy: -15779.408295056848 kJ/mol
+------------------------------------------------------------
+Step: 100 / 10000 Time: 0.2 ps
+Potential Energy -17667.953851885173 kJ/mol
+Kinetic Energy: 2038.0972243569556 kJ/mol
+Temperature: 175.52936124558127 K
+Total Energy: -15629.856627528217 kJ/mol
+------------------------------------------------------------
+Step: 150 / 10000 Time: 0.3 ps
+Potential Energy -17599.281762470422 kJ/mol
+Kinetic Energy: 2248.983700051999 kJ/mol
+Temperature: 193.69177662582007 K
+Total Energy: -15350.298062418424 kJ/mol
+------------------------------------------------------------
+Step: 200 / 10000 Time: 0.4 ps
+Potential Energy -17535.33060248786 kJ/mol
+Kinetic Energy: 2385.7685872635966 kJ/mol
+Temperature: 205.47225676845702 K
+Total Energy: -15149.562015224263 kJ/mol
+------------------------------------------------------------
+Step: 250 / 10000 Time: 0.5 ps
+Potential Energy -17323.43828915337 kJ/mol
+Kinetic Energy: 2518.0758129150504 kJ/mol
+Temperature: 216.86710218075183 K
+Total Energy: -14805.36247623832 kJ/mol
+------------------------------------------------------------
+Step: 300 / 10000 Time: 0.6 ps
+Potential Energy -17124.841150728713 kJ/mol
+Kinetic Energy: 2501.982187593571 kJ/mol
+Temperature: 215.48105261498773 K
+Total Energy: -14622.858963135142 kJ/mol
+------------------------------------------------------------
+Step: 350 / 10000 Time: 0.7 ps
+Potential Energy -16955.558218899456 kJ/mol
+Kinetic Energy: 2546.0759106851287 kJ/mol
+Temperature: 219.27858639144566 K
+Total Energy: -14409.482308214327 kJ/mol
+------------------------------------------------------------
+Step: 400 / 10000 Time: 0.8 ps
+Potential Energy -17018.14490187944 kJ/mol
+Kinetic Energy: 2720.6644404209237 kJ/mol
+Temperature: 234.31487256027563 K
+Total Energy: -14297.480461458517 kJ/mol
+------------------------------------------------------------
+Step: 450 / 10000 Time: 0.9 ps
+Potential Energy -17014.28903660252 kJ/mol
+Kinetic Energy: 2760.3609911338476 kJ/mol
+Temperature: 237.73370366755552 K
+Total Energy: -14253.928045468672 kJ/mol
+------------------------------------------------------------
+Step: 500 / 10000 Time: 1.0 ps
+Potential Energy -16920.062846625053 kJ/mol
+Kinetic Energy: 2870.663214388059 kJ/mol
+Temperature: 247.23338727459634 K
+Total Energy: -14049.399632236993 kJ/mol
+------------------------------------------------------------
+Step: 550 / 10000 Time: 1.1 ps
+Potential Energy -16784.22707158042 kJ/mol
+Kinetic Energy: 2834.465468622871 kJ/mol
+Temperature: 244.11588771826482 K
+Total Energy: -13949.761602957547 kJ/mol
+------------------------------------------------------------
+Step: 600 / 10000 Time: 1.2 ps
+Potential Energy -16718.483198858146 kJ/mol
+Kinetic Energy: 2862.2431515121216 kJ/mol
+Temperature: 246.50821663965414 K
+Total Energy: -13856.240047346026 kJ/mol
+------------------------------------------------------------
+Step: 650 / 10000 Time: 1.3 ps
+Potential Energy -16769.215828610275 kJ/mol
+Kinetic Energy: 3019.837745328072 kJ/mol
+Temperature: 260.0809147708723 K
+Total Energy: -13749.378083282203 kJ/mol
+------------------------------------------------------------
+Step: 700 / 10000 Time: 1.4 ps
+Potential Energy -16632.11856065318 kJ/mol
+Kinetic Energy: 3045.6115496160783 kJ/mol
+Temperature: 262.30066138034516 K
+Total Energy: -13586.507011037102 kJ/mol
+------------------------------------------------------------
+Step: 750 / 10000 Time: 1.5 ps
+Potential Energy -16527.059543290998 kJ/mol
+Kinetic Energy: 3131.3298559317627 kJ/mol
+Temperature: 269.68307639707353 K
+Total Energy: -13395.729687359235 kJ/mol
+------------------------------------------------------------
+Step: 800 / 10000 Time: 1.6 ps
+Potential Energy -16520.3686160258 kJ/mol
+Kinetic Energy: 3087.794257968969 kJ/mol
+Temperature: 265.9336106647581 K
+Total Energy: -13432.57435805683 kJ/mol
+------------------------------------------------------------
+Step: 850 / 10000 Time: 1.7 ps
+Potential Energy -16348.722443777477 kJ/mol
+Kinetic Energy: 3031.807323850766 kJ/mol
+Temperature: 261.11178437187 K
+Total Energy: -13316.91511992671 kJ/mol
+------------------------------------------------------------
+Step: 900 / 10000 Time: 1.8 ps
+Potential Energy -16490.00429318434 kJ/mol
+Kinetic Energy: 3216.005719331593 kJ/mol
+Temperature: 276.97571191900244 K
+Total Energy: -13273.998573852748 kJ/mol
+------------------------------------------------------------
+Step: 950 / 10000 Time: 1.9 ps
+Potential Energy -16259.168581373993 kJ/mol
+Kinetic Energy: 3072.4080038226452 kJ/mol
+Temperature: 264.6084828298392 K
+Total Energy: -13186.760577551348 kJ/mol
+------------------------------------------------------------
+Step: 1000 / 10000 Time: 2.0 ps
+Potential Energy -16278.869458492463 kJ/mol
+Kinetic Energy: 3165.474344679894 kJ/mol
+Temperature: 272.62374096812084 K
+Total Energy: -13113.39511381257 kJ/mol
+------------------------------------------------------------
+Step: 1050 / 10000 Time: 2.1 ps
+Potential Energy -16361.176736061716 kJ/mol
+Kinetic Energy: 3348.653472684613 kJ/mol
+Temperature: 288.39988498516385 K
+Total Energy: -13012.523263377103 kJ/mol
+------------------------------------------------------------
+Step: 1100 / 10000 Time: 2.2 ps
+Potential Energy -16117.330590222151 kJ/mol
+Kinetic Energy: 3230.314493232915 kJ/mol
+Temperature: 278.20804269944347 K
+Total Energy: -12887.016096989235 kJ/mol
+------------------------------------------------------------
+Step: 1150 / 10000 Time: 2.3 ps
+Potential Energy -16040.8262647663 kJ/mol
+Kinetic Energy: 3282.4249778950343 kJ/mol
+Temperature: 282.69601313462493 K
+Total Energy: -12758.401286871265 kJ/mol
+------------------------------------------------------------
+Step: 1200 / 10000 Time: 2.4 ps
+Potential Energy -16082.49987178675 kJ/mol
+Kinetic Energy: 3337.1939440695596 kJ/mol
+Temperature: 287.4129429914567 K
+Total Energy: -12745.305927717189 kJ/mol
+------------------------------------------------------------
+Step: 1250 / 10000 Time: 2.5 ps
+Potential Energy -15990.606745638313 kJ/mol
+Kinetic Energy: 3312.511844323526 kJ/mol
+Temperature: 285.2872184917396 K
+Total Energy: -12678.094901314787 kJ/mol
+------------------------------------------------------------
+Step: 1300 / 10000 Time: 2.6 ps
+Potential Energy -15917.091588583993 kJ/mol
+Kinetic Energy: 3235.2613740596894 kJ/mol
+Temperature: 278.6340885334226 K
+Total Energy: -12681.830214524303 kJ/mol
+------------------------------------------------------------
+Step: 1350 / 10000 Time: 2.7 ps
+Potential Energy -16108.535669539091 kJ/mol
+Kinetic Energy: 3404.8217569968747 kJ/mol
+Temperature: 293.2373299067142 K
+Total Energy: -12703.713912542216 kJ/mol
+------------------------------------------------------------
+Step: 1400 / 10000 Time: 2.8 ps
+Potential Energy -15910.321520528645 kJ/mol
+Kinetic Energy: 3331.917059827682 kJ/mol
+Temperature: 286.958475898683 K
+Total Energy: -12578.404460700964 kJ/mol
+------------------------------------------------------------
+Step: 1450 / 10000 Time: 2.9 ps
+Potential Energy -15865.388666822882 kJ/mol
+Kinetic Energy: 3343.2654009281114 kJ/mol
+Temperature: 287.9358419638293 K
+Total Energy: -12522.12326589477 kJ/mol
+------------------------------------------------------------
+Step: 1500 / 10000 Time: 3.0 ps
+Potential Energy -15870.081384351231 kJ/mol
+Kinetic Energy: 3367.817211599904 kJ/mol
+Temperature: 290.0503454296794 K
+Total Energy: -12502.264172751327 kJ/mol
+------------------------------------------------------------
+Step: 1550 / 10000 Time: 3.1 ps
+Potential Energy -15967.968048122413 kJ/mol
+Kinetic Energy: 3494.6477796154627 kJ/mol
+Temperature: 300.97351843837106 K
+Total Energy: -12473.32026850695 kJ/mol
+------------------------------------------------------------
+Step: 1600 / 10000 Time: 3.2 ps
+Potential Energy -15881.636758760793 kJ/mol
+Kinetic Energy: 3398.059369050068 kJ/mol
+Temperature: 292.6549250917662 K
+Total Energy: -12483.577389710725 kJ/mol
+------------------------------------------------------------
+Step: 1650 / 10000 Time: 3.3 ps
+Potential Energy -16001.029023868208 kJ/mol
+Kinetic Energy: 3571.4073778241986 kJ/mol
+Temperature: 307.58437246536573 K
+Total Energy: -12429.62164604401 kJ/mol
+------------------------------------------------------------
+Step: 1700 / 10000 Time: 3.4 ps
+Potential Energy -15821.04688659826 kJ/mol
+Kinetic Energy: 3419.4822732557986 kJ/mol
+Temperature: 294.49995419357634 K
+Total Energy: -12401.564613342462 kJ/mol
+------------------------------------------------------------
+Step: 1750 / 10000 Time: 3.5 ps
+Potential Energy -15835.287452589906 kJ/mol
+Kinetic Energy: 3446.1014475204056 kJ/mol
+Temperature: 296.79250756135076 K
+Total Energy: -12389.1860050695 kJ/mol
+------------------------------------------------------------
+Step: 1800 / 10000 Time: 3.6 ps
+Potential Energy -15806.720047822646 kJ/mol
+Kinetic Energy: 3473.314518674313 kJ/mol
+Temperature: 299.13620978521453 K
+Total Energy: -12333.405529148333 kJ/mol
+------------------------------------------------------------
+Step: 1850 / 10000 Time: 3.7 ps
+Potential Energy -15943.777815907177 kJ/mol
+Kinetic Energy: 3607.173386453854 kJ/mol
+Temperature: 310.6646890341929 K
+Total Energy: -12336.604429453322 kJ/mol
+------------------------------------------------------------
+Step: 1900 / 10000 Time: 3.8 ps
+Potential Energy -15761.44649828137 kJ/mol
+Kinetic Energy: 3364.3665836987893 kJ/mol
+Temperature: 289.75316308521593 K
+Total Energy: -12397.07991458258 kJ/mol
+------------------------------------------------------------
+Step: 1950 / 10000 Time: 3.9 ps
+Potential Energy -15826.162790054315 kJ/mol
+Kinetic Energy: 3426.0956736465423 kJ/mol
+Temperature: 295.0695275840778 K
+Total Energy: -12400.067116407772 kJ/mol
+------------------------------------------------------------
+Step: 2000 / 10000 Time: 4.0 ps
+Potential Energy -15786.395682402963 kJ/mol
+Kinetic Energy: 3444.4407018301627 kJ/mol
+Temperature: 296.64947727471093 K
+Total Energy: -12341.9549805728 kJ/mol
+------------------------------------------------------------
+Step: 2050 / 10000 Time: 4.1 ps
+Potential Energy -15745.655831006177 kJ/mol
+Kinetic Energy: 3415.0960223386883 kJ/mol
+Temperature: 294.12219212582903 K
+Total Energy: -12330.559808667489 kJ/mol
+------------------------------------------------------------
+Step: 2100 / 10000 Time: 4.2 ps
+Potential Energy -15724.579108265947 kJ/mol
+Kinetic Energy: 3422.0920459659133 kJ/mol
+Temperature: 294.72471861174444 K
+Total Energy: -12302.487062300033 kJ/mol
+------------------------------------------------------------
+Step: 2150 / 10000 Time: 4.3 ps
+Potential Energy -15900.268253783745 kJ/mol
+Kinetic Energy: 3528.8368857252613 kJ/mol
+Temperature: 303.9180256411144 K
+Total Energy: -12371.431368058484 kJ/mol
+------------------------------------------------------------
+Step: 2200 / 10000 Time: 4.4 ps
+Potential Energy -15722.505305374358 kJ/mol
+Kinetic Energy: 3360.7776568099907 kJ/mol
+Temperature: 289.4440698600158 K
+Total Energy: -12361.727648564367 kJ/mol
+------------------------------------------------------------
+Step: 2250 / 10000 Time: 4.5 ps
+Potential Energy -15851.282365474664 kJ/mol
+Kinetic Energy: 3525.0559076516747 kJ/mol
+Temperature: 303.59239217367787 K
+Total Energy: -12326.22645782299 kJ/mol
+------------------------------------------------------------
+Step: 2300 / 10000 Time: 4.6 ps
+Potential Energy -15801.25188422042 kJ/mol
+Kinetic Energy: 3521.546653053249 kJ/mol
+Temperature: 303.2901606555989 K
+Total Energy: -12279.705231167172 kJ/mol
+------------------------------------------------------------
+Step: 2350 / 10000 Time: 4.7 ps
+Potential Energy -15794.418267783542 kJ/mol
+Kinetic Energy: 3532.82535457753 kJ/mol
+Temperature: 304.261529072462 K
+Total Energy: -12261.592913206012 kJ/mol
+------------------------------------------------------------
+Step: 2400 / 10000 Time: 4.8 ps
+Potential Energy -15665.048994575916 kJ/mol
+Kinetic Energy: 3388.0035373582073 kJ/mol
+Temperature: 291.7888752818891 K
+Total Energy: -12277.04545721771 kJ/mol
+------------------------------------------------------------
+Step: 2450 / 10000 Time: 4.9 ps
+Potential Energy -15829.165711545353 kJ/mol
+Kinetic Energy: 3568.587766414614 kJ/mol
+Temperature: 307.3415358706389 K
+Total Energy: -12260.577945130739 kJ/mol
+------------------------------------------------------------
+Step: 2500 / 10000 Time: 5.0 ps
+Potential Energy -15703.777224143809 kJ/mol
+Kinetic Energy: 3504.14223220041 kJ/mol
+Temperature: 301.79121995805104 K
+Total Energy: -12199.6349919434 kJ/mol
+------------------------------------------------------------
+Step: 2550 / 10000 Time: 5.1 ps
+Potential Energy -15742.191664145003 kJ/mol
+Kinetic Energy: 3580.4009374304496 kJ/mol
+Temperature: 308.3589350103431 K
+Total Energy: -12161.790726714553 kJ/mol
+------------------------------------------------------------
+Step: 2600 / 10000 Time: 5.2 ps
+Potential Energy -15705.72060479466 kJ/mol
+Kinetic Energy: 3456.670427851416 kJ/mol
+Temperature: 297.7027518540904 K
+Total Energy: -12249.050176943245 kJ/mol
+------------------------------------------------------------
+Step: 2650 / 10000 Time: 5.3 ps
+Potential Energy -15755.837245376066 kJ/mol
+Kinetic Energy: 3506.2713124208594 kJ/mol
+Temperature: 301.97458515116836 K
+Total Energy: -12249.565932955207 kJ/mol
+------------------------------------------------------------
+Step: 2700 / 10000 Time: 5.4 ps
+Potential Energy -15825.547775084471 kJ/mol
+Kinetic Energy: 3533.4450627966653 kJ/mol
+Temperature: 304.31490090701607 K
+Total Energy: -12292.102712287806 kJ/mol
+------------------------------------------------------------
+Step: 2750 / 10000 Time: 5.5 ps
+Potential Energy -15759.380409686648 kJ/mol
+Kinetic Energy: 3349.4500703770254 kJ/mol
+Temperature: 288.4684912726597 K
+Total Energy: -12409.930339309623 kJ/mol
+------------------------------------------------------------
+Step: 2800 / 10000 Time: 5.6 ps
+Potential Energy -15715.03020411103 kJ/mol
+Kinetic Energy: 3362.3209125342596 kJ/mol
+Temperature: 289.57698142492166 K
+Total Energy: -12352.70929157677 kJ/mol
+------------------------------------------------------------
+Step: 2850 / 10000 Time: 5.7 ps
+Potential Energy -15585.62992258869 kJ/mol
+Kinetic Energy: 3411.737954890405 kJ/mol
+Temperature: 293.83298147033497 K
+Total Energy: -12173.891967698286 kJ/mol
+------------------------------------------------------------
+Step: 2900 / 10000 Time: 5.8 ps
+Potential Energy -15603.19732669134 kJ/mol
+Kinetic Energy: 3477.945638901482 kJ/mol
+Temperature: 299.5350610105691 K
+Total Energy: -12125.251687789856 kJ/mol
+------------------------------------------------------------
+Step: 2950 / 10000 Time: 5.9 ps
+Potential Energy -15731.40276534093 kJ/mol
+Kinetic Energy: 3555.518416555793 kJ/mol
+Temperature: 306.2159494142137 K
+Total Energy: -12175.884348785137 kJ/mol
+------------------------------------------------------------
+Step: 3000 / 10000 Time: 6.0 ps
+Potential Energy -15877.706281842464 kJ/mol
+Kinetic Energy: 3602.744577723235 kJ/mol
+Temperature: 310.2832617115539 K
+Total Energy: -12274.961704119229 kJ/mol
+------------------------------------------------------------
+Step: 3050 / 10000 Time: 6.1 ps
+Potential Energy -15646.650639100564 kJ/mol
+Kinetic Energy: 3342.4200419786516 kJ/mol
+Temperature: 287.8630361552307 K
+Total Energy: -12304.230597121912 kJ/mol
+------------------------------------------------------------
+Step: 3100 / 10000 Time: 6.2 ps
+Potential Energy -15736.214499543421 kJ/mol
+Kinetic Energy: 3456.6735457596237 kJ/mol
+Temperature: 297.70302038123896 K
+Total Energy: -12279.540953783797 kJ/mol
+------------------------------------------------------------
+Step: 3150 / 10000 Time: 6.3 ps
+Potential Energy -15745.223537165191 kJ/mol
+Kinetic Energy: 3432.961119848842 kJ/mol
+Temperature: 295.6608082021728 K
+Total Energy: -12312.26241731635 kJ/mol
+------------------------------------------------------------
+Step: 3200 / 10000 Time: 6.4 ps
+Potential Energy -15716.917071076943 kJ/mol
+Kinetic Energy: 3456.346468977374 kJ/mol
+Temperature: 297.67485117616843 K
+Total Energy: -12260.57060209957 kJ/mol
+------------------------------------------------------------
+Step: 3250 / 10000 Time: 6.5 ps
+Potential Energy -15737.960676311757 kJ/mol
+Kinetic Energy: 3464.8550107273436 kJ/mol
+Temperature: 298.4076419776351 K
+Total Energy: -12273.105665584413 kJ/mol
+------------------------------------------------------------
+Step: 3300 / 10000 Time: 6.6 ps
+Potential Energy -15798.07377223518 kJ/mol
+Kinetic Energy: 3514.923032217967 kJ/mol
+Temperature: 302.7197070381486 K
+Total Energy: -12283.150740017214 kJ/mol
+------------------------------------------------------------
+Step: 3350 / 10000 Time: 6.7 ps
+Potential Energy -15770.236743119669 kJ/mol
+Kinetic Energy: 3430.8061834743025 kJ/mol
+Temperature: 295.47521617014047 K
+Total Energy: -12339.430559645367 kJ/mol
+------------------------------------------------------------
+Step: 3400 / 10000 Time: 6.8 ps
+Potential Energy -15690.154205065211 kJ/mol
+Kinetic Energy: 3390.7068504453864 kJ/mol
+Temperature: 292.0216957841539 K
+Total Energy: -12299.447354619824 kJ/mol
+------------------------------------------------------------
+Step: 3450 / 10000 Time: 6.9 ps
+Potential Energy -15659.272087491674 kJ/mol
+Kinetic Energy: 3345.0404991953046 kJ/mol
+Temperature: 288.08872076728625 K
+Total Energy: -12314.23158829637 kJ/mol
+------------------------------------------------------------
+Step: 3500 / 10000 Time: 7.0 ps
+Potential Energy -15700.147349308905 kJ/mol
+Kinetic Energy: 3452.728792662361 kJ/mol
+Temperature: 297.36328193149325 K
+Total Energy: -12247.418556646544 kJ/mol
+------------------------------------------------------------
+Step: 3550 / 10000 Time: 7.1 ps
+Potential Energy -15645.359740001712 kJ/mol
+Kinetic Energy: 3356.8207248980007 kJ/mol
+Temperature: 289.1032825203819 K
+Total Energy: -12288.53901510371 kJ/mol
+------------------------------------------------------------
+Step: 3600 / 10000 Time: 7.2 ps
+Potential Energy -15566.30113038036 kJ/mol
+Kinetic Energy: 3303.2286425964835 kJ/mol
+Temperature: 284.4877107695426 K
+Total Energy: -12263.072487783877 kJ/mol
+------------------------------------------------------------
+Step: 3650 / 10000 Time: 7.3 ps
+Potential Energy -15676.143448745635 kJ/mol
+Kinetic Energy: 3395.0689827435463 kJ/mol
+Temperature: 292.39738065669786 K
+Total Energy: -12281.07446600209 kJ/mol
+------------------------------------------------------------
+Step: 3700 / 10000 Time: 7.4 ps
+Potential Energy -15654.120103129066 kJ/mol
+Kinetic Energy: 3481.8541865242137 kJ/mol
+Temperature: 299.87168129512514 K
+Total Energy: -12172.265916604852 kJ/mol
+------------------------------------------------------------
+Step: 3750 / 10000 Time: 7.5 ps
+Potential Energy -15775.094834576419 kJ/mol
+Kinetic Energy: 3539.215411017237 kJ/mol
+Temperature: 304.8118671582905 K
+Total Energy: -12235.879423559181 kJ/mol
+------------------------------------------------------------
+Step: 3800 / 10000 Time: 7.6 ps
+Potential Energy -15753.453415215201 kJ/mol
+Kinetic Energy: 3455.810495103696 kJ/mol
+Temperature: 297.62869088971763 K
+Total Energy: -12297.642920111504 kJ/mol
+------------------------------------------------------------
+Step: 3850 / 10000 Time: 7.7 ps
+Potential Energy -15562.60940165969 kJ/mol
+Kinetic Energy: 3313.8830528437784 kJ/mol
+Temperature: 285.4053126399569 K
+Total Energy: -12248.726348815911 kJ/mol
+------------------------------------------------------------
+Step: 3900 / 10000 Time: 7.8 ps
+Potential Energy -15575.318623093737 kJ/mol
+Kinetic Energy: 3322.649438966081 kJ/mol
+Temperature: 286.1603100650505 K
+Total Energy: -12252.669184127655 kJ/mol
+------------------------------------------------------------
+Step: 3950 / 10000 Time: 7.9 ps
+Potential Energy -15757.805644259699 kJ/mol
+Kinetic Energy: 3417.3530748406038 kJ/mol
+Temperature: 294.3165788210388 K
+Total Energy: -12340.452569419096 kJ/mol
+------------------------------------------------------------
+Step: 4000 / 10000 Time: 8.0 ps
+Potential Energy -15759.404609119996 kJ/mol
+Kinetic Energy: 3356.8251217078523 kJ/mol
+Temperature: 289.1036611918288 K
+Total Energy: -12402.579487412144 kJ/mol
+------------------------------------------------------------
+Step: 4050 / 10000 Time: 8.1 ps
+Potential Energy -15728.063533105484 kJ/mol
+Kinetic Energy: 3492.8899348575233 kJ/mol
+Temperature: 300.8221255784807 K
+Total Energy: -12235.17359824796 kJ/mol
+------------------------------------------------------------
+Step: 4100 / 10000 Time: 8.2 ps
+Potential Energy -15660.166399622583 kJ/mol
+Kinetic Energy: 3390.3323163759896 kJ/mol
+Temperature: 291.98943936126085 K
+Total Energy: -12269.834083246595 kJ/mol
+------------------------------------------------------------
+Step: 4150 / 10000 Time: 8.3 ps
+Potential Energy -15848.97476109746 kJ/mol
+Kinetic Energy: 3519.840164064816 kJ/mol
+Temperature: 303.1431907669535 K
+Total Energy: -12329.134597032644 kJ/mol
+------------------------------------------------------------
+Step: 4200 / 10000 Time: 8.4 ps
+Potential Energy -15685.601641320074 kJ/mol
+Kinetic Energy: 3430.2776616532915 kJ/mol
+Temperature: 295.42969768528235 K
+Total Energy: -12255.323979666782 kJ/mol
+------------------------------------------------------------
+Step: 4250 / 10000 Time: 8.5 ps
+Potential Energy -15852.812438821129 kJ/mol
+Kinetic Energy: 3474.2685769904792 kJ/mol
+Temperature: 299.2183772327859 K
+Total Energy: -12378.54386183065 kJ/mol
+------------------------------------------------------------
+Step: 4300 / 10000 Time: 8.6 ps
+Potential Energy -15737.691051320484 kJ/mol
+Kinetic Energy: 3465.232340804193 kJ/mol
+Temperature: 298.44013920425243 K
+Total Energy: -12272.45871051629 kJ/mol
+------------------------------------------------------------
+Step: 4350 / 10000 Time: 8.7 ps
+Potential Energy -15668.81140968845 kJ/mol
+Kinetic Energy: 3366.9565266130276 kJ/mol
+Temperature: 289.97621967935964 K
+Total Energy: -12301.854883075423 kJ/mol
+------------------------------------------------------------
+Step: 4400 / 10000 Time: 8.8 ps
+Potential Energy -15671.638392544668 kJ/mol
+Kinetic Energy: 3453.514442367913 kJ/mol
+Temperature: 297.4309453330868 K
+Total Energy: -12218.123950176756 kJ/mol
+------------------------------------------------------------
+Step: 4450 / 10000 Time: 8.9 ps
+Potential Energy -15775.542560096505 kJ/mol
+Kinetic Energy: 3402.426818370151 kJ/mol
+Temperature: 293.03106788822595 K
+Total Energy: -12373.115741726353 kJ/mol
+------------------------------------------------------------
+Step: 4500 / 10000 Time: 9.0 ps
+Potential Energy -15733.590819791834 kJ/mol
+Kinetic Energy: 3412.1879497597674 kJ/mol
+Temperature: 293.8717368893793 K
+Total Energy: -12321.402870032067 kJ/mol
+------------------------------------------------------------
+Step: 4550 / 10000 Time: 9.1 ps
+Potential Energy -15725.94916889904 kJ/mol
+Kinetic Energy: 3388.783286578402 kJ/mol
+Temperature: 291.85603050928296 K
+Total Energy: -12337.165882320638 kJ/mol
+------------------------------------------------------------
+Step: 4600 / 10000 Time: 9.2 ps
+Potential Energy -15751.360007073521 kJ/mol
+Kinetic Energy: 3418.677413304488 kJ/mol
+Temperature: 294.4306363261766 K
+Total Energy: -12332.682593769034 kJ/mol
+------------------------------------------------------------
+Step: 4650 / 10000 Time: 9.3 ps
+Potential Energy -15536.6767438045 kJ/mol
+Kinetic Energy: 3190.8937795038532 kJ/mol
+Temperature: 274.8129678139015 K
+Total Energy: -12345.782964300648 kJ/mol
+------------------------------------------------------------
+Step: 4700 / 10000 Time: 9.4 ps
+Potential Energy -15688.277077474864 kJ/mol
+Kinetic Energy: 3339.902814890396 kJ/mol
+Temperature: 287.6462421487274 K
+Total Energy: -12348.374262584468 kJ/mol
+------------------------------------------------------------
+Step: 4750 / 10000 Time: 9.5 ps
+Potential Energy -15797.578679102138 kJ/mol
+Kinetic Energy: 3459.8084946689632 kJ/mol
+Temperature: 297.9730151454816 K
+Total Energy: -12337.770184433175 kJ/mol
+------------------------------------------------------------
+Step: 4800 / 10000 Time: 9.6 ps
+Potential Energy -15818.65882121535 kJ/mol
+Kinetic Energy: 3375.8335674675595 kJ/mol
+Temperature: 290.740747147591 K
+Total Energy: -12442.82525374779 kJ/mol
+------------------------------------------------------------
+Step: 4850 / 10000 Time: 9.7 ps
+Potential Energy -15770.877678659244 kJ/mol
+Kinetic Energy: 3464.3157931848796 kJ/mol
+Temperature: 298.3612023330146 K
+Total Energy: -12306.561885474364 kJ/mol
+------------------------------------------------------------
+Step: 4900 / 10000 Time: 9.8 ps
+Potential Energy -15691.595623816756 kJ/mol
+Kinetic Energy: 3499.686682910177 kJ/mol
+Temperature: 301.407489627836 K
+Total Energy: -12191.90894090658 kJ/mol
+------------------------------------------------------------
+Step: 4950 / 10000 Time: 9.9 ps
+Potential Energy -15666.683594487942 kJ/mol
+Kinetic Energy: 3443.417619218044 kJ/mol
+Temperature: 296.56136516933117 K
+Total Energy: -12223.265975269898 kJ/mol
+------------------------------------------------------------
+Step: 5000 / 10000 Time: 10.0 ps
+Potential Energy -15593.171935054655 kJ/mol
+Kinetic Energy: 3385.2477522352965 kJ/mol
+Temperature: 291.55153567091577 K
+Total Energy: -12207.924182819359 kJ/mol
+------------------------------------------------------------
+Step: 5050 / 10000 Time: 10.1 ps
+Potential Energy -15747.446719845038 kJ/mol
+Kinetic Energy: 3415.3053599853833 kJ/mol
+Temperature: 294.14022114965076 K
+Total Energy: -12332.141359859655 kJ/mol
+------------------------------------------------------------
+Step: 5100 / 10000 Time: 10.2 ps
+Potential Energy -15803.724533186934 kJ/mol
+Kinetic Energy: 3491.748631567135 kJ/mol
+Temperature: 300.7238318194023 K
+Total Energy: -12311.9759016198 kJ/mol
+------------------------------------------------------------
+Step: 5150 / 10000 Time: 10.3 ps
+Potential Energy -15760.7522776043 kJ/mol
+Kinetic Energy: 3470.5607033065094 kJ/mol
+Temperature: 298.89903981769675 K
+Total Energy: -12290.19157429779 kJ/mol
+------------------------------------------------------------
+Step: 5200 / 10000 Time: 10.4 ps
+Potential Energy -15720.700382100722 kJ/mol
+Kinetic Energy: 3431.940694847112 kJ/mol
+Temperature: 295.57292498118994 K
+Total Energy: -12288.75968725361 kJ/mol
+------------------------------------------------------------
+Step: 5250 / 10000 Time: 10.5 ps
+Potential Energy -15669.465806274098 kJ/mol
+Kinetic Energy: 3436.882511910314 kJ/mol
+Temperature: 295.9985347029097 K
+Total Energy: -12232.583294363783 kJ/mol
+------------------------------------------------------------
+Step: 5300 / 10000 Time: 10.6 ps
+Potential Energy -15663.477605546817 kJ/mol
+Kinetic Energy: 3438.1791675549694 kJ/mol
+Temperature: 296.11020804917695 K
+Total Energy: -12225.298437991849 kJ/mol
+------------------------------------------------------------
+Step: 5350 / 10000 Time: 10.7 ps
+Potential Energy -15656.83748784338 kJ/mol
+Kinetic Energy: 3459.3732908897746 kJ/mol
+Temperature: 297.9355335962897 K
+Total Energy: -12197.464196953606 kJ/mol
+------------------------------------------------------------
+Step: 5400 / 10000 Time: 10.8 ps
+Potential Energy -15624.262546287118 kJ/mol
+Kinetic Energy: 3469.616361292297 kJ/mol
+Temperature: 298.81770917823013 K
+Total Energy: -12154.646184994821 kJ/mol
+------------------------------------------------------------
+Step: 5450 / 10000 Time: 10.9 ps
+Potential Energy -15643.22956467347 kJ/mol
+Kinetic Energy: 3510.860609853405 kJ/mol
+Temperature: 302.3698344244973 K
+Total Energy: -12132.368954820064 kJ/mol
+------------------------------------------------------------
+Step: 5500 / 10000 Time: 11.0 ps
+Potential Energy -15480.0320016767 kJ/mol
+Kinetic Energy: 3368.529410000872 kJ/mol
+Temperature: 290.1116829011739 K
+Total Energy: -12111.502591675828 kJ/mol
+------------------------------------------------------------
+Step: 5550 / 10000 Time: 11.1 ps
+Potential Energy -15561.036692100686 kJ/mol
+Kinetic Energy: 3539.50052288254 kJ/mol
+Temperature: 304.8364221711731 K
+Total Energy: -12021.536169218147 kJ/mol
+------------------------------------------------------------
+Step: 5600 / 10000 Time: 11.2 ps
+Potential Energy -15680.125584945541 kJ/mol
+Kinetic Energy: 3582.530023970402 kJ/mol
+Temperature: 308.5423007477222 K
+Total Energy: -12097.59556097514 kJ/mol
+------------------------------------------------------------
+Step: 5650 / 10000 Time: 11.3 ps
+Potential Energy -15672.839887331616 kJ/mol
+Kinetic Energy: 3684.37526016501 kJ/mol
+Temperature: 317.31363365642835 K
+Total Energy: -11988.464627166606 kJ/mol
+------------------------------------------------------------
+Step: 5700 / 10000 Time: 11.4 ps
+Potential Energy -15391.24271842517 kJ/mol
+Kinetic Energy: 3389.2045791192418 kJ/mol
+Temperature: 291.89231396510013 K
+Total Energy: -12002.038139305929 kJ/mol
+------------------------------------------------------------
+Step: 5750 / 10000 Time: 11.5 ps
+Potential Energy -15592.720126129667 kJ/mol
+Kinetic Energy: 3596.4751407762196 kJ/mol
+Temperature: 309.7433118752421 K
+Total Energy: -11996.244985353447 kJ/mol
+------------------------------------------------------------
+Step: 5800 / 10000 Time: 11.6 ps
+Potential Energy -15632.938235502083 kJ/mol
+Kinetic Energy: 3587.747955800462 kJ/mol
+Temperature: 308.9916906150002 K
+Total Energy: -12045.190279701621 kJ/mol
+------------------------------------------------------------
+Step: 5850 / 10000 Time: 11.7 ps
+Potential Energy -15586.425053059002 kJ/mol
+Kinetic Energy: 3523.9124054342733 kJ/mol
+Temperature: 303.49390903391173 K
+Total Energy: -12062.512647624728 kJ/mol
+------------------------------------------------------------
+Step: 5900 / 10000 Time: 11.8 ps
+Potential Energy -15590.777931596185 kJ/mol
+Kinetic Energy: 3531.8117957845107 kJ/mol
+Temperature: 304.17423719776764 K
+Total Energy: -12058.966135811675 kJ/mol
+------------------------------------------------------------
+Step: 5950 / 10000 Time: 11.9 ps
+Potential Energy -15751.078923185178 kJ/mol
+Kinetic Energy: 3639.122421898846 kJ/mol
+Temperature: 313.41627208776447 K
+Total Energy: -12111.956501286331 kJ/mol
+------------------------------------------------------------
+Step: 6000 / 10000 Time: 12.0 ps
+Potential Energy -15623.008327010213 kJ/mol
+Kinetic Energy: 3451.95559506307 kJ/mol
+Temperature: 297.29669095678497 K
+Total Energy: -12171.052731947144 kJ/mol
+------------------------------------------------------------
+Step: 6050 / 10000 Time: 12.1 ps
+Potential Energy -15742.815626922762 kJ/mol
+Kinetic Energy: 3567.5387195098133 kJ/mol
+Temperature: 307.25118761300143 K
+Total Energy: -12175.276907412948 kJ/mol
+------------------------------------------------------------
+Step: 6100 / 10000 Time: 12.2 ps
+Potential Energy -15746.023928315555 kJ/mol
+Kinetic Energy: 3540.366893163733 kJ/mol
+Temperature: 304.9110375625503 K
+Total Energy: -12205.657035151822 kJ/mol
+------------------------------------------------------------
+Step: 6150 / 10000 Time: 12.3 ps
+Potential Energy -15560.170061180284 kJ/mol
+Kinetic Energy: 3365.7232334598825 kJ/mol
+Temperature: 289.8700033728886 K
+Total Energy: -12194.446827720401 kJ/mol
+------------------------------------------------------------
+Step: 6200 / 10000 Time: 12.4 ps
+Potential Energy -15568.759453908924 kJ/mol
+Kinetic Energy: 3476.1151256475473 kJ/mol
+Temperature: 299.3774096392925 K
+Total Energy: -12092.644328261376 kJ/mol
+------------------------------------------------------------
+Step: 6250 / 10000 Time: 12.5 ps
+Potential Energy -15744.296117118352 kJ/mol
+Kinetic Energy: 3585.449292368851 kJ/mol
+Temperature: 308.79372021444846 K
+Total Energy: -12158.846824749502 kJ/mol
+------------------------------------------------------------
+Step: 6300 / 10000 Time: 12.6 ps
+Potential Energy -15699.618748319308 kJ/mol
+Kinetic Energy: 3497.1696600811424 kJ/mol
+Temperature: 301.1907132129815 K
+Total Energy: -12202.449088238165 kJ/mol
+------------------------------------------------------------
+Step: 6350 / 10000 Time: 12.7 ps
+Potential Energy -15822.37167219843 kJ/mol
+Kinetic Energy: 3547.11525825944 kJ/mol
+Temperature: 305.492234671572 K
+Total Energy: -12275.256413938989 kJ/mol
+------------------------------------------------------------
+Step: 6400 / 10000 Time: 12.8 ps
+Potential Energy -15810.050781478496 kJ/mol
+Kinetic Energy: 3567.2511029826087 kJ/mol
+Temperature: 307.2264168882781 K
+Total Energy: -12242.799678495887 kJ/mol
+------------------------------------------------------------
+Step: 6450 / 10000 Time: 12.9 ps
+Potential Energy -15774.418264870194 kJ/mol
+Kinetic Energy: 3409.678726546561 kJ/mol
+Temperature: 293.6556322096942 K
+Total Energy: -12364.739538323633 kJ/mol
+------------------------------------------------------------
+Step: 6500 / 10000 Time: 13.0 ps
+Potential Energy -15875.009676427286 kJ/mol
+Kinetic Energy: 3546.849542512088 kJ/mol
+Temperature: 305.46935013257735 K
+Total Energy: -12328.160133915197 kJ/mol
+------------------------------------------------------------
+Step: 6550 / 10000 Time: 13.1 ps
+Potential Energy -15961.95450620727 kJ/mol
+Kinetic Energy: 3710.886421806634 kJ/mol
+Temperature: 319.59688453043947 K
+Total Energy: -12251.068084400637 kJ/mol
+------------------------------------------------------------
+Step: 6600 / 10000 Time: 13.2 ps
+Potential Energy -15618.986725830902 kJ/mol
+Kinetic Energy: 3363.615999820399 kJ/mol
+Temperature: 289.68851969766774 K
+Total Energy: -12255.370726010504 kJ/mol
+------------------------------------------------------------
+Step: 6650 / 10000 Time: 13.3 ps
+Potential Energy -15767.109827612465 kJ/mol
+Kinetic Energy: 3524.8396908318155 kJ/mol
+Temperature: 303.57377068701527 K
+Total Energy: -12242.27013678065 kJ/mol
+------------------------------------------------------------
+Step: 6700 / 10000 Time: 13.4 ps
+Potential Energy -15728.73390194442 kJ/mol
+Kinetic Energy: 3589.145010697882 kJ/mol
+Temperature: 309.11201076010343 K
+Total Energy: -12139.588891246538 kJ/mol
+------------------------------------------------------------
+Step: 6750 / 10000 Time: 13.5 ps
+Potential Energy -15690.264533254367 kJ/mol
+Kinetic Energy: 3585.3120809378593 kJ/mol
+Temperature: 308.7819029985916 K
+Total Energy: -12104.952452316507 kJ/mol
+------------------------------------------------------------
+Step: 6800 / 10000 Time: 13.6 ps
+Potential Energy -15719.450890589877 kJ/mol
+Kinetic Energy: 3559.591980713888 kJ/mol
+Temperature: 306.5667816051996 K
+Total Energy: -12159.858909875988 kJ/mol
+------------------------------------------------------------
+Step: 6850 / 10000 Time: 13.7 ps
+Potential Energy -15687.364548623565 kJ/mol
+Kinetic Energy: 3481.752831609136 kJ/mol
+Temperature: 299.86295219069876 K
+Total Energy: -12205.61171701443 kJ/mol
+------------------------------------------------------------
+Step: 6900 / 10000 Time: 13.8 ps
+Potential Energy -15651.573592780554 kJ/mol
+Kinetic Energy: 3360.2174898912913 kJ/mol
+Temperature: 289.39582596848055 K
+Total Energy: -12291.356102889264 kJ/mol
+------------------------------------------------------------
+Step: 6950 / 10000 Time: 13.9 ps
+Potential Energy -15682.199960330045 kJ/mol
+Kinetic Energy: 3498.337312075984 kJ/mol
+Temperature: 301.2912762314491 K
+Total Energy: -12183.86264825406 kJ/mol
+------------------------------------------------------------
+Step: 7000 / 10000 Time: 14.0 ps
+Potential Energy -15730.19947536525 kJ/mol
+Kinetic Energy: 3555.973854747585 kJ/mol
+Temperature: 306.2551736346958 K
+Total Energy: -12174.225620617666 kJ/mol
+------------------------------------------------------------
+Step: 7050 / 10000 Time: 14.1 ps
+Potential Energy -15609.420884489276 kJ/mol
+Kinetic Energy: 3337.9073915819067 kJ/mol
+Temperature: 287.4743880415888 K
+Total Energy: -12271.51349290737 kJ/mol
+------------------------------------------------------------
+Step: 7100 / 10000 Time: 14.2 ps
+Potential Energy -15672.054809899486 kJ/mol
+Kinetic Energy: 3363.6644081437944 kJ/mol
+Temperature: 289.6926888226648 K
+Total Energy: -12308.390401755692 kJ/mol
+------------------------------------------------------------
+Step: 7150 / 10000 Time: 14.3 ps
+Potential Energy -15793.580189346208 kJ/mol
+Kinetic Energy: 3524.127467153646 kJ/mol
+Temperature: 303.51243103854364 K
+Total Energy: -12269.452722192562 kJ/mol
+------------------------------------------------------------
+Step: 7200 / 10000 Time: 14.4 ps
+Potential Energy -15704.396521847637 kJ/mol
+Kinetic Energy: 3406.704323199638 kJ/mol
+Temperature: 293.399464293202 K
+Total Energy: -12297.692198648 kJ/mol
+------------------------------------------------------------
+Step: 7250 / 10000 Time: 14.5 ps
+Potential Energy -15628.53886261995 kJ/mol
+Kinetic Energy: 3257.6640870121396 kJ/mol
+Temperature: 280.56350281637094 K
+Total Energy: -12370.87477560781 kJ/mol
+------------------------------------------------------------
+Step: 7300 / 10000 Time: 14.6 ps
+Potential Energy -15664.947307957676 kJ/mol
+Kinetic Energy: 3369.8307835085097 kJ/mol
+Temperature: 290.22376256931125 K
+Total Energy: -12295.116524449168 kJ/mol
+------------------------------------------------------------
+Step: 7350 / 10000 Time: 14.7 ps
+Potential Energy -15636.162281650742 kJ/mol
+Kinetic Energy: 3394.507711207679 kJ/mol
+Temperature: 292.3490416309641 K
+Total Energy: -12241.654570443063 kJ/mol
+------------------------------------------------------------
+Step: 7400 / 10000 Time: 14.8 ps
+Potential Energy -15573.429176826445 kJ/mol
+Kinetic Energy: 3415.588755099252 kJ/mol
+Temperature: 294.16462830880045 K
+Total Energy: -12157.840421727193 kJ/mol
+------------------------------------------------------------
+Step: 7450 / 10000 Time: 14.9 ps
+Potential Energy -15543.095310756295 kJ/mol
+Kinetic Energy: 3400.486009843632 kJ/mol
+Temperature: 292.8639174319628 K
+Total Energy: -12142.609300912663 kJ/mol
+------------------------------------------------------------
+Step: 7500 / 10000 Time: 15.0 ps
+Potential Energy -15642.91979387699 kJ/mol
+Kinetic Energy: 3449.682671340003 kJ/mol
+Temperature: 297.1009373663763 K
+Total Energy: -12193.237122536988 kJ/mol
+------------------------------------------------------------
+Step: 7550 / 10000 Time: 15.1 ps
+Potential Energy -15725.06867386112 kJ/mol
+Kinetic Energy: 3427.0162480767 kJ/mol
+Temperature: 295.14881126091785 K
+Total Energy: -12298.05242578442 kJ/mol
+------------------------------------------------------------
+Step: 7600 / 10000 Time: 15.2 ps
+Potential Energy -15627.848963167728 kJ/mol
+Kinetic Energy: 3358.304100646325 kJ/mol
+Temperature: 289.2310369741336 K
+Total Energy: -12269.544862521403 kJ/mol
+------------------------------------------------------------
+Step: 7650 / 10000 Time: 15.3 ps
+Potential Energy -15631.968234395688 kJ/mol
+Kinetic Energy: 3389.033022429247 kJ/mol
+Temperature: 291.8775387935076 K
+Total Energy: -12242.935211966442 kJ/mol
+------------------------------------------------------------
+Step: 7700 / 10000 Time: 15.4 ps
+Potential Energy -15718.480950450943 kJ/mol
+Kinetic Energy: 3368.5974172830074 kJ/mol
+Temperature: 290.1175399695466 K
+Total Energy: -12349.883533167937 kJ/mol
+------------------------------------------------------------
+Step: 7750 / 10000 Time: 15.5 ps
+Potential Energy -15737.298770693089 kJ/mol
+Kinetic Energy: 3404.1288611872446 kJ/mol
+Temperature: 293.17765485420904 K
+Total Energy: -12333.169909505845 kJ/mol
+------------------------------------------------------------
+Step: 7800 / 10000 Time: 15.6 ps
+Potential Energy -15767.131655810494 kJ/mol
+Kinetic Energy: 3348.6043980803775 kJ/mol
+Temperature: 288.39565847730546 K
+Total Energy: -12418.527257730117 kJ/mol
+------------------------------------------------------------
+Step: 7850 / 10000 Time: 15.7 ps
+Potential Energy -15748.120957418425 kJ/mol
+Kinetic Energy: 3393.164395784604 kJ/mol
+Temperature: 292.23334975162396 K
+Total Energy: -12354.95656163382 kJ/mol
+------------------------------------------------------------
+Step: 7900 / 10000 Time: 15.8 ps
+Potential Energy -15757.721755995344 kJ/mol
+Kinetic Energy: 3404.1890198535266 kJ/mol
+Temperature: 293.18283596732755 K
+Total Energy: -12353.532736141817 kJ/mol
+------------------------------------------------------------
+Step: 7950 / 10000 Time: 15.9 ps
+Potential Energy -15728.97570319994 kJ/mol
+Kinetic Energy: 3403.981383817231 kJ/mol
+Temperature: 293.16495349323014 K
+Total Energy: -12324.99431938271 kJ/mol
+------------------------------------------------------------
+Step: 8000 / 10000 Time: 16.0 ps
+Potential Energy -15932.858569146922 kJ/mol
+Kinetic Energy: 3507.8417454208407 kJ/mol
+Temperature: 302.1098373354466 K
+Total Energy: -12425.01682372608 kJ/mol
+------------------------------------------------------------
+Step: 8050 / 10000 Time: 16.1 ps
+Potential Energy -15684.23625531176 kJ/mol
+Kinetic Energy: 3340.590098973756 kJ/mol
+Temperature: 287.70543389615966 K
+Total Energy: -12343.646156338003 kJ/mol
+------------------------------------------------------------
+Step: 8100 / 10000 Time: 16.2 ps
+Potential Energy -15618.397979568925 kJ/mol
+Kinetic Energy: 3342.317091213968 kJ/mol
+Temperature: 287.85416960963676 K
+Total Energy: -12276.080888354956 kJ/mol
+------------------------------------------------------------
+Step: 8150 / 10000 Time: 16.3 ps
+Potential Energy -15551.085518862912 kJ/mol
+Kinetic Energy: 3359.2900158932453 kJ/mol
+Temperature: 289.3159480723217 K
+Total Energy: -12191.795502969668 kJ/mol
+------------------------------------------------------------
+Step: 8200 / 10000 Time: 16.4 ps
+Potential Energy -15715.42346570105 kJ/mol
+Kinetic Energy: 3358.073085817234 kJ/mol
+Temperature: 289.2111410217207 K
+Total Energy: -12357.350379883816 kJ/mol
+------------------------------------------------------------
+Step: 8250 / 10000 Time: 16.5 ps
+Potential Energy -15726.098770553885 kJ/mol
+Kinetic Energy: 3356.484857060637 kJ/mol
+Temperature: 289.07435619329067 K
+Total Energy: -12369.613913493247 kJ/mol
+------------------------------------------------------------
+Step: 8300 / 10000 Time: 16.6 ps
+Potential Energy -15752.863603821545 kJ/mol
+Kinetic Energy: 3445.5618130893927 kJ/mol
+Temperature: 296.7460320125645 K
+Total Energy: -12307.301790732152 kJ/mol
+------------------------------------------------------------
+Step: 8350 / 10000 Time: 16.7 ps
+Potential Energy -15760.66501598742 kJ/mol
+Kinetic Energy: 3461.6188182632345 kJ/mol
+Temperature: 298.1289276997762 K
+Total Energy: -12299.046197724187 kJ/mol
+------------------------------------------------------------
+Step: 8400 / 10000 Time: 16.8 ps
+Potential Energy -15893.28610725408 kJ/mol
+Kinetic Energy: 3516.632648400472 kJ/mol
+Temperature: 302.8669462536796 K
+Total Energy: -12376.653458853609 kJ/mol
+------------------------------------------------------------
+Step: 8450 / 10000 Time: 16.9 ps
+Potential Energy -15670.542552153049 kJ/mol
+Kinetic Energy: 3381.486092067675 kJ/mol
+Temperature: 291.22756594142754 K
+Total Energy: -12289.056460085374 kJ/mol
+------------------------------------------------------------
+Step: 8500 / 10000 Time: 17.0 ps
+Potential Energy -15549.505208166669 kJ/mol
+Kinetic Energy: 3454.810149181195 kJ/mol
+Temperature: 297.54253696207235 K
+Total Energy: -12094.695058985475 kJ/mol
+------------------------------------------------------------
+Step: 8550 / 10000 Time: 17.1 ps
+Potential Energy -15635.986161545385 kJ/mol
+Kinetic Energy: 3473.6077607666216 kJ/mol
+Temperature: 299.1614650068684 K
+Total Energy: -12162.378400778764 kJ/mol
+------------------------------------------------------------
+Step: 8600 / 10000 Time: 17.2 ps
+Potential Energy -15664.31760906572 kJ/mol
+Kinetic Energy: 3457.7702426519295 kJ/mol
+Temperature: 297.79747245285057 K
+Total Energy: -12206.54736641379 kJ/mol
+------------------------------------------------------------
+Step: 8650 / 10000 Time: 17.3 ps
+Potential Energy -15581.459907241318 kJ/mol
+Kinetic Energy: 3381.797186475393 kJ/mol
+Temperature: 291.2543586783104 K
+Total Energy: -12199.662720765926 kJ/mol
+------------------------------------------------------------
+Step: 8700 / 10000 Time: 17.4 ps
+Potential Energy -15559.041160904608 kJ/mol
+Kinetic Energy: 3494.717977778635 kJ/mol
+Temperature: 300.97956419447877 K
+Total Energy: -12064.323183125973 kJ/mol
+------------------------------------------------------------
+Step: 8750 / 10000 Time: 17.5 ps
+Potential Energy -15673.959672171271 kJ/mol
+Kinetic Energy: 3459.4066192467208 kJ/mol
+Temperature: 297.9384039722149 K
+Total Energy: -12214.553052924552 kJ/mol
+------------------------------------------------------------
+Step: 8800 / 10000 Time: 17.6 ps
+Potential Energy -15684.659633667496 kJ/mol
+Kinetic Energy: 3507.007024512726 kJ/mol
+Temperature: 302.0379477189608 K
+Total Energy: -12177.65260915477 kJ/mol
+------------------------------------------------------------
+Step: 8850 / 10000 Time: 17.7 ps
+Potential Energy -15684.390921334118 kJ/mol
+Kinetic Energy: 3537.186890572755 kJ/mol
+Temperature: 304.6371625889313 K
+Total Energy: -12147.204030761362 kJ/mol
+------------------------------------------------------------
+Step: 8900 / 10000 Time: 17.8 ps
+Potential Energy -15499.966761642123 kJ/mol
+Kinetic Energy: 3420.9399836577486 kJ/mol
+Temperature: 294.6254982415626 K
+Total Energy: -12079.026777984374 kJ/mol
+------------------------------------------------------------
+Step: 8950 / 10000 Time: 17.9 ps
+Potential Energy -15437.028139117949 kJ/mol
+Kinetic Energy: 3388.957417360928 kJ/mol
+Temperature: 291.8710273723691 K
+Total Energy: -12048.07072175702 kJ/mol
+------------------------------------------------------------
+Step: 9000 / 10000 Time: 18.0 ps
+Potential Energy -15497.584892449608 kJ/mol
+Kinetic Energy: 3469.7130107774674 kJ/mol
+Temperature: 298.8260330315743 K
+Total Energy: -12027.871881672141 kJ/mol
+------------------------------------------------------------
+Step: 9050 / 10000 Time: 18.1 ps
+Potential Energy -15550.265332986533 kJ/mol
+Kinetic Energy: 3495.281324874506 kJ/mol
+Temperature: 301.02808197602326 K
+Total Energy: -12054.984008112027 kJ/mol
+------------------------------------------------------------
+Step: 9100 / 10000 Time: 18.2 ps
+Potential Energy -15686.890819481767 kJ/mol
+Kinetic Energy: 3599.189405599385 kJ/mol
+Temperature: 309.9770755862996 K
+Total Energy: -12087.701413882382 kJ/mol
+------------------------------------------------------------
+Step: 9150 / 10000 Time: 18.3 ps
+Potential Energy -15460.804199897399 kJ/mol
+Kinetic Energy: 3414.6488263202855 kJ/mol
+Temperature: 294.08367775540364 K
+Total Energy: -12046.155373577112 kJ/mol
+------------------------------------------------------------
+Step: 9200 / 10000 Time: 18.4 ps
+Potential Energy -15499.893897881813 kJ/mol
+Kinetic Energy: 3472.810857665419 kJ/mol
+Temperature: 299.0928324163045 K
+Total Energy: -12027.083040216394 kJ/mol
+------------------------------------------------------------
+Step: 9250 / 10000 Time: 18.5 ps
+Potential Energy -15519.403365040807 kJ/mol
+Kinetic Energy: 3514.3282773640753 kJ/mol
+Temperature: 302.6684842906007 K
+Total Energy: -12005.075087676732 kJ/mol
+------------------------------------------------------------
+Step: 9300 / 10000 Time: 18.6 ps
+Potential Energy -15708.541217051688 kJ/mol
+Kinetic Energy: 3615.7841890668374 kJ/mol
+Temperature: 311.40628696406867 K
+Total Energy: -12092.757027984851 kJ/mol
+------------------------------------------------------------
+Step: 9350 / 10000 Time: 18.7 ps
+Potential Energy -15665.73808514209 kJ/mol
+Kinetic Energy: 3601.461527645155 kJ/mol
+Temperature: 310.1727601329442 K
+Total Energy: -12064.276557496934 kJ/mol
+------------------------------------------------------------
+Step: 9400 / 10000 Time: 18.8 ps
+Potential Energy -15624.098193236041 kJ/mol
+Kinetic Energy: 3456.4250313321118 kJ/mol
+Temperature: 297.68161729104276 K
+Total Energy: -12167.67316190393 kJ/mol
+------------------------------------------------------------
+Step: 9450 / 10000 Time: 18.9 ps
+Potential Energy -15672.980758692867 kJ/mol
+Kinetic Energy: 3355.5442654563 kJ/mol
+Temperature: 288.99334855463195 K
+Total Energy: -12317.436493236568 kJ/mol
+------------------------------------------------------------
+Step: 9500 / 10000 Time: 19.0 ps
+Potential Energy -15678.2706960049 kJ/mol
+Kinetic Energy: 3326.0715933492384 kJ/mol
+Temperature: 286.4550401523989 K
+Total Energy: -12352.19910265566 kJ/mol
+------------------------------------------------------------
+Step: 9550 / 10000 Time: 19.1 ps
+Potential Energy -15679.964212127798 kJ/mol
+Kinetic Energy: 3332.086797025345 kJ/mol
+Temperature: 286.97309436807166 K
+Total Energy: -12347.877415102452 kJ/mol
+------------------------------------------------------------
+Step: 9600 / 10000 Time: 19.2 ps
+Potential Energy -15759.534881085221 kJ/mol
+Kinetic Energy: 3400.1100200336314 kJ/mol
+Temperature: 292.831535634669 K
+Total Energy: -12359.42486105159 kJ/mol
+------------------------------------------------------------
+Step: 9650 / 10000 Time: 19.3 ps
+Potential Energy -15737.502515550992 kJ/mol
+Kinetic Energy: 3385.090552396733 kJ/mol
+Temperature: 291.53799697073936 K
+Total Energy: -12352.41196315426 kJ/mol
+------------------------------------------------------------
+Step: 9700 / 10000 Time: 19.4 ps
+Potential Energy -15824.924271490818 kJ/mol
+Kinetic Energy: 3527.8194152582446 kJ/mol
+Temperature: 303.8303968768792 K
+Total Energy: -12297.104856232574 kJ/mol
+------------------------------------------------------------
+Step: 9750 / 10000 Time: 19.5 ps
+Potential Energy -15603.562142130693 kJ/mol
+Kinetic Energy: 3400.4568839426984 kJ/mol
+Temperature: 292.8614089889281 K
+Total Energy: -12203.105258187996 kJ/mol
+------------------------------------------------------------
+Step: 9800 / 10000 Time: 19.6 ps
+Potential Energy -15733.684716461068 kJ/mol
+Kinetic Energy: 3502.2005081218745 kJ/mol
+Temperature: 301.6239906506621 K
+Total Energy: -12231.484208339194 kJ/mol
+------------------------------------------------------------
+Step: 9850 / 10000 Time: 19.7 ps
+Potential Energy -15591.588424778676 kJ/mol
+Kinetic Energy: 3408.5450857709725 kJ/mol
+Temperature: 293.5579983780777 K
+Total Energy: -12183.043339007703 kJ/mol
+------------------------------------------------------------
+Step: 9900 / 10000 Time: 19.8 ps
+Potential Energy -15776.284586997172 kJ/mol
+Kinetic Energy: 3495.3158485130607 kJ/mol
+Temperature: 301.03105529454353 K
+Total Energy: -12280.96873848411 kJ/mol
+------------------------------------------------------------
+Step: 9950 / 10000 Time: 19.9 ps
+Potential Energy -15679.445753278113 kJ/mol
+Kinetic Energy: 3426.23462446115 kJ/mol
+Temperature: 295.08149460284466 K
+Total Energy: -12253.211128816962 kJ/mol
+------------------------------------------------------------
+MD simulation completed!
+Number of steps: 10000
+Trajectory saved as ethanol_md.pdb
+============================================================
+Simulation Averages:
+============================================================
+Total Potential Energy: -15857.076155561059 ± 474.13208165722324 kJ/mol
+Kinetic Energy: 3375.7961925228337 ± 252.5443209241378 kJ/mol
+Temperature: 290.737528262792 ± 21.75016128192771 K
+Total Energy: -12481.279963038223 ± 681.3616414744446 kJ/mol
+============================================================
+Elapsed time: 0 minutes, 48 seconds
+Performance: 35.45 ns/day
+Trajectory saved as ethanol_md.pdb
+Simulation state saved as ethanol_state.xml
+Last frame saved as last_frame.pdb
+* Info * Simulation output saved as ethanol_md                                                                            
