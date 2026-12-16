@@ -25,6 +25,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   deploy:
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -35,9 +36,9 @@ jobs:
         uses: actions/configure-pages@v3
       - uses: actions/setup-node@v4
         with:
-          node-version: 18.x
+          node-version: 22.x
       - name: Install Jupyter Book (via myst)
-        run: npm install -g jupyter-book@2.1.4
+        run: npm install -g jupyter-book@2.2.0
       - name: Show jupyter-book version
         run: jupyter-book --version
       - name: Show installed npm packages
