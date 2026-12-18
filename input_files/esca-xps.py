@@ -25,7 +25,6 @@ scf_drv = vlx.ScfRestrictedDriver()
 scf_drv.print_level = 2
 scf_drv.filename ='esca-xps'
 scf_drv.xcfun = "pbe"
-scf_drv.ri_coulomb = True
 scf_results = scf_drv.compute(molecule, basis)
 
 

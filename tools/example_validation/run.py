@@ -20,15 +20,32 @@ import subprocess
 import sys
 import time
 import uuid
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 from coherence import validate_cases
+from ri import VARIANTS as RI_VARIANTS, apply_ri, applicable as ri_applicable
 
 
 ROOT = Path(__file__).resolve().parents[2]
+_TRACKING_SOURCE = ROOT.parent / "research" / "kcsc_research" / "calculation_tracking.py"
+if _TRACKING_SOURCE.is_file():
+    sys.path.insert(0, str(_TRACKING_SOURCE.parents[1]))
+    from kcsc_research import calculation_tracking
+elif "KCSC_IMPACT_DIR" in os.environ:
+    raise RuntimeError("KCSC impact recording was requested, but the workspace tracking module is missing")
+else:
+    calculation_tracking = None
+
+
+def _track_calculation(function):
+    if calculation_tracking is not None:
+        return calculation_tracking.calculation("example-validation", "run_root")(function)
+    return function
+
+
 INPUT_DIR = ROOT / "input_files"
 MANIFEST_PATH = Path(__file__).with_name("manifest.csv")
 INPUTS_DOC_PATH = ROOT / "docs" / "input_files.md"
@@ -58,6 +75,8 @@ CSV_FIELDS = [
     "execution_id",
     "input_snapshot_directory",
     "dependency_versions",
+    "ri_variant",
+    "run_input_sha256",
 ]
 CHECKPOINT_MARKER = re.compile(r"_(?:scf|orbrsp|rsp|cvs|cpp)(?:_|$)", re.IGNORECASE)
 
@@ -80,6 +99,7 @@ class Build:
     build_id: str
     python_prefix: tuple[str, ...]
     vlx_prefix: tuple[str, ...]
+    ri_variant: str = ""
 
 
 class InputExampleTableParser(HTMLParser):
@@ -241,7 +261,58 @@ def make_builds(args: argparse.Namespace) -> list[Build]:
                 vlx_prefix=parsed_vlx,
             )
         )
-    return builds
+    return expand_ri(builds, args.ri)
+
+
+def ri_build_name(name: str, variant: str) -> str:
+    return f"{name}-{variant}"
+
+
+def expand_ri(builds: list[Build], variants: list[str] | None) -> list[Build]:
+    """One build entry per RI variant, so each variant is a separate, comparable column of the batch."""
+    if not variants:
+        return builds
+    return [replace(build, name=ri_build_name(build.name, variant), ri_variant=variant)
+            for build in builds for variant in variants]
+
+
+def ri_cases(cases: list[Case]) -> tuple[list[Case], list[str]]:
+    """Keep the cases whose selected inputs can all carry an explicit RI setting; say why others are dropped."""
+    kept, dropped = [], []
+    for case in cases:
+        python_text = (INPUT_DIR / case.python_file).read_text(encoding="utf-8") if case.python_file else None
+        if ri_applicable(python_text):
+            kept.append(case)
+        else:
+            dropped.append(case.case_id)
+    return kept, dropped
+
+
+def check_ri_inputs(cases: list[Case], input_form: str, variants: list[str], input_dir: Path) -> None:
+    """Fail before any calculation if an RI setting cannot be added to a selected input."""
+    for case in cases:
+        for form, filename, _ in selected_inputs(case, input_form):
+            text = (input_dir / filename).read_text(encoding="utf-8")
+            for variant in variants:
+                try:
+                    apply_ri(text, form, variant)
+                except ValueError as error:
+                    raise SystemExit(f"{filename}: {error}") from error
+
+
+RI_PROBE = (
+    "import importlib.util as u, pathlib; s = u.find_spec('veloxchem'); "
+    "print('RI-UNIFIED' if s and 'self.ri = ' in pathlib.Path(s.submodule_search_locations[0], 'scfdriver.py').read_text() else 'RI-OLD')"
+)
+
+
+def build_has_unified_ri(build: Build) -> bool:
+    """Read the installed VeloxChem source for the unified ``ri`` keyword; nothing is imported or run."""
+    try:
+        completed = subprocess.run([*build.python_prefix, "-c", RI_PROBE], capture_output=True, text=True, timeout=180)
+    except (OSError, subprocess.TimeoutExpired):
+        return False
+    return completed.returncode == 0 and completed.stdout.strip().endswith("RI-UNIFIED")
 
 
 def plan_extension(
@@ -406,6 +477,7 @@ def archive_outputs(work_dir: Path, artifact_dir: Path, output_stem: str) -> tup
     return copied_h5, copied_out, removed_checkpoints
 
 
+@_track_calculation
 def run_one(
     system_index: int,
     system_total: int,
@@ -428,6 +500,10 @@ def run_one(
 
     source_dir = input_dir if input_dir is not None else INPUT_DIR
     shutil.copy2(source_dir / input_file, work_dir / input_file)
+    if build.ri_variant:
+        # The frozen snapshot stays untouched; only the copy that runs carries the explicit RI setting.
+        original = (work_dir / input_file).read_text(encoding="utf-8")
+        (work_dir / input_file).write_text(apply_ri(original, input_form, build.ri_variant), encoding="utf-8")
     for support_file in case.support_files:
         shutil.copy2(source_dir / support_file, work_dir / support_file)
 
@@ -449,7 +525,7 @@ def run_one(
             process = subprocess.Popen(
                 command,
                 cwd=work_dir,
-                env=os.environ.copy(),
+                env=calculation_tracking.environment() if calculation_tracking else os.environ.copy(),
                 stdout=log,
                 stderr=subprocess.STDOUT,
             )
@@ -509,6 +585,8 @@ def run_one(
         "artifact_directory": str(artifact_dir.relative_to(run_root)),
         "terminal_log": str((artifact_dir / "terminal.log").relative_to(run_root)),
         "command": json.dumps(command),
+        "ri_variant": build.ri_variant,
+        "run_input_sha256": sha256_file(work_dir / input_file),
     }
     print(
         f"[{system_index}/{system_total}] {case.case_id} | {build.name} | "
@@ -541,6 +619,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--conda-vlx", help="Command prefix, e.g. 'conda run -n vlxsrc vlx'.")
     parser.add_argument("--master-python", help="Command prefix for Python using the master build.")
     parser.add_argument("--master-vlx", help="Command prefix for the master vlx executable.")
+    parser.add_argument("--ri", action="append", choices=sorted(RI_VARIANTS),
+                        help="Run each selected build once per RI variant (repeat for both). The setting is added "
+                             "explicitly to the copy that runs; the examples themselves carry no RI setting.")
     return parser.parse_args()
 
 
@@ -558,6 +639,8 @@ def main() -> int:
         raise SystemExit("--confirm-batch-finished requires --extend-results")
     if args.recover_stale_lock and not args.extend_results:
         raise SystemExit("--recover-stale-lock requires --extend-results")
+    if args.ri and args.extend_results:
+        raise SystemExit("--ri cannot be combined with --extend-results")
     if args.execute and args.extend_results and not args.confirm_batch_finished:
         raise SystemExit("Appending calculations requires --confirm-batch-finished")
     if args.repeat < 1:
@@ -598,6 +681,13 @@ def main() -> int:
         print(f"Coherence preflight passed for {len(cases)} selected systems. No calculations launched.")
         return 0
     build_names = args.build or ["conda", "master"]
+    if args.ri:
+        cases, skipped = ri_cases(cases)
+        if skipped:
+            print("RI not applicable (the Python example creates no SCF driver, so both forms are skipped): "
+                  + ", ".join(skipped))
+        check_ri_inputs(cases, args.input_form, args.ri, INPUT_DIR)
+        build_names = [ri_build_name(name, variant) for name in build_names for variant in args.ri]
     entries = plan(cases, build_names, args.input_form, args.repeat)
     if not entries:
         raise SystemExit("No runs selected")
@@ -625,6 +715,12 @@ def main() -> int:
         return 0
 
     builds = make_builds(args)
+    if args.ri:
+        for prefix in {build.python_prefix for build in builds}:
+            probe = next(build for build in builds if build.python_prefix == prefix)
+            if not build_has_unified_ri(probe):
+                raise SystemExit(f"{' '.join(prefix)}: this VeloxChem has no unified 'ri' keyword; "
+                                 "RI variants need a recent master/conda build")
     if args.extend_results:
         if len(builds) != 1:
             raise SystemExit("A same-batch extension requires exactly one explicitly selected build")
@@ -764,6 +860,7 @@ def main() -> int:
     timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     run_root = args.results_dir.expanduser().resolve() / timestamp
     run_root.mkdir(parents=True, exist_ok=False)
+    print(f"RESULTS DIRECTORY {run_root}", flush=True)
     snapshot_dir = run_root / "inputs"
     snapshot_dir.mkdir()
     snapshot_files = {
@@ -816,6 +913,7 @@ def main() -> int:
         },
         "repeat": args.repeat,
         "input_form": args.input_form,
+        "ri_variants": args.ri or [],
     }
     (run_root / "run_metadata.json").write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
 

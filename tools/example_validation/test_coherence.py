@@ -49,6 +49,6 @@ class CoherenceTests(unittest.TestCase):
             for case in cases:
                 for filename in [case.python_file, case.inp_file]:
                     shutil.copy2(run.INPUT_DIR / filename, root / filename)
-            self.assertIn("ri_coulomb: yes", (root / "esca-xps.inp").read_text())
+            self.assertNotIn("ri_coulomb", (root / "esca-xps.inp").read_text())
             self.assertIn("photon_energy: 10.142812920480777", (root / "esca-rixs.inp").read_text())
             coherence.validate_cases(cases, root)

@@ -138,7 +138,7 @@ Original archived results must not be relabeled as corrected calculations:
 | pna-tpacs | Match Python's 0.05–0.1075 grid in steps of 0.0025 |
 | acro-raman, acro-rr | Disable the additional default IR task |
 | pna-ES-dipole | Exclude the non-equivalent `.inp` form; retain Python state 1 only |
-| esca-xps | Enable RI Coulomb, matching Python |
+| esca-xps | RI setting removed from both forms; RI is chosen per run (`--ri`) |
 | esca-rixs | One photon energy, 10.142812920480777 a.u., matching 276 eV in Python |
 
 The original archived source snapshot (when available) remains the authority for
@@ -177,6 +177,27 @@ The original `eth-smd` attempts failed with
 because `vlxsrc` had NetworkX 2.8.8. NetworkX was upgraded to 3.6.1 with pip
 (`pip install --no-deps networkx==3.6.1`, matching `vlxenv`; VeloxChem needs
 >= 3.1, < 3.7), and both SMD forms were rerun successfully as attempt 2.
+
+## Choosing RI per run
+
+The curated examples carry no RI setting (the manual shows them without one). To compare RI choices, run
+with `--ri` (repeat for both):
+
+```bash
+python tools/example_validation/run.py --build conda --ri no-ri --ri ri-jk --case biphenyl-scf
+```
+
+Each selected build then runs once per variant, as the separate builds `conda-no-ri` and `conda-ri-jk`, so
+the comparison console pairs them like any two builds. The setting is added only to the copy that runs
+(`ri: no`/`ri: yes` in `@method settings`, `driver.ri = False/True` after every SCF driver); the frozen
+input snapshot is untouched, and `runs.csv` records `ri_variant` and the SHA-256 of the input as run
+(`run_input_sha256`). `ri = yes` lets the build choose: RI-JK for HF and hybrid functionals, RI-J for pure
+functionals. The saved HDF5 records what was used (`setting_scf_ri*`, including `ri_fallback`).
+
+An example that already sets RI itself is refused, and cases whose Python example creates no SCF driver
+(h2o-esp, h2o-resp, pro-resp-bw) are skipped. `--ri` needs a build with the unified `ri` keyword (the
+runner checks the installed `scfdriver.py` as text before running), and cannot be combined with
+`--extend-results`.
 
 ## Extracting metrics from an existing batch
 

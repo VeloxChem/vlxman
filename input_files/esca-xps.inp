@@ -5,7 +5,6 @@ task: xps
 @method settings
 xcfun: pbe
 basis: def2-svp
-ri_coulomb: yes
 @end
 
 @xps
