@@ -1,0 +1,66 @@
+         Reference: C. Li, M. S. G. Ahlquist, MOFBuilder: automated end-to-end modeling of MOF dynamics for
+         high-throughput screening, npj Comput. Mater., 2026, 12, 156
+         . https://doi.org/10.1038/s41524-026-02086-x
+                                                                                                                          
+* Info * MOF family UIO-66 is selected                                                                                    
+* Info * node connectivity: 12                                                                                            
+* Info * linker topic: 2                                                                                                  
+* Info * available metal nodes: ['Zr', 'Hf']                                                                              
+* Info * Searching template cif files in /home/vlind06/miniconda3/envs/vlxenv_always_master/lib/python3.14/site-packages/veloxchem/database/template_database...
+* Info * fcu.cif is found and will be used for MOF building                                                               
+* Info * Spacegroup: Fm-3m                                                                                                
+* Info * fetching Vertex from /home/vlind06/miniconda3/envs/vlxenv_always_master/lib/python3.14/site-packages/veloxchem/database/template_database/fcu.cif
+* Info * fetching Edge from /home/vlind06/miniconda3/envs/vlxenv_always_master/lib/python3.14/site-packages/veloxchem/database/template_database/fcu.cif
+* Info * Net created from /home/vlind06/miniconda3/envs/vlxenv_always_master/lib/python3.14/site-packages/veloxchem/database/template_database/fcu.cif with 28 nodes and 42 edges.
+* Info * This net fits a 12-connected node with 2-connected linker Framework.                                             
+!========================================================================================================================!
+* Info * Processing linker data ...                                                                                       
+* Info * Linker topic: 2                                                                                                  
+* Info * Linker processing completed.                                                                                     
+* Info * Found the file including ['12c', 'Zr']: 12c_Zr.pdb                                                               
+* Info * No dummy atoms to add.                                                                                           
+* Info * No dummy atoms to add.                                                                                           
+* Info * Found 6 metal nodes, 32 oxygen nodes, 4 hydrogen nodes.                                                          
+* Info * Adding dummy atoms to node...                                                                                    
+* Info * Found the file including ['acetate']: acetate.pdb                                                                
+!========================================================================================================================!
+* Info * Start to optimize the node rotations and cell parameters                                                         
+* Info * constant_length: 1.54                                                                                            
+* Info * Rotations optimization information:                                                                              
+* Info * opt_method:, L-BFGS-B                                                                                            
+* Info * maxfun:, 15000                                                                                                   
+* Info * maxiter:, 15000                                                                                                  
+* Info * eps:, 1e-08                                                                                                      
+* Info * Number of nodes to optimize:, 28                                                                                 
+* Info * 
+                                                                                                                
+!========================================================================================================================!
+* Info * Rotation Optimization (stage 1)                                                                                  
+* Info * --------------------                                                                                             
+* Info * Rotation Optimization (stage 2)                                                                                  
+!========================================================================================================================!
+* Info * --------------------------------------------------------------------------------                                 
+* Info * Start to optimize the cell parameters to fit the target MOF cell                                                 
+* Info * --------------------------------------------------------------------------------                                 
+* Info * Optimized New Cell Parameters: [41.6242 14.1421 14.1421 90.     90.     90.    ]
+Template Cell Parameters: [14.1421, 14.1421, 14.1421, 90.0, 90.0, 90.0]
+* Info * Note: Cell shape is fixed during optimization.                                                                   
+* Info * --------------------------------------------------------------------------------                                 
+* Info * Finished the cell parameters optimization                                                                        
+* Info * --------------------------------------------------------------------------------                                 
+* Info * --------------------------------                                                                                 
+* Info * Finished optimizing the node rotations and cell parameters                                                       
+!========================================================================================================================!
+* Info * building supercell graph...                                                                                      
+* Info * supercell cell info: [np.float64(41.6242), np.float64(41.6242), np.float64(41.6242), np.float64(90.0), np.float64(90.0), np.float64(90.0)]
+* Info * main fragment of the eG kept                                                                                     
+* Info * trying removing items: []                                                                                        
+* Info * removing nodes/linkers: []                                                                                       
+* Info * update unsaturated nodes                                                                                         
+* Info * Writing output files to uio66_pristine.*                                                                         
+* Info * trying removing items: [18, 24, 30, 36]                                                                          
+* Info * removing nodes/linkers: ['EDGE_18', 'EDGE_24', 'EDGE_30', 'EDGE_36']                                             
+* Info * node EDGE_18 removed                                                                                             
+* Info * node EDGE_30 removed                                                                                             
+* Info * update unsaturated nodes                                                                                         
+* Info * Writing output files to uio66_defect.*                                                                           

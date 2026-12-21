@@ -1,0 +1,1122 @@
+* Info * Sum of partial charges is not a whole number.                                                                    
+* Info * Compensating by removing 4.000e-06 from the largest charge.                                                      
+                                                                                                                          
+* Info * Using GAFF (v2.11) parameters.                                                                                   
+         Reference: J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, D. A. Case, J. Comput. Chem. 2004,
+         25, 1157-1174.
+                                                                                                                          
+* Info * Updated bond length 10-14 (cc-ss) to 0.169 nm                                                                    
+* Info * Updated bond length 13-14 (cc-ss) to 0.168 nm                                                                    
+* Info * Updated bond length 36-37 (os-c3) to 0.138 nm                                                                    
+* Info * Updated bond length 43-44 (os-c3) to 0.138 nm                                                                    
+* Info * Updated bond length 51-57 (ca-cc) to 0.151 nm                                                                    
+* Info * Updated bond length 57-61 (cc-ss) to 0.169 nm                                                                    
+* Info * Updated bond length 60-61 (cd-ss) to 0.168 nm                                                                    
+* Info * Updated bond length 60-106 (cd-ca) to 0.151 nm                                                                   
+* Info * Updated bond length 84-85 (os-c3) to 0.138 nm                                                                    
+* Info * Updated bond length 91-92 (os-c3) to 0.138 nm                                                                    
+* Info * Updated bond length 103-110 (ca-cc) to 0.151 nm                                                                  
+* Info * Updated bond length 110-114 (cc-ss) to 0.169 nm                                                                  
+* Info * Updated bond length 113-114 (cc-ss) to 0.169 nm                                                                  
+* Info * Updated bond length 113-154 (cc-ca) to 0.151 nm                                                                  
+* Info * Updated bond length 136-137 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 143-144 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 151-157 (ca-cc) to 0.151 nm                                                                  
+* Info * Updated bond length 157-161 (cc-ss) to 0.169 nm                                                                  
+* Info * Updated bond length 160-161 (cc-ss) to 0.169 nm                                                                  
+* Info * Updated bond length 160-204 (cc-ca) to 0.151 nm                                                                  
+* Info * Updated bond length 184-185 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 191-192 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 201-208 (ca-cc) to 0.151 nm                                                                  
+* Info * Updated bond length 208-212 (cc-ss) to 0.169 nm                                                                  
+* Info * Updated bond length 211-212 (cc-ss) to 0.169 nm                                                                  
+* Info * Updated bond length 211-252 (cc-ca) to 0.151 nm                                                                  
+* Info * Updated bond length 234-235 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 241-242 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 249-255 (ca-cc) to 0.151 nm                                                                  
+* Info * Updated bond length 255-259 (cc-ss) to 0.169 nm                                                                  
+* Info * Updated bond length 258-259 (cc-ss) to 0.169 nm                                                                  
+* Info * Updated bond length 258-304 (cc-ca) to 0.151 nm                                                                  
+* Info * Updated bond length 282-283 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 289-290 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 301-308 (ca-cc) to 0.151 nm                                                                  
+* Info * Updated bond length 308-312 (cc-ss) to 0.169 nm                                                                  
+* Info * Updated bond length 311-312 (cc-ss) to 0.168 nm                                                                  
+* Info * Updated bond length 334-335 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 341-342 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 355-359 (cc-ss) to 0.169 nm                                                                  
+* Info * Updated bond length 358-359 (cd-ss) to 0.168 nm                                                                  
+* Info * Updated bond length 382-383 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond length 389-390 (os-c3) to 0.138 nm                                                                  
+* Info * Updated bond angle 3-10-11 (ca-cc-cd) to 129.147 deg                                                             
+* Info * Updated bond angle 12-13-54 (cd-cc-ca) to 126.821 deg                                                            
+* Info * Updated bond angle 51-57-58 (ca-cc-cd) to 129.494 deg                                                            
+* Info * Updated bond angle 59-60-61 (cd-cd-ss) to 105.976 deg                                                            
+* Info * Updated bond angle 59-60-106 (cd-cd-ca) to 127.140 deg                                                           
+* Info * Updated bond angle 103-110-111 (ca-cc-cd) to 129.577 deg                                                         
+* Info * Updated bond angle 112-113-154 (cd-cc-ca) to 127.147 deg                                                         
+* Info * Updated bond angle 151-157-158 (ca-cc-cd) to 129.113 deg                                                         
+* Info * Updated bond angle 159-160-204 (cd-cc-ca) to 126.734 deg                                                         
+* Info * Updated bond angle 201-208-209 (ca-cc-cd) to 128.625 deg                                                         
+* Info * Updated bond angle 210-211-252 (cd-cc-ca) to 126.063 deg                                                         
+* Info * Updated bond angle 249-255-256 (ca-cc-cd) to 128.947 deg                                                         
+* Info * Updated bond angle 257-258-304 (cd-cc-ca) to 126.537 deg                                                         
+* Info * Updated bond angle 301-308-309 (ca-cc-cd) to 129.285 deg                                                         
+* Info * Updated bond angle 310-311-352 (cd-cc-ca) to 126.759 deg                                                         
+* Info * Updated bond angle 349-355-356 (ca-cc-cc) to 128.976 deg                                                         
+* Info * Updated bond angle 356-355-359 (cc-cc-ss) to 106.576 deg                                                         
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cp is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cq is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cp is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cq is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cp is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cq is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cp is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cq is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cp is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cq is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cp is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cq is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cp is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cq is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cp is not available.                                                 
+***********                                                                                                               
+***********                                                                                                               
+* Warning * MMForceFieldGenerator: dihedral ca-nb-cq-cq is not available.                                                 
+***********                                                                                                               
+* Info * System parameters written to tq-polymer_system.xml                                                               
+* Info * System coordinates written to tq-polymer_system.pdb                                                              
+* Info * Minimized energy: 1651.6469788634029                                                                             
+* Info * Saved coordinates for step 200                                                                                   
+* Info * Minimized energy: 1656.601360732264                                                                              
+* Info * Saved coordinates for step 400                                                                                   
+* Info * Minimized energy: 1664.520787236516                                                                              
+* Info * Saved coordinates for step 600                                                                                   
+* Info * Minimized energy: 1665.9583250924904                                                                             
+* Info * Saved coordinates for step 800                                                                                   
+* Info * Minimized energy: 1674.2516040185592                                                                             
+* Info * Saved coordinates for step 1000                                                                                  
+* Info * Minimized energy: 1670.00353525906                                                                               
+* Info * Saved coordinates for step 1200                                                                                  
+* Info * Minimized energy: 1674.0164649491974                                                                             
+* Info * Saved coordinates for step 1400                                                                                  
+* Info * Minimized energy: 1731.2639398203694                                                                             
+* Info * Saved coordinates for step 1600                                                                                  
+* Info * Minimized energy: 1698.7488545887227                                                                             
+* Info * Saved coordinates for step 1800                                                                                  
+* Info * Minimized energy: 1711.6615451193386                                                                             
+* Info * Saved coordinates for step 2000                                                                                  
+* Info * Minimized energy: 1717.31417309982                                                                               
+* Info * Saved coordinates for step 2200                                                                                  
+* Info * Minimized energy: 1734.3247451457019                                                                             
+* Info * Saved coordinates for step 2400                                                                                  
+* Info * Minimized energy: 1680.5053961267665                                                                             
+* Info * Saved coordinates for step 2600                                                                                  
+* Info * Minimized energy: 1681.6522993225124                                                                             
+* Info * Saved coordinates for step 2800                                                                                  
+* Info * Minimized energy: 1700.7048790146114                                                                             
+* Info * Saved coordinates for step 3000                                                                                  
+* Info * Minimized energy: 1703.442664939733                                                                              
+* Info * Saved coordinates for step 3200                                                                                  
+* Info * Minimized energy: 1708.7673121394764                                                                             
+* Info * Saved coordinates for step 3400                                                                                  
+* Info * Minimized energy: 1696.546414611394                                                                              
+* Info * Saved coordinates for step 3600                                                                                  
+* Info * Minimized energy: 1667.988189519025                                                                              
+* Info * Saved coordinates for step 3800                                                                                  
+* Info * Minimized energy: 1683.5479086163486                                                                             
+* Info * Saved coordinates for step 4000                                                                                  
+* Info * Minimized energy: 1680.6899276170498                                                                             
+* Info * Saved coordinates for step 4200                                                                                  
+* Info * Minimized energy: 1666.0544705042819                                                                             
+* Info * Saved coordinates for step 4400                                                                                  
+* Info * Minimized energy: 1673.898866257985                                                                              
+* Info * Saved coordinates for step 4600                                                                                  
+* Info * Minimized energy: 1687.5518282847002                                                                             
+* Info * Saved coordinates for step 4800                                                                                  
+* Info * Minimized energy: 1707.4377385414414                                                                             
+* Info * Saved coordinates for step 5000                                                                                  
+* Info * Minimized energy: 1693.9530257563435                                                                             
+* Info * Saved coordinates for step 5200                                                                                  
+* Info * Minimized energy: 1685.7896190092954                                                                             
+* Info * Saved coordinates for step 5400                                                                                  
+* Info * Minimized energy: 1750.8331391508088                                                                             
+* Info * Saved coordinates for step 5600                                                                                  
+* Info * Minimized energy: 1673.8672175533893                                                                             
+* Info * Saved coordinates for step 5800                                                                                  
+* Info * Minimized energy: 1662.1572100674698                                                                             
+* Info * Saved coordinates for step 6000                                                                                  
+* Info * Minimized energy: 1665.7521412164688                                                                             
+* Info * Saved coordinates for step 6200                                                                                  
+* Info * Minimized energy: 1692.9883775350613                                                                             
+* Info * Saved coordinates for step 6400                                                                                  
+* Info * Minimized energy: 1707.4201478012171                                                                             
+* Info * Saved coordinates for step 6600                                                                                  
+* Info * Minimized energy: 1697.0763860515435                                                                             
+* Info * Saved coordinates for step 6800                                                                                  
+* Info * Minimized energy: 1662.5416111495456                                                                             
+* Info * Saved coordinates for step 7000                                                                                  
+* Info * Minimized energy: 1652.49383425979                                                                               
+* Info * Saved coordinates for step 7200                                                                                  
+* Info * Minimized energy: 1675.7787816645036                                                                             
+* Info * Saved coordinates for step 7400                                                                                  
+* Info * Minimized energy: 1651.1951668435433                                                                             
+* Info * Saved coordinates for step 7600                                                                                  
+* Info * Minimized energy: 1695.4548470784682                                                                             
+* Info * Saved coordinates for step 7800                                                                                  
+* Info * Minimized energy: 1643.3713166625428                                                                             
+* Info * Saved coordinates for step 8000                                                                                  
+* Info * Minimized energy: 1675.3993514014005                                                                             
+* Info * Saved coordinates for step 8200                                                                                  
+* Info * Minimized energy: 1638.263632229043                                                                              
+* Info * Saved coordinates for step 8400                                                                                  
+* Info * Minimized energy: 1643.271150516326                                                                              
+* Info * Saved coordinates for step 8600                                                                                  
+* Info * Minimized energy: 1654.8237427748802                                                                             
+* Info * Saved coordinates for step 8800                                                                                  
+* Info * Minimized energy: 1677.7022586260866                                                                             
+* Info * Saved coordinates for step 9000                                                                                  
+* Info * Minimized energy: 1669.6693078025721                                                                             
+* Info * Saved coordinates for step 9200                                                                                  
+* Info * Minimized energy: 1691.6723778705705                                                                             
+* Info * Saved coordinates for step 9400                                                                                  
+* Info * Minimized energy: 1676.971467760034                                                                              
+* Info * Saved coordinates for step 9600                                                                                  
+* Info * Minimized energy: 1665.850366483146                                                                              
+* Info * Saved coordinates for step 9800                                                                                  
+* Info * Minimized energy: 1694.9523853919372                                                                             
+* Info * Saved coordinates for step 10000                                                                                 
+* Info * Minimized energy: 1705.8498892829782                                                                             
+* Info * Saved coordinates for step 10200                                                                                 
+* Info * Minimized energy: 1701.927952767219                                                                              
+* Info * Saved coordinates for step 10400                                                                                 
+* Info * Minimized energy: 1687.209823457798                                                                              
+* Info * Saved coordinates for step 10600                                                                                 
+* Info * Minimized energy: 1666.2066488214732                                                                             
+* Info * Saved coordinates for step 10800                                                                                 
+* Info * Minimized energy: 1663.5449274331327                                                                             
+* Info * Saved coordinates for step 11000                                                                                 
+* Info * Minimized energy: 1680.793880120313                                                                              
+* Info * Saved coordinates for step 11200                                                                                 
+* Info * Minimized energy: 1713.5107003859928                                                                             
+* Info * Saved coordinates for step 11400                                                                                 
+* Info * Minimized energy: 1720.1104339331132                                                                             
+* Info * Saved coordinates for step 11600                                                                                 
+* Info * Minimized energy: 1679.4540915794414                                                                             
+* Info * Saved coordinates for step 11800                                                                                 
+* Info * Minimized energy: 1678.3148322809948                                                                             
+* Info * Saved coordinates for step 12000                                                                                 
+* Info * Minimized energy: 1701.782205413706                                                                              
+* Info * Saved coordinates for step 12200                                                                                 
+* Info * Minimized energy: 1679.8088764895735                                                                             
+* Info * Saved coordinates for step 12400                                                                                 
+* Info * Minimized energy: 1656.2900962341096                                                                             
+* Info * Saved coordinates for step 12600                                                                                 
+* Info * Minimized energy: 1672.6595168073632                                                                             
+* Info * Saved coordinates for step 12800                                                                                 
+* Info * Minimized energy: 1666.1993293616356                                                                             
+* Info * Saved coordinates for step 13000                                                                                 
+* Info * Minimized energy: 1660.3928063080427                                                                             
+* Info * Saved coordinates for step 13200                                                                                 
+* Info * Minimized energy: 1671.5713909976907                                                                             
+* Info * Saved coordinates for step 13400                                                                                 
+* Info * Minimized energy: 1716.1715777002357                                                                             
+* Info * Saved coordinates for step 13600                                                                                 
+* Info * Minimized energy: 1721.3835557635246                                                                             
+* Info * Saved coordinates for step 13800                                                                                 
+* Info * Minimized energy: 1708.6784471152                                                                                
+* Info * Saved coordinates for step 14000                                                                                 
+* Info * Minimized energy: 1641.8629594919319                                                                             
+* Info * Saved coordinates for step 14200                                                                                 
+* Info * Minimized energy: 1658.1984882137892                                                                             
+* Info * Saved coordinates for step 14400                                                                                 
+* Info * Minimized energy: 1652.8034514061062                                                                             
+* Info * Saved coordinates for step 14600                                                                                 
+* Info * Minimized energy: 1677.1193320002794                                                                             
+* Info * Saved coordinates for step 14800                                                                                 
+* Info * Minimized energy: 1676.193219842249                                                                              
+* Info * Saved coordinates for step 15000                                                                                 
+* Info * Minimized energy: 1661.8756107655265                                                                             
+* Info * Saved coordinates for step 15200                                                                                 
+* Info * Minimized energy: 1691.9084120453213                                                                             
+* Info * Saved coordinates for step 15400                                                                                 
+* Info * Minimized energy: 1700.800620553832                                                                              
+* Info * Saved coordinates for step 15600                                                                                 
+* Info * Minimized energy: 1746.9478379986913                                                                             
+* Info * Saved coordinates for step 15800                                                                                 
+* Info * Minimized energy: 1741.32594316841                                                                               
+* Info * Saved coordinates for step 16000                                                                                 
+* Info * Minimized energy: 1717.4431735555231                                                                             
+* Info * Saved coordinates for step 16200                                                                                 
+* Info * Minimized energy: 1675.4676489188469                                                                             
+* Info * Saved coordinates for step 16400                                                                                 
+* Info * Minimized energy: 1722.4873988387244                                                                             
+* Info * Saved coordinates for step 16600                                                                                 
+* Info * Minimized energy: 1676.7812202056634                                                                             
+* Info * Saved coordinates for step 16800                                                                                 
+* Info * Minimized energy: 1675.7076888778581                                                                             
+* Info * Saved coordinates for step 17000                                                                                 
+* Info * Minimized energy: 1698.0768363461846                                                                             
+* Info * Saved coordinates for step 17200                                                                                 
+* Info * Minimized energy: 1708.2990809258563                                                                             
+* Info * Saved coordinates for step 17400                                                                                 
+* Info * Minimized energy: 1717.619225224528                                                                              
+* Info * Saved coordinates for step 17600                                                                                 
+* Info * Minimized energy: 1760.7448843903555                                                                             
+* Info * Saved coordinates for step 17800                                                                                 
+* Info * Minimized energy: 1738.540958818726                                                                              
+* Info * Saved coordinates for step 18000                                                                                 
+* Info * Minimized energy: 1763.3489531116907                                                                             
+* Info * Saved coordinates for step 18200                                                                                 
+* Info * Minimized energy: 1752.9845130457927                                                                             
+* Info * Saved coordinates for step 18400                                                                                 
+* Info * Minimized energy: 1728.1145276478574                                                                             
+* Info * Saved coordinates for step 18600                                                                                 
+* Info * Minimized energy: 1726.996537932078                                                                              
+* Info * Saved coordinates for step 18800                                                                                 
+* Info * Minimized energy: 1741.6219834838944                                                                             
+* Info * Saved coordinates for step 19000                                                                                 
+* Info * Minimized energy: 1720.141711905819                                                                              
+* Info * Saved coordinates for step 19200                                                                                 
+* Info * Minimized energy: 1748.2277618345302                                                                             
+* Info * Saved coordinates for step 19400                                                                                 
+* Info * Minimized energy: 1737.395421311018                                                                              
+* Info * Saved coordinates for step 19600                                                                                 
+* Info * Minimized energy: 1751.2843341995056                                                                             
+* Info * Saved coordinates for step 19800                                                                                 
+* Info * Minimized energy: 1756.7494658424482                                                                             
+* Info * Saved coordinates for step 20000                                                                                 
+* Info * Minimized energy: 1720.5888526513647                                                                             
+* Info * Saved coordinates for step 20200                                                                                 
+* Info * Minimized energy: 1714.7168885442134                                                                             
+* Info * Saved coordinates for step 20400                                                                                 
+* Info * Minimized energy: 1705.967558996847                                                                              
+* Info * Saved coordinates for step 20600                                                                                 
+* Info * Minimized energy: 1708.112915401628                                                                              
+* Info * Saved coordinates for step 20800                                                                                 
+* Info * Minimized energy: 1718.5482003428197                                                                             
+* Info * Saved coordinates for step 21000                                                                                 
+* Info * Minimized energy: 1663.3930578690117                                                                             
+* Info * Saved coordinates for step 21200                                                                                 
+* Info * Minimized energy: 1691.4454002667685                                                                             
+* Info * Saved coordinates for step 21400                                                                                 
+* Info * Minimized energy: 1725.9359239918256                                                                             
+* Info * Saved coordinates for step 21600                                                                                 
+* Info * Minimized energy: 1691.9921887537519                                                                             
+* Info * Saved coordinates for step 21800                                                                                 
+* Info * Minimized energy: 1667.8711031649043                                                                             
+* Info * Saved coordinates for step 22000                                                                                 
+* Info * Minimized energy: 1694.3381571090047                                                                             
+* Info * Saved coordinates for step 22200                                                                                 
+* Info * Minimized energy: 1696.2418509149647                                                                             
+* Info * Saved coordinates for step 22400                                                                                 
+* Info * Minimized energy: 1668.7517922847057                                                                             
+* Info * Saved coordinates for step 22600                                                                                 
+* Info * Minimized energy: 1677.564436909268                                                                              
+* Info * Saved coordinates for step 22800                                                                                 
+* Info * Minimized energy: 1684.2085982548954                                                                             
+* Info * Saved coordinates for step 23000                                                                                 
+* Info * Minimized energy: 1660.0574278525569                                                                             
+* Info * Saved coordinates for step 23200                                                                                 
+* Info * Minimized energy: 1687.5861158240068                                                                             
+* Info * Saved coordinates for step 23400                                                                                 
+* Info * Minimized energy: 1670.3154981178673                                                                             
+* Info * Saved coordinates for step 23600                                                                                 
+* Info * Minimized energy: 1674.577760709528                                                                              
+* Info * Saved coordinates for step 23800                                                                                 
+* Info * Minimized energy: 1669.7886126282197                                                                             
+* Info * Saved coordinates for step 24000                                                                                 
+* Info * Minimized energy: 1642.22308475487                                                                               
+* Info * Saved coordinates for step 24200                                                                                 
+* Info * Minimized energy: 1642.9197537552168                                                                             
+* Info * Saved coordinates for step 24400                                                                                 
+* Info * Minimized energy: 1646.194044333933                                                                              
+* Info * Saved coordinates for step 24600                                                                                 
+* Info * Minimized energy: 1659.3282430789106                                                                             
+* Info * Saved coordinates for step 24800                                                                                 
+* Info * Minimized energy: 1649.4887168701698                                                                             
+* Info * Saved coordinates for step 25000                                                                                 
+* Info * Minimized energy: 1635.183695615926                                                                              
+* Info * Saved coordinates for step 25200                                                                                 
+* Info * Minimized energy: 1695.2853584247575                                                                             
+* Info * Saved coordinates for step 25400                                                                                 
+* Info * Minimized energy: 1686.0296996867821                                                                             
+* Info * Saved coordinates for step 25600                                                                                 
+* Info * Minimized energy: 1721.9725875749318                                                                             
+* Info * Saved coordinates for step 25800                                                                                 
+* Info * Minimized energy: 1683.8671689790433                                                                             
+* Info * Saved coordinates for step 26000                                                                                 
+* Info * Minimized energy: 1659.7158886202928                                                                             
+* Info * Saved coordinates for step 26200                                                                                 
+* Info * Minimized energy: 1641.8128191103397                                                                             
+* Info * Saved coordinates for step 26400                                                                                 
+* Info * Minimized energy: 1659.8777556301418                                                                             
+* Info * Saved coordinates for step 26600                                                                                 
+* Info * Minimized energy: 1683.944887398066                                                                              
+* Info * Saved coordinates for step 26800                                                                                 
+* Info * Minimized energy: 1674.5378453339015                                                                             
+* Info * Saved coordinates for step 27000                                                                                 
+* Info * Minimized energy: 1677.2658602271324                                                                             
+* Info * Saved coordinates for step 27200                                                                                 
+* Info * Minimized energy: 1645.0206767051507                                                                             
+* Info * Saved coordinates for step 27400                                                                                 
+* Info * Minimized energy: 1681.642589677016                                                                              
+* Info * Saved coordinates for step 27600                                                                                 
+* Info * Minimized energy: 1662.3252856024574                                                                             
+* Info * Saved coordinates for step 27800                                                                                 
+* Info * Minimized energy: 1645.1702537704277                                                                             
+* Info * Saved coordinates for step 28000                                                                                 
+* Info * Minimized energy: 1665.6858581302686                                                                             
+* Info * Saved coordinates for step 28200                                                                                 
+* Info * Minimized energy: 1689.4816001806475                                                                             
+* Info * Saved coordinates for step 28400                                                                                 
+* Info * Minimized energy: 1650.1833924256148                                                                             
+* Info * Saved coordinates for step 28600                                                                                 
+* Info * Minimized energy: 1687.5094442388822                                                                             
+* Info * Saved coordinates for step 28800                                                                                 
+* Info * Minimized energy: 1690.9303152776943                                                                             
+* Info * Saved coordinates for step 29000                                                                                 
+* Info * Minimized energy: 1680.5693876053458                                                                             
+* Info * Saved coordinates for step 29200                                                                                 
+* Info * Minimized energy: 1703.8458850777567                                                                             
+* Info * Saved coordinates for step 29400                                                                                 
+* Info * Minimized energy: 1708.4882662222224                                                                             
+* Info * Saved coordinates for step 29600                                                                                 
+* Info * Minimized energy: 1689.4205858819307                                                                             
+* Info * Saved coordinates for step 29800                                                                                 
+* Info * Minimized energy: 1675.3763829885677                                                                             
+* Info * Saved coordinates for step 30000                                                                                 
+* Info * Minimized energy: 1705.6244328378125                                                                             
+* Info * Saved coordinates for step 30200                                                                                 
+* Info * Minimized energy: 1687.0229931928889                                                                             
+* Info * Saved coordinates for step 30400                                                                                 
+* Info * Minimized energy: 1663.958677408509                                                                              
+* Info * Saved coordinates for step 30600                                                                                 
+* Info * Minimized energy: 1644.1616925146218                                                                             
+* Info * Saved coordinates for step 30800                                                                                 
+* Info * Minimized energy: 1669.9987662369522                                                                             
+* Info * Saved coordinates for step 31000                                                                                 
+* Info * Minimized energy: 1630.8927914724006                                                                             
+* Info * Saved coordinates for step 31200                                                                                 
+* Info * Minimized energy: 1652.178773943084                                                                              
+* Info * Saved coordinates for step 31400                                                                                 
+* Info * Minimized energy: 1652.453541858287                                                                              
+* Info * Saved coordinates for step 31600                                                                                 
+* Info * Minimized energy: 1666.8384712732711                                                                             
+* Info * Saved coordinates for step 31800                                                                                 
+* Info * Minimized energy: 1648.9110691645847                                                                             
+* Info * Saved coordinates for step 32000                                                                                 
+* Info * Minimized energy: 1641.6717502434592                                                                             
+* Info * Saved coordinates for step 32200                                                                                 
+* Info * Minimized energy: 1650.6768807360165                                                                             
+* Info * Saved coordinates for step 32400                                                                                 
+* Info * Minimized energy: 1678.8016350223322                                                                             
+* Info * Saved coordinates for step 32600                                                                                 
+* Info * Minimized energy: 1653.0134387282699                                                                             
+* Info * Saved coordinates for step 32800                                                                                 
+* Info * Minimized energy: 1616.3414562524447                                                                             
+* Info * Saved coordinates for step 33000                                                                                 
+* Info * Minimized energy: 1648.2250784293124                                                                             
+* Info * Saved coordinates for step 33200                                                                                 
+* Info * Minimized energy: 1657.0560036306617                                                                             
+* Info * Saved coordinates for step 33400                                                                                 
+* Info * Minimized energy: 1669.3028252763834                                                                             
+* Info * Saved coordinates for step 33600                                                                                 
+* Info * Minimized energy: 1670.2658417377506                                                                             
+* Info * Saved coordinates for step 33800                                                                                 
+* Info * Minimized energy: 1651.8098239202795                                                                             
+* Info * Saved coordinates for step 34000                                                                                 
+* Info * Minimized energy: 1659.1353960600625                                                                             
+* Info * Saved coordinates for step 34200                                                                                 
+* Info * Minimized energy: 1616.9412187691228                                                                             
+* Info * Saved coordinates for step 34400                                                                                 
+* Info * Minimized energy: 1633.4621553776497                                                                             
+* Info * Saved coordinates for step 34600                                                                                 
+* Info * Minimized energy: 1625.8997336721884                                                                             
+* Info * Saved coordinates for step 34800                                                                                 
+* Info * Minimized energy: 1600.6061143352151                                                                             
+* Info * Saved coordinates for step 35000                                                                                 
+* Info * Minimized energy: 1661.995488409633                                                                              
+* Info * Saved coordinates for step 35200                                                                                 
+* Info * Minimized energy: 1701.994531365715                                                                              
+* Info * Saved coordinates for step 35400                                                                                 
+* Info * Minimized energy: 1682.078183378601                                                                              
+* Info * Saved coordinates for step 35600                                                                                 
+* Info * Minimized energy: 1686.6119903949486                                                                             
+* Info * Saved coordinates for step 35800                                                                                 
+* Info * Minimized energy: 1714.6307145782919                                                                             
+* Info * Saved coordinates for step 36000                                                                                 
+* Info * Minimized energy: 1696.483663431519                                                                              
+* Info * Saved coordinates for step 36200                                                                                 
+* Info * Minimized energy: 1680.5785642873225                                                                             
+* Info * Saved coordinates for step 36400                                                                                 
+* Info * Minimized energy: 1679.0811465784275                                                                             
+* Info * Saved coordinates for step 36600                                                                                 
+* Info * Minimized energy: 1670.5812215918545                                                                             
+* Info * Saved coordinates for step 36800                                                                                 
+* Info * Minimized energy: 1696.8549003673947                                                                             
+* Info * Saved coordinates for step 37000                                                                                 
+* Info * Minimized energy: 1705.1305261396135                                                                             
+* Info * Saved coordinates for step 37200                                                                                 
+* Info * Minimized energy: 1700.1595155725124                                                                             
+* Info * Saved coordinates for step 37400                                                                                 
+* Info * Minimized energy: 1721.0002369834524                                                                             
+* Info * Saved coordinates for step 37600                                                                                 
+* Info * Minimized energy: 1734.9178423418448                                                                             
+* Info * Saved coordinates for step 37800                                                                                 
+* Info * Minimized energy: 1726.5781013040807                                                                             
+* Info * Saved coordinates for step 38000                                                                                 
+* Info * Minimized energy: 1714.5163328100748                                                                             
+* Info * Saved coordinates for step 38200                                                                                 
+* Info * Minimized energy: 1673.0913880652338                                                                             
+* Info * Saved coordinates for step 38400                                                                                 
+* Info * Minimized energy: 1682.2262124278116                                                                             
+* Info * Saved coordinates for step 38600                                                                                 
+* Info * Minimized energy: 1676.3392086767074                                                                             
+* Info * Saved coordinates for step 38800                                                                                 
+* Info * Minimized energy: 1659.963754007184                                                                              
+* Info * Saved coordinates for step 39000                                                                                 
+* Info * Minimized energy: 1660.30924674461                                                                               
+* Info * Saved coordinates for step 39200                                                                                 
+* Info * Minimized energy: 1710.3902304818907                                                                             
+* Info * Saved coordinates for step 39400                                                                                 
+* Info * Minimized energy: 1722.8044253761525                                                                             
+* Info * Saved coordinates for step 39600                                                                                 
+* Info * Minimized energy: 1736.2368917914976                                                                             
+* Info * Saved coordinates for step 39800                                                                                 
+* Info * Minimized energy: 1713.4395294517371                                                                             
+* Info * Saved coordinates for step 40000                                                                                 
+* Info * Minimized energy: 1711.5160438712564                                                                             
+* Info * Saved coordinates for step 40200                                                                                 
+* Info * Minimized energy: 1697.9841448732664                                                                             
+* Info * Saved coordinates for step 40400                                                                                 
+* Info * Minimized energy: 1689.4082961158751                                                                             
+* Info * Saved coordinates for step 40600                                                                                 
+* Info * Minimized energy: 1688.0111519128143                                                                             
+* Info * Saved coordinates for step 40800                                                                                 
+* Info * Minimized energy: 1701.8172116014214                                                                             
+* Info * Saved coordinates for step 41000                                                                                 
+* Info * Minimized energy: 1696.1448163826199                                                                             
+* Info * Saved coordinates for step 41200                                                                                 
+* Info * Minimized energy: 1697.018614672344                                                                              
+* Info * Saved coordinates for step 41400                                                                                 
+* Info * Minimized energy: 1661.406520858629                                                                              
+* Info * Saved coordinates for step 41600                                                                                 
+* Info * Minimized energy: 1664.7630537941534                                                                             
+* Info * Saved coordinates for step 41800                                                                                 
+* Info * Minimized energy: 1673.421967112267                                                                              
+* Info * Saved coordinates for step 42000                                                                                 
+* Info * Minimized energy: 1659.8936712100312                                                                             
+* Info * Saved coordinates for step 42200                                                                                 
+* Info * Minimized energy: 1694.403895431869                                                                              
+* Info * Saved coordinates for step 42400                                                                                 
+* Info * Minimized energy: 1683.7488152059009                                                                             
+* Info * Saved coordinates for step 42600                                                                                 
+* Info * Minimized energy: 1701.2241954990689                                                                             
+* Info * Saved coordinates for step 42800                                                                                 
+* Info * Minimized energy: 1676.7976458124485                                                                             
+* Info * Saved coordinates for step 43000                                                                                 
+* Info * Minimized energy: 1708.6248898026179                                                                             
+* Info * Saved coordinates for step 43200                                                                                 
+* Info * Minimized energy: 1702.8537072245776                                                                             
+* Info * Saved coordinates for step 43400                                                                                 
+* Info * Minimized energy: 1701.8689580519233                                                                             
+* Info * Saved coordinates for step 43600                                                                                 
+* Info * Minimized energy: 1680.1962430529975                                                                             
+* Info * Saved coordinates for step 43800                                                                                 
+* Info * Minimized energy: 1693.301545378825                                                                              
+* Info * Saved coordinates for step 44000                                                                                 
+* Info * Minimized energy: 1694.6861833808798                                                                             
+* Info * Saved coordinates for step 44200                                                                                 
+* Info * Minimized energy: 1688.7301956135718                                                                             
+* Info * Saved coordinates for step 44400                                                                                 
+* Info * Minimized energy: 1708.7823225694424                                                                             
+* Info * Saved coordinates for step 44600                                                                                 
+* Info * Minimized energy: 1725.7818179493556                                                                             
+* Info * Saved coordinates for step 44800                                                                                 
+* Info * Minimized energy: 1724.956923334295                                                                              
+* Info * Saved coordinates for step 45000                                                                                 
+* Info * Minimized energy: 1743.4250695890455                                                                             
+* Info * Saved coordinates for step 45200                                                                                 
+* Info * Minimized energy: 1698.3324749309747                                                                             
+* Info * Saved coordinates for step 45400                                                                                 
+* Info * Minimized energy: 1718.4391931976004                                                                             
+* Info * Saved coordinates for step 45600                                                                                 
+* Info * Minimized energy: 1679.1112156822298                                                                             
+* Info * Saved coordinates for step 45800                                                                                 
+* Info * Minimized energy: 1688.1935093793077                                                                             
+* Info * Saved coordinates for step 46000                                                                                 
+* Info * Minimized energy: 1689.3125097241334                                                                             
+* Info * Saved coordinates for step 46200                                                                                 
+* Info * Minimized energy: 1713.6586092373602                                                                             
+* Info * Saved coordinates for step 46400                                                                                 
+* Info * Minimized energy: 1696.0638416943507                                                                             
+* Info * Saved coordinates for step 46600                                                                                 
+* Info * Minimized energy: 1680.1865240992204                                                                             
+* Info * Saved coordinates for step 46800                                                                                 
+* Info * Minimized energy: 1713.8998665837626                                                                             
+* Info * Saved coordinates for step 47000                                                                                 
+* Info * Minimized energy: 1684.539215698281                                                                              
+* Info * Saved coordinates for step 47200                                                                                 
+* Info * Minimized energy: 1673.9177502492237                                                                             
+* Info * Saved coordinates for step 47400                                                                                 
+* Info * Minimized energy: 1675.9024642635995                                                                             
+* Info * Saved coordinates for step 47600                                                                                 
+* Info * Minimized energy: 1670.0819466484827                                                                             
+* Info * Saved coordinates for step 47800                                                                                 
+* Info * Minimized energy: 1656.9706554048203                                                                             
+* Info * Saved coordinates for step 48000                                                                                 
+* Info * Minimized energy: 1679.4215322147231                                                                             
+* Info * Saved coordinates for step 48200                                                                                 
+* Info * Minimized energy: 1728.4169927538935                                                                             
+* Info * Saved coordinates for step 48400                                                                                 
+* Info * Minimized energy: 1712.975666853014                                                                              
+* Info * Saved coordinates for step 48600                                                                                 
+* Info * Minimized energy: 1717.3839539250996                                                                             
+* Info * Saved coordinates for step 48800                                                                                 
+* Info * Minimized energy: 1687.7836699237391                                                                             
+* Info * Saved coordinates for step 49000                                                                                 
+* Info * Minimized energy: 1664.959285818721                                                                              
+* Info * Saved coordinates for step 49200                                                                                 
+* Info * Minimized energy: 1666.2813490489289                                                                             
+* Info * Saved coordinates for step 49400                                                                                 
+* Info * Minimized energy: 1684.1012434822908                                                                             
+* Info * Saved coordinates for step 49600                                                                                 
+* Info * Minimized energy: 1711.768909646001                                                                              
+* Info * Saved coordinates for step 49800                                                                                 
+* Info * Minimized energy: 1674.6299802461344                                                                             
+* Info * Saved coordinates for step 50000                                                                                 
+* Info * Minimized energy: 1677.5934980091745                                                                             
+* Info * Saved coordinates for step 50200                                                                                 
+* Info * Minimized energy: 1687.7543521681816                                                                             
+* Info * Saved coordinates for step 50400                                                                                 
+* Info * Minimized energy: 1684.9676920907768                                                                             
+* Info * Saved coordinates for step 50600                                                                                 
+* Info * Minimized energy: 1688.1324087462158                                                                             
+* Info * Saved coordinates for step 50800                                                                                 
+* Info * Minimized energy: 1685.910519610446                                                                              
+* Info * Saved coordinates for step 51000                                                                                 
+* Info * Minimized energy: 1678.608328155629                                                                              
+* Info * Saved coordinates for step 51200                                                                                 
+* Info * Minimized energy: 1667.3758704496065                                                                             
+* Info * Saved coordinates for step 51400                                                                                 
+* Info * Minimized energy: 1701.3865820722187                                                                             
+* Info * Saved coordinates for step 51600                                                                                 
+* Info * Minimized energy: 1702.2296589941855                                                                             
+* Info * Saved coordinates for step 51800                                                                                 
+* Info * Minimized energy: 1690.0166085079381                                                                             
+* Info * Saved coordinates for step 52000                                                                                 
+* Info * Minimized energy: 1717.7904023726587                                                                             
+* Info * Saved coordinates for step 52200                                                                                 
+* Info * Minimized energy: 1690.6158028044877                                                                             
+* Info * Saved coordinates for step 52400                                                                                 
+* Info * Minimized energy: 1649.3795073023166                                                                             
+* Info * Saved coordinates for step 52600                                                                                 
+* Info * Minimized energy: 1660.2785592924395                                                                             
+* Info * Saved coordinates for step 52800                                                                                 
+* Info * Minimized energy: 1662.5673046916004                                                                             
+* Info * Saved coordinates for step 53000                                                                                 
+* Info * Minimized energy: 1678.7697237404818                                                                             
+* Info * Saved coordinates for step 53200                                                                                 
+* Info * Minimized energy: 1664.261237861272                                                                              
+* Info * Saved coordinates for step 53400                                                                                 
+* Info * Minimized energy: 1680.7252264280803                                                                             
+* Info * Saved coordinates for step 53600                                                                                 
+* Info * Minimized energy: 1683.9346408281326                                                                             
+* Info * Saved coordinates for step 53800                                                                                 
+* Info * Minimized energy: 1704.6723862579638                                                                             
+* Info * Saved coordinates for step 54000                                                                                 
+* Info * Minimized energy: 1696.9239668410335                                                                             
+* Info * Saved coordinates for step 54200                                                                                 
+* Info * Minimized energy: 1708.00776111184                                                                               
+* Info * Saved coordinates for step 54400                                                                                 
+* Info * Minimized energy: 1721.5898063046043                                                                             
+* Info * Saved coordinates for step 54600                                                                                 
+* Info * Minimized energy: 1711.1537909164933                                                                             
+* Info * Saved coordinates for step 54800                                                                                 
+* Info * Minimized energy: 1705.8214083665475                                                                             
+* Info * Saved coordinates for step 55000                                                                                 
+* Info * Minimized energy: 1732.4995875535585                                                                             
+* Info * Saved coordinates for step 55200                                                                                 
+* Info * Minimized energy: 1720.9032139237522                                                                             
+* Info * Saved coordinates for step 55400                                                                                 
+* Info * Minimized energy: 1719.434490636447                                                                              
+* Info * Saved coordinates for step 55600                                                                                 
+* Info * Minimized energy: 1716.1477312201152                                                                             
+* Info * Saved coordinates for step 55800                                                                                 
+* Info * Minimized energy: 1713.7122936911749                                                                             
+* Info * Saved coordinates for step 56000                                                                                 
+* Info * Minimized energy: 1701.0058915679758                                                                             
+* Info * Saved coordinates for step 56200                                                                                 
+* Info * Minimized energy: 1711.4513470765685                                                                             
+* Info * Saved coordinates for step 56400                                                                                 
+* Info * Minimized energy: 1715.0091746939975                                                                             
+* Info * Saved coordinates for step 56600                                                                                 
+* Info * Minimized energy: 1731.6111040576395                                                                             
+* Info * Saved coordinates for step 56800                                                                                 
+* Info * Minimized energy: 1745.9427851707721                                                                             
+* Info * Saved coordinates for step 57000                                                                                 
+* Info * Minimized energy: 1707.4486195988175                                                                             
+* Info * Saved coordinates for step 57200                                                                                 
+* Info * Minimized energy: 1701.4482671093608                                                                             
+* Info * Saved coordinates for step 57400                                                                                 
+* Info * Minimized energy: 1698.1165814467015                                                                             
+* Info * Saved coordinates for step 57600                                                                                 
+* Info * Minimized energy: 1699.002025750337                                                                              
+* Info * Saved coordinates for step 57800                                                                                 
+* Info * Minimized energy: 1710.9824119272016                                                                             
+* Info * Saved coordinates for step 58000                                                                                 
+* Info * Minimized energy: 1701.8207979779495                                                                             
+* Info * Saved coordinates for step 58200                                                                                 
+* Info * Minimized energy: 1688.2112053260018                                                                             
+* Info * Saved coordinates for step 58400                                                                                 
+* Info * Minimized energy: 1692.2878038586707                                                                             
+* Info * Saved coordinates for step 58600                                                                                 
+* Info * Minimized energy: 1724.9100807211655                                                                             
+* Info * Saved coordinates for step 58800                                                                                 
+* Info * Minimized energy: 1684.9765992910286                                                                             
+* Info * Saved coordinates for step 59000                                                                                 
+* Info * Minimized energy: 1706.0462488145092                                                                             
+* Info * Saved coordinates for step 59200                                                                                 
+* Info * Minimized energy: 1698.2445010798574                                                                             
+* Info * Saved coordinates for step 59400                                                                                 
+* Info * Minimized energy: 1693.4195053990259                                                                             
+* Info * Saved coordinates for step 59600                                                                                 
+* Info * Minimized energy: 1684.6938036371982                                                                             
+* Info * Saved coordinates for step 59800                                                                                 
+* Info * Minimized energy: 1700.58336947849                                                                               
+* Info * Saved coordinates for step 60000                                                                                 
+* Info * Minimized energy: 1665.523228881281                                                                              
+* Info * Saved coordinates for step 60200                                                                                 
+* Info * Minimized energy: 1714.3018044419168                                                                             
+* Info * Saved coordinates for step 60400                                                                                 
+* Info * Minimized energy: 1719.1140511711822                                                                             
+* Info * Saved coordinates for step 60600                                                                                 
+* Info * Minimized energy: 1702.7056208235613                                                                             
+* Info * Saved coordinates for step 60800                                                                                 
+* Info * Minimized energy: 1748.8366387028411                                                                             
+* Info * Saved coordinates for step 61000                                                                                 
+* Info * Minimized energy: 1663.259938995277                                                                              
+* Info * Saved coordinates for step 61200                                                                                 
+* Info * Minimized energy: 1708.3594003808346                                                                             
+* Info * Saved coordinates for step 61400                                                                                 
+* Info * Minimized energy: 1714.377459637506                                                                              
+* Info * Saved coordinates for step 61600                                                                                 
+* Info * Minimized energy: 1708.0348736738208                                                                             
+* Info * Saved coordinates for step 61800                                                                                 
+* Info * Minimized energy: 1738.285467000109                                                                              
+* Info * Saved coordinates for step 62000                                                                                 
+* Info * Minimized energy: 1696.9062794909444                                                                             
+* Info * Saved coordinates for step 62200                                                                                 
+* Info * Minimized energy: 1716.0459575485438                                                                             
+* Info * Saved coordinates for step 62400                                                                                 
+* Info * Minimized energy: 1720.3979352318215                                                                             
+* Info * Saved coordinates for step 62600                                                                                 
+* Info * Minimized energy: 1738.1368455582733                                                                             
+* Info * Saved coordinates for step 62800                                                                                 
+* Info * Minimized energy: 1749.5053869253159                                                                             
+* Info * Saved coordinates for step 63000                                                                                 
+* Info * Minimized energy: 1739.834567501128                                                                              
+* Info * Saved coordinates for step 63200                                                                                 
+* Info * Minimized energy: 1730.9178110935784                                                                             
+* Info * Saved coordinates for step 63400                                                                                 
+* Info * Minimized energy: 1749.9206514308337                                                                             
+* Info * Saved coordinates for step 63600                                                                                 
+* Info * Minimized energy: 1710.611699290772                                                                              
+* Info * Saved coordinates for step 63800                                                                                 
+* Info * Minimized energy: 1699.537733573249                                                                              
+* Info * Saved coordinates for step 64000                                                                                 
+* Info * Minimized energy: 1687.9091901110312                                                                             
+* Info * Saved coordinates for step 64200                                                                                 
+* Info * Minimized energy: 1664.1467893774459                                                                             
+* Info * Saved coordinates for step 64400                                                                                 
+* Info * Minimized energy: 1681.3192244334623                                                                             
+* Info * Saved coordinates for step 64600                                                                                 
+* Info * Minimized energy: 1696.4170827926755                                                                             
+* Info * Saved coordinates for step 64800                                                                                 
+* Info * Minimized energy: 1711.466874411382                                                                              
+* Info * Saved coordinates for step 65000                                                                                 
+* Info * Minimized energy: 1728.5103462370485                                                                             
+* Info * Saved coordinates for step 65200                                                                                 
+* Info * Minimized energy: 1680.6451451345138                                                                             
+* Info * Saved coordinates for step 65400                                                                                 
+* Info * Minimized energy: 1693.2091014700375                                                                             
+* Info * Saved coordinates for step 65600                                                                                 
+* Info * Minimized energy: 1682.2137662881569                                                                             
+* Info * Saved coordinates for step 65800                                                                                 
+* Info * Minimized energy: 1687.9900422420617                                                                             
+* Info * Saved coordinates for step 66000                                                                                 
+* Info * Minimized energy: 1649.6009818165785                                                                             
+* Info * Saved coordinates for step 66200                                                                                 
+* Info * Minimized energy: 1702.4374231945155                                                                             
+* Info * Saved coordinates for step 66400                                                                                 
+* Info * Minimized energy: 1678.6721791154218                                                                             
+* Info * Saved coordinates for step 66600                                                                                 
+* Info * Minimized energy: 1656.8248204449744                                                                             
+* Info * Saved coordinates for step 66800                                                                                 
+* Info * Minimized energy: 1653.2317973962358                                                                             
+* Info * Saved coordinates for step 67000                                                                                 
+* Info * Minimized energy: 1629.020602343429                                                                              
+* Info * Saved coordinates for step 67200                                                                                 
+* Info * Minimized energy: 1630.367419020196                                                                              
+* Info * Saved coordinates for step 67400                                                                                 
+* Info * Minimized energy: 1637.1270061092832                                                                             
+* Info * Saved coordinates for step 67600                                                                                 
+* Info * Minimized energy: 1626.3445806644347                                                                             
+* Info * Saved coordinates for step 67800                                                                                 
+* Info * Minimized energy: 1627.7388275672815                                                                             
+* Info * Saved coordinates for step 68000                                                                                 
+* Info * Minimized energy: 1633.3573060726299                                                                             
+* Info * Saved coordinates for step 68200                                                                                 
+* Info * Minimized energy: 1635.1166823682477                                                                             
+* Info * Saved coordinates for step 68400                                                                                 
+* Info * Minimized energy: 1616.7230329001604                                                                             
+* Info * Saved coordinates for step 68600                                                                                 
+* Info * Minimized energy: 1621.2456967441472                                                                             
+* Info * Saved coordinates for step 68800                                                                                 
+* Info * Minimized energy: 1632.1672338044073                                                                             
+* Info * Saved coordinates for step 69000                                                                                 
+* Info * Minimized energy: 1626.976662407904                                                                              
+* Info * Saved coordinates for step 69200                                                                                 
+* Info * Minimized energy: 1662.0042379079805                                                                             
+* Info * Saved coordinates for step 69400                                                                                 
+* Info * Minimized energy: 1676.766772307234                                                                              
+* Info * Saved coordinates for step 69600                                                                                 
+* Info * Minimized energy: 1681.911233010809                                                                              
+* Info * Saved coordinates for step 69800                                                                                 
+* Info * Minimized energy: 1620.6287128121435                                                                             
+* Info * Saved coordinates for step 70000                                                                                 
+* Info * Minimized energy: 1687.179861634743                                                                              
+* Info * Saved coordinates for step 70200                                                                                 
+* Info * Minimized energy: 1654.5283762475724                                                                             
+* Info * Saved coordinates for step 70400                                                                                 
+* Info * Minimized energy: 1646.9612496192385                                                                             
+* Info * Saved coordinates for step 70600                                                                                 
+* Info * Minimized energy: 1674.9518107753993                                                                             
+* Info * Saved coordinates for step 70800                                                                                 
+* Info * Minimized energy: 1678.5759358922442                                                                             
+* Info * Saved coordinates for step 71000                                                                                 
+* Info * Minimized energy: 1655.888788536801                                                                              
+* Info * Saved coordinates for step 71200                                                                                 
+* Info * Minimized energy: 1658.8242316929077                                                                             
+* Info * Saved coordinates for step 71400                                                                                 
+* Info * Minimized energy: 1620.451906197675                                                                              
+* Info * Saved coordinates for step 71600                                                                                 
+* Info * Minimized energy: 1595.0853399191487                                                                             
+* Info * Saved coordinates for step 71800                                                                                 
+* Info * Minimized energy: 1672.7671748136274                                                                             
+* Info * Saved coordinates for step 72000                                                                                 
+* Info * Minimized energy: 1664.5631130431943                                                                             
+* Info * Saved coordinates for step 72200                                                                                 
+* Info * Minimized energy: 1702.6893590771585                                                                             
+* Info * Saved coordinates for step 72400                                                                                 
+* Info * Minimized energy: 1681.3647372258172                                                                             
+* Info * Saved coordinates for step 72600                                                                                 
+* Info * Minimized energy: 1656.5478305230595                                                                             
+* Info * Saved coordinates for step 72800                                                                                 
+* Info * Minimized energy: 1660.446829916249                                                                              
+* Info * Saved coordinates for step 73000                                                                                 
+* Info * Minimized energy: 1653.1707089726788                                                                             
+* Info * Saved coordinates for step 73200                                                                                 
+* Info * Minimized energy: 1650.971915373179                                                                              
+* Info * Saved coordinates for step 73400                                                                                 
+* Info * Minimized energy: 1646.8652469063015                                                                             
+* Info * Saved coordinates for step 73600                                                                                 
+* Info * Minimized energy: 1658.1576623351857                                                                             
+* Info * Saved coordinates for step 73800                                                                                 
+* Info * Minimized energy: 1642.358642614373                                                                              
+* Info * Saved coordinates for step 74000                                                                                 
+* Info * Minimized energy: 1629.5671346797803                                                                             
+* Info * Saved coordinates for step 74200                                                                                 
+* Info * Minimized energy: 1644.2224719456253                                                                             
+* Info * Saved coordinates for step 74400                                                                                 
+* Info * Minimized energy: 1653.23580700247                                                                               
+* Info * Saved coordinates for step 74600                                                                                 
+* Info * Minimized energy: 1632.489292686206                                                                              
+* Info * Saved coordinates for step 74800                                                                                 
+* Info * Minimized energy: 1662.3589330219977                                                                             
+* Info * Saved coordinates for step 75000                                                                                 
+* Info * Minimized energy: 1651.5414303520888                                                                             
+* Info * Saved coordinates for step 75200                                                                                 
+* Info * Minimized energy: 1672.411468298716                                                                              
+* Info * Saved coordinates for step 75400                                                                                 
+* Info * Minimized energy: 1693.3981548821223                                                                             
+* Info * Saved coordinates for step 75600                                                                                 
+* Info * Minimized energy: 1691.06996692763                                                                               
+* Info * Saved coordinates for step 75800                                                                                 
+* Info * Minimized energy: 1673.4201732755243                                                                             
+* Info * Saved coordinates for step 76000                                                                                 
+* Info * Minimized energy: 1673.3479120587656                                                                             
+* Info * Saved coordinates for step 76200                                                                                 
+* Info * Minimized energy: 1676.3121476094864                                                                             
+* Info * Saved coordinates for step 76400                                                                                 
+* Info * Minimized energy: 1683.2914774524477                                                                             
+* Info * Saved coordinates for step 76600                                                                                 
+* Info * Minimized energy: 1674.1310380419934                                                                             
+* Info * Saved coordinates for step 76800                                                                                 
+* Info * Minimized energy: 1671.0075580834184                                                                             
+* Info * Saved coordinates for step 77000                                                                                 
+* Info * Minimized energy: 1679.8688047384567                                                                             
+* Info * Saved coordinates for step 77200                                                                                 
+* Info * Minimized energy: 1683.2561064455936                                                                             
+* Info * Saved coordinates for step 77400                                                                                 
+* Info * Minimized energy: 1708.9686612317578                                                                             
+* Info * Saved coordinates for step 77600                                                                                 
+* Info * Minimized energy: 1677.8040749825855                                                                             
+* Info * Saved coordinates for step 77800                                                                                 
+* Info * Minimized energy: 1675.8126674384453                                                                             
+* Info * Saved coordinates for step 78000                                                                                 
+* Info * Minimized energy: 1665.8434943532188                                                                             
+* Info * Saved coordinates for step 78200                                                                                 
+* Info * Minimized energy: 1693.1719079327838                                                                             
+* Info * Saved coordinates for step 78400                                                                                 
+* Info * Minimized energy: 1685.4822491381638                                                                             
+* Info * Saved coordinates for step 78600                                                                                 
+* Info * Minimized energy: 1680.6169061660385                                                                             
+* Info * Saved coordinates for step 78800                                                                                 
+* Info * Minimized energy: 1670.1441278281175                                                                             
+* Info * Saved coordinates for step 79000                                                                                 
+* Info * Minimized energy: 1712.6419641555483                                                                             
+* Info * Saved coordinates for step 79200                                                                                 
+* Info * Minimized energy: 1714.6402260729988                                                                             
+* Info * Saved coordinates for step 79400                                                                                 
+* Info * Minimized energy: 1708.4101936873024                                                                             
+* Info * Saved coordinates for step 79600                                                                                 
+* Info * Minimized energy: 1703.5318948921415                                                                             
+* Info * Saved coordinates for step 79800                                                                                 
+* Info * Minimized energy: 1719.9133452778601                                                                             
+* Info * Saved coordinates for step 80000                                                                                 
+* Info * Minimized energy: 1699.6660649055048                                                                             
+* Info * Saved coordinates for step 80200                                                                                 
+* Info * Minimized energy: 1690.561361994507                                                                              
+* Info * Saved coordinates for step 80400                                                                                 
+* Info * Minimized energy: 1702.2099798357608                                                                             
+* Info * Saved coordinates for step 80600                                                                                 
+* Info * Minimized energy: 1703.0548136496673                                                                             
+* Info * Saved coordinates for step 80800                                                                                 
+* Info * Minimized energy: 1695.2067033126439                                                                             
+* Info * Saved coordinates for step 81000                                                                                 
+* Info * Minimized energy: 1704.2052278234357                                                                             
+* Info * Saved coordinates for step 81200                                                                                 
+* Info * Minimized energy: 1725.1780796235262                                                                             
+* Info * Saved coordinates for step 81400                                                                                 
+* Info * Minimized energy: 1702.7055644959469                                                                             
+* Info * Saved coordinates for step 81600                                                                                 
+* Info * Minimized energy: 1738.1191168298028                                                                             
+* Info * Saved coordinates for step 81800                                                                                 
+* Info * Minimized energy: 1711.8277724485304                                                                             
+* Info * Saved coordinates for step 82000                                                                                 
+* Info * Minimized energy: 1731.3409362206216                                                                             
+* Info * Saved coordinates for step 82200                                                                                 
+* Info * Minimized energy: 1734.4419737616538                                                                             
+* Info * Saved coordinates for step 82400                                                                                 
+* Info * Minimized energy: 1719.694646198325                                                                              
+* Info * Saved coordinates for step 82600                                                                                 
+* Info * Minimized energy: 1723.8574395340638                                                                             
+* Info * Saved coordinates for step 82800                                                                                 
+* Info * Minimized energy: 1698.4459660675493                                                                             
+* Info * Saved coordinates for step 83000                                                                                 
+* Info * Minimized energy: 1678.1912181995056                                                                             
+* Info * Saved coordinates for step 83200                                                                                 
+* Info * Minimized energy: 1704.4412813776103                                                                             
+* Info * Saved coordinates for step 83400                                                                                 
+* Info * Minimized energy: 1676.0884878094323                                                                             
+* Info * Saved coordinates for step 83600                                                                                 
+* Info * Minimized energy: 1712.4021239693932                                                                             
+* Info * Saved coordinates for step 83800                                                                                 
+* Info * Minimized energy: 1717.5002293080704                                                                             
+* Info * Saved coordinates for step 84000                                                                                 
+* Info * Minimized energy: 1735.855344173885                                                                              
+* Info * Saved coordinates for step 84200                                                                                 
+* Info * Minimized energy: 1722.7224489529199                                                                             
+* Info * Saved coordinates for step 84400                                                                                 
+* Info * Minimized energy: 1693.624223899716                                                                              
+* Info * Saved coordinates for step 84600                                                                                 
+* Info * Minimized energy: 1706.1816843321956                                                                             
+* Info * Saved coordinates for step 84800                                                                                 
+* Info * Minimized energy: 1693.3493000503192                                                                             
+* Info * Saved coordinates for step 85000                                                                                 
+* Info * Minimized energy: 1727.6442092404968                                                                             
+* Info * Saved coordinates for step 85200                                                                                 
+* Info * Minimized energy: 1731.7004316111245                                                                             
+* Info * Saved coordinates for step 85400                                                                                 
+* Info * Minimized energy: 1705.5194320289281                                                                             
+* Info * Saved coordinates for step 85600                                                                                 
+* Info * Minimized energy: 1718.2390654625162                                                                             
+* Info * Saved coordinates for step 85800                                                                                 
+* Info * Minimized energy: 1701.7784344594277                                                                             
+* Info * Saved coordinates for step 86000                                                                                 
+* Info * Minimized energy: 1731.3962887615505                                                                             
+* Info * Saved coordinates for step 86200                                                                                 
+* Info * Minimized energy: 1701.397055891209                                                                              
+* Info * Saved coordinates for step 86400                                                                                 
+* Info * Minimized energy: 1704.5236247184903                                                                             
+* Info * Saved coordinates for step 86600                                                                                 
+* Info * Minimized energy: 1678.4741946782603                                                                             
+* Info * Saved coordinates for step 86800                                                                                 
+* Info * Minimized energy: 1688.7817816927695                                                                             
+* Info * Saved coordinates for step 87000                                                                                 
+* Info * Minimized energy: 1708.7200971265759                                                                             
+* Info * Saved coordinates for step 87200                                                                                 
+* Info * Minimized energy: 1702.0427815167775                                                                             
+* Info * Saved coordinates for step 87400                                                                                 
+* Info * Minimized energy: 1667.8888778312373                                                                             
+* Info * Saved coordinates for step 87600                                                                                 
+* Info * Minimized energy: 1674.7418721478523                                                                             
+* Info * Saved coordinates for step 87800                                                                                 
+* Info * Minimized energy: 1683.896290531376                                                                              
+* Info * Saved coordinates for step 88000                                                                                 
+* Info * Minimized energy: 1677.0535689791961                                                                             
+* Info * Saved coordinates for step 88200                                                                                 
+* Info * Minimized energy: 1658.7854373208902                                                                             
+* Info * Saved coordinates for step 88400                                                                                 
+* Info * Minimized energy: 1640.9946256063122                                                                             
+* Info * Saved coordinates for step 88600                                                                                 
+* Info * Minimized energy: 1642.9475736623126                                                                             
+* Info * Saved coordinates for step 88800                                                                                 
+* Info * Minimized energy: 1646.215920372019                                                                              
+* Info * Saved coordinates for step 89000                                                                                 
+* Info * Minimized energy: 1659.342988957817                                                                              
+* Info * Saved coordinates for step 89200                                                                                 
+* Info * Minimized energy: 1658.7555296784037                                                                             
+* Info * Saved coordinates for step 89400                                                                                 
+* Info * Minimized energy: 1676.0582553103823                                                                             
+* Info * Saved coordinates for step 89600                                                                                 
+* Info * Minimized energy: 1683.9436460300344                                                                             
+* Info * Saved coordinates for step 89800                                                                                 
+* Info * Minimized energy: 1678.7605719212972                                                                             
+* Info * Saved coordinates for step 90000                                                                                 
+* Info * Minimized energy: 1680.442492498114                                                                              
+* Info * Saved coordinates for step 90200                                                                                 
+* Info * Minimized energy: 1657.6502343015684                                                                             
+* Info * Saved coordinates for step 90400                                                                                 
+* Info * Minimized energy: 1651.9799309664038                                                                             
+* Info * Saved coordinates for step 90600                                                                                 
+* Info * Minimized energy: 1681.5880252832683                                                                             
+* Info * Saved coordinates for step 90800                                                                                 
+* Info * Minimized energy: 1666.0516233450921                                                                             
+* Info * Saved coordinates for step 91000                                                                                 
+* Info * Minimized energy: 1650.3566216325532                                                                             
+* Info * Saved coordinates for step 91200                                                                                 
+* Info * Minimized energy: 1662.5636944588814                                                                             
+* Info * Saved coordinates for step 91400                                                                                 
+* Info * Minimized energy: 1669.0675336181607                                                                             
+* Info * Saved coordinates for step 91600                                                                                 
+* Info * Minimized energy: 1649.5163259162719                                                                             
+* Info * Saved coordinates for step 91800                                                                                 
+* Info * Minimized energy: 1695.942065388905                                                                              
+* Info * Saved coordinates for step 92000                                                                                 
+* Info * Minimized energy: 1710.8469859504576                                                                             
+* Info * Saved coordinates for step 92200                                                                                 
+* Info * Minimized energy: 1706.3156872776622                                                                             
+* Info * Saved coordinates for step 92400                                                                                 
+* Info * Minimized energy: 1676.9003297873787                                                                             
+* Info * Saved coordinates for step 92600                                                                                 
+* Info * Minimized energy: 1719.2828894440308                                                                             
+* Info * Saved coordinates for step 92800                                                                                 
+* Info * Minimized energy: 1682.7280891763276                                                                             
+* Info * Saved coordinates for step 93000                                                                                 
+* Info * Minimized energy: 1644.0311443597068                                                                             
+* Info * Saved coordinates for step 93200                                                                                 
+* Info * Minimized energy: 1653.6221791402731                                                                             
+* Info * Saved coordinates for step 93400                                                                                 
+* Info * Minimized energy: 1679.1693759369402                                                                             
+* Info * Saved coordinates for step 93600                                                                                 
+* Info * Minimized energy: 1669.6112206091814                                                                             
+* Info * Saved coordinates for step 93800                                                                                 
+* Info * Minimized energy: 1719.0112756202018                                                                             
+* Info * Saved coordinates for step 94000                                                                                 
+* Info * Minimized energy: 1735.0629402662046                                                                             
+* Info * Saved coordinates for step 94200                                                                                 
+* Info * Minimized energy: 1708.1548218685157                                                                             
+* Info * Saved coordinates for step 94400                                                                                 
+* Info * Minimized energy: 1714.094190008501                                                                              
+* Info * Saved coordinates for step 94600                                                                                 
+* Info * Minimized energy: 1714.977912637215                                                                              
+* Info * Saved coordinates for step 94800                                                                                 
+* Info * Minimized energy: 1703.7649233715363                                                                             
+* Info * Saved coordinates for step 95000                                                                                 
+* Info * Minimized energy: 1673.884010466228                                                                              
+* Info * Saved coordinates for step 95200                                                                                 
+* Info * Minimized energy: 1677.0899300791411                                                                             
+* Info * Saved coordinates for step 95400                                                                                 
+* Info * Minimized energy: 1688.4479346729236                                                                             
+* Info * Saved coordinates for step 95600                                                                                 
+* Info * Minimized energy: 1701.4328596908517                                                                             
+* Info * Saved coordinates for step 95800                                                                                 
+* Info * Minimized energy: 1703.5942818333012                                                                             
+* Info * Saved coordinates for step 96000                                                                                 
+* Info * Minimized energy: 1652.8878839955423                                                                             
+* Info * Saved coordinates for step 96200                                                                                 
+* Info * Minimized energy: 1699.4312321492366                                                                             
+* Info * Saved coordinates for step 96400                                                                                 
+* Info * Minimized energy: 1651.6482470550077                                                                             
+* Info * Saved coordinates for step 96600                                                                                 
+* Info * Minimized energy: 1673.3309274967162                                                                             
+* Info * Saved coordinates for step 96800                                                                                 
+* Info * Minimized energy: 1679.3320867387285                                                                             
+* Info * Saved coordinates for step 97000                                                                                 
+* Info * Minimized energy: 1666.1922445507864                                                                             
+* Info * Saved coordinates for step 97200                                                                                 
+* Info * Minimized energy: 1667.417831381992                                                                              
+* Info * Saved coordinates for step 97400                                                                                 
+* Info * Minimized energy: 1660.7170902025885                                                                             
+* Info * Saved coordinates for step 97600                                                                                 
+* Info * Minimized energy: 1662.5713359287734                                                                             
+* Info * Saved coordinates for step 97800                                                                                 
+* Info * Minimized energy: 1656.8885271563624                                                                             
+* Info * Saved coordinates for step 98000                                                                                 
+* Info * Minimized energy: 1637.154954282853                                                                              
+* Info * Saved coordinates for step 98200                                                                                 
+* Info * Minimized energy: 1663.9379982680819                                                                             
+* Info * Saved coordinates for step 98400                                                                                 
+* Info * Minimized energy: 1659.5306012216395                                                                             
+* Info * Saved coordinates for step 98600                                                                                 
+* Info * Minimized energy: 1652.9526188082364                                                                             
+* Info * Saved coordinates for step 98800                                                                                 
+* Info * Minimized energy: 1652.386021597932                                                                              
+* Info * Saved coordinates for step 99000                                                                                 
+* Info * Minimized energy: 1664.7922497771576                                                                             
+* Info * Saved coordinates for step 99200                                                                                 
+* Info * Minimized energy: 1695.6783880275343                                                                             
+* Info * Saved coordinates for step 99400                                                                                 
+* Info * Minimized energy: 1682.8767166623477                                                                             
+* Info * Saved coordinates for step 99600                                                                                 
+* Info * Minimized energy: 1668.6900851579237                                                                             
+* Info * Saved coordinates for step 99800                                                                                 
+* Info * Minimized energy: 1684.0338564465262                                                                             
+* Info * Saved coordinates for step 100000                                                                                
+* Info * Conformational sampling completed!                                                                               
+* Info * Number of conformations: 500                                                                                     
+* Info * Filtering for unique conformers                                                                                  
+* Info * 
+Number of unique conformers: 476                                                                                

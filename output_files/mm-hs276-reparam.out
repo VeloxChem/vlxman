@@ -1,0 +1,106 @@
+* Info * Using 6-31G* basis set for RESP charges...                                                                       
+* Info * Sum of partial charges is not a whole number.                                                                    
+* Info * Compensating by removing 2.000e-06 from the largest charge.                                                      
+                                                                                                                          
+* Info * Using GAFF (v2.11) parameters.                                                                                   
+         Reference: J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, D. A. Case, J. Comput. Chem. 2004,
+         25, 1157-1174.
+                                                                                                                          
+* Info * Updated bond angle 1-9-10 (ca-ca-cc) to 107.067 deg                                                              
+* Info * Updated bond angle 1-14-15 (ca-na-cc) to 126.448 deg                                                             
+* Info * Updated bond angle 2-1-14 (ca-ca-na) to 131.608 deg                                                              
+* Info * Updated bond angle 7-9-10 (ca-ca-cc) to 135.484 deg                                                              
+* Info * Updated bond angle 9-1-14 (ca-ca-na) to 107.725 deg                                                              
+* Info * Updated bond angle 14-15-17 (na-cc-cd) to 128.299 deg                                                            
+* Info * Updated bond angle 19-21-22 (cd-cc-cc) to 129.072 deg                                                            
+* Info * Updated bond angle 21-22-23 (cc-cc-cd) to 128.378 deg                                                            
+                                          VeloxChem Dihedral Reparameterization                                           
+                                         =======================================                                          
+                                                                                                                          
+* Info * Rotatable bond selected: 21-22                                                                                   
+* Info * Dihedrals involved:[[16, 21, 22, 23], [16, 21, 22, 27], [19, 21, 22, 23], [19, 21, 22, 27]]                      
+                                                                                                                          
+* Info * Reading QM scan from file...                                                                                     
+* Info *   /home/vlind06/Programs/vlxman/current_python_tests/mm-hs276-reparam/16-21-22-27.xyz                            
+                                                                                                                          
+* Info * Performing dihedral scan for MM baseline by excluding the involved dihedral barriers...                          
+                                                                                                                          
+* Info * Target dihedral angle: 16-21-22-27                                                                               
+                                                                                                                          
+* Info * Dihedral barriers [4.184 4.184 4.184 4.184] will be used as initial guess.                                       
+                                                                                                                          
+* Info * Validating the initial force field...                                                                            
+                                                                                                                          
+* Info * Summary of validation                                                                                            
+* Info * ---------------------                                                                                            
+* Info * Maximum difference: 16.113 kJ/mol                                                                                
+* Info * Standard deviation: 5.743 kJ/mol                                                                                 
+                                                                                                                          
+* Info * Fitting the dihedral parameters...                                                                               
+* Info * Optimizing dihedral via least squares fitting...                                                                 
+* Info * New fitted barriers: [2.2704112 2.2704112 2.2704112 2.2704112]                                                   
+                                                                                                                          
+* Info * Validating the fitted force field...                                                                             
+                                                                                                                          
+* Info * Summary of validation                                                                                            
+* Info * ---------------------                                                                                            
+* Info * Maximum difference: 5.145 kJ/mol                                                                                 
+* Info * Standard deviation: 1.520 kJ/mol                                                                                 
+                                                                                                                          
+* Info * Dihedral MM parameters have been reparameterized and updated in the topology.                                    
+* Info * Added dihedral 16-21-22-27                                                                                       
+                                          VeloxChem Dihedral Reparameterization                                           
+                                         =======================================                                          
+                                                                                                                          
+* Info * Rotatable bond selected: 21-22                                                                                   
+* Info * Dihedrals involved:[[16, 21, 22, 23], [16, 21, 22, 27], [19, 21, 22, 23], [19, 21, 22, 27]]                      
+                                                                                                                          
+* Info * Reading QM scan from file...                                                                                     
+* Info *   /home/vlind06/Programs/vlxman/current_python_tests/mm-hs276-reparam/16-21-22-27.xyz                            
+                                                                                                                          
+* Info * Performing dihedral scan for MM baseline by excluding the involved dihedral barriers...                          
+                                                                                                                          
+* Info * Target dihedral angle: 16-21-22-27                                                                               
+                                                                                                                          
+* Info * Dihedral barriers [2.2704112 2.2704112 0.        2.2704112 2.2704112] will be used as initial guess.             
+                                                                                                                          
+* Info * Fitting the dihedral parameters...                                                                               
+* Info * Optimizing dihedral via least squares fitting...                                                                 
+* Info * New fitted barriers: [2.2704112  2.2704112  1.14364929 2.2704112  2.2704112 ]                                    
+                                                                                                                          
+* Info * Validating the fitted force field...                                                                             
+                                                                                                                          
+* Info * Summary of validation                                                                                            
+* Info * ---------------------                                                                                            
+* Info * Maximum difference: 3.324 kJ/mol                                                                                 
+* Info * Standard deviation: 1.273 kJ/mol                                                                                 
+                                                                                                                          
+* Info * Dihedral MM parameters have been reparameterized and updated in the topology.                                    
+* Info * Added dihedral 16-21-22-27                                                                                       
+                                          VeloxChem Dihedral Reparameterization                                           
+                                         =======================================                                          
+                                                                                                                          
+* Info * Rotatable bond selected: 21-22                                                                                   
+* Info * Dihedrals involved:[[16, 21, 22, 23], [16, 21, 22, 27], [19, 21, 22, 23], [19, 21, 22, 27]]                      
+                                                                                                                          
+* Info * Reading QM scan from file...                                                                                     
+* Info *   /home/vlind06/Programs/vlxman/current_python_tests/mm-hs276-reparam/16-21-22-27.xyz                            
+                                                                                                                          
+* Info * Performing dihedral scan for MM baseline by excluding the involved dihedral barriers...                          
+                                                                                                                          
+* Info * Target dihedral angle: 16-21-22-27                                                                               
+                                                                                                                          
+* Info * Dihedral barriers [2.2704112  2.2704112  1.14364929 0.         2.2704112  2.2704112 ] will be used as initial guess.
+                                                                                                                          
+* Info * Fitting the dihedral parameters...                                                                               
+* Info * Optimizing dihedral via least squares fitting...                                                                 
+* Info * New fitted barriers: [2.31193574 2.31193574 1.14364935 1.74402938 2.31193574 2.31193574]                         
+                                                                                                                          
+* Info * Validating the fitted force field...                                                                             
+                                                                                                                          
+* Info * Summary of validation                                                                                            
+* Info * ---------------------                                                                                            
+* Info * Maximum difference: 0.503 kJ/mol                                                                                 
+* Info * Standard deviation: 0.208 kJ/mol                                                                                 
+                                                                                                                          
+* Info * Dihedral MM parameters have been reparameterized and updated in the topology.                                    
