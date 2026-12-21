@@ -1,0 +1,33 @@
+* Info * Using 6-31G* basis set for RESP charges...                                                                       
+* Info * Sum of partial charges is not a whole number.                                                                    
+* Info * Compensating by removing 1.000e-06 from the largest charge.                                                      
+                                                                                                                          
+* Info * Using GAFF (v2.11) parameters.                                                                                   
+         Reference: J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, D. A. Case, J. Comput. Chem. 2004,
+         25, 1157-1174.
+                                                                                                                          
+* Info * Updated bond length 13-15 (c -o ) to 0.139 nm                                                                    
+* Info * Updated bond angle 14-13-15 (o -c -o ) to 119.379 deg                                                            
+                                               VeloxChem Solvation Builder                                                
+                                              =============================                                               
+                                                                                                                          
+* Info * Solvating the solute with cspce molecules                                                                        
+* Info * Padding: 1.0 nm                                                                                                  
+                                                                                                                          
+* Info * The box size is: 2.77 x 2.77 x 2.77 nm^3                                                                         
+* Info * The volume of the solute is: 0.23 nm^3                                                                           
+* Info * The volume available for the solvent is: 21.12 nm^3                                                              
+* Info * The experimental density of cspce is: 1000 kg/m^3                                                                
+* Info * The number of solvent molecules to be added to match the target density is: 703                                  
+* Info * Solvated system with 703 solvent molecules out of 703 requested                                                  
+* Info * Time to solvate the system: 1.28 s                                                                               
+* Info * The density of the system after packing is: 1000 kg/m^3                                                          
+                                                                                                                          
+* Info * Generating the ForceField for the solvent                                                                        
+* Info * solute.pdb, and solute.xml files written                                                                         
+* Info * solvent_1.xml file written                                                                                       
+* Info * system.pdb file written                                                                                          
+* Info * solute.itp file written                                                                                          
+* Info * solvent_1.itp file written                                                                                       
+* Info * system.top file written                                                                                          
+* Info * system.gro file written                                                                                          
