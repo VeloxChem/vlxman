@@ -53,7 +53,7 @@ project:
         - file: docs/conf_search.ipynb
         - file: docs/comp_sys_builder.ipynb
         - file: docs/im.ipynb
-        - file: docs/evb.md
+        - file: docs/evb.ipynb
     - title: Visualization and Analysis
       children:
         - file: docs/mol-vis.ipynb

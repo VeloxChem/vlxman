@@ -1,0 +1,878 @@
+                                                                                                                          
+                                            Building force field for STATE1_1                                             
+                                                                                                                          
+* Info * Calculating SCF for RESP charges                                                                                 
+* Info * Calculating RESP charges                                                                                         
+* Info * RESP charges: [ 0.14576476 -0.30894569 -0.98435205 -0.14399653  0.14576476  0.14576476]                          
+* Info * Creating topology                                                                                                
+* Info * Using GAFF (v2.11) parameters.                                                                                   
+         Reference: J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, D. A. Case, J. Comput. Chem. 2004,
+         25, 1157-1174.
+                                                                                                                          
+* Info * Creating combined reactant force field                                                                           
+* Info * Setting multiplicity of the combined molecule to 1 based on the multiplicities of the provided molecules.        
+* Info * Combined reactant with total charge -1.0 and multiplicity 1                                                      
+                                                                                                                          
+                                            Building force field for STATE2_1                                             
+                                                                                                                          
+* Info * Calculating SCF for RESP charges                                                                                 
+* Info * Calculating RESP charges                                                                                         
+* Info * RESP charges: [-0.33900559  0.2015805   0.2015805   0.2015805  -0.28395972 -0.98177619]                          
+* Info * Creating topology                                                                                                
+* Info * Sum of partial charges is not a whole number.                                                                    
+* Info * Compensating by removing 1.000e-06 from the largest charge.                                                      
+                                                                                                                          
+* Info * Using GAFF (v2.11) parameters.                                                                                   
+         Reference: J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, D. A. Case, J. Comput. Chem. 2004,
+         25, 1157-1174.
+                                                                                                                          
+* Info * Creating combined reactant force field                                                                           
+* Info * Setting multiplicity of the combined molecule to 1 based on the multiplicities of the provided molecules.        
+* Info * Combined reactant with total charge -1.0 and multiplicity 1                                                      
+* Info * Matching reactant and product force fields with no forced breaking bonds and no forced forming bonds.            
+* Info * Searching for matching subgraphs to assign assist ids                                                            
+* Info * Assigned 0 assist ids: {}                                                                                        
+* Info * Set max breaking depth to 4 from max breaking attempts 10000000.0                                                
+* Info * Trying all 720 permutations of unassigned nodes. Expecting to consider 6 permutations based on element counts.   
+* Info * Multiple mappings with same least changing bonds found, picking the one with most H-bond changes.                
+* Info * Mapping {0: 1, 1: 5, 2: 4, 3: 0, 4: 2, 5: 3} with breaking bonds: {(1, 3)} and forming bonds: {(3, 2)}           
+* Info * Mapping {0: 1, 1: 5, 2: 4, 3: 0, 4: 3, 5: 2} with breaking bonds: {(1, 3)} and forming bonds: {(3, 2)}           
+* Info * Mapping {0: 2, 1: 5, 2: 4, 3: 0, 4: 1, 5: 3} with breaking bonds: {(1, 3)} and forming bonds: {(3, 2)}           
+* Info * Mapping {0: 2, 1: 5, 2: 4, 3: 0, 4: 3, 5: 1} with breaking bonds: {(1, 3)} and forming bonds: {(3, 2)}           
+* Info * Mapping {0: 3, 1: 5, 2: 4, 3: 0, 4: 1, 5: 2} with breaking bonds: {(1, 3)} and forming bonds: {(3, 2)}           
+* Info * Mapping {0: 3, 1: 5, 2: 4, 3: 0, 4: 2, 5: 1} with breaking bonds: {(1, 3)} and forming bonds: {(3, 2)}           
+* Info * Picking mapping {0: 1, 1: 5, 2: 4, 3: 0, 4: 2, 5: 3} with breaking bonds: {(1, 3)} and forming bonds: {(3, 2)}   
+* Info * Total subgraph isomorphism checks: 0, total subgraph monomorphism checks: 0                                      
+* Info * Mapping: {2: 1, 6: 2, 5: 3, 1: 4, 3: 5, 4: 6}                                                                    
+                                                     Reaction summary                                                     
+                                                    1 breaking bonds:                                                     
+                                       ReaType  ProType  ID - ReaType  ProType  ID                                        
+                                          cl       cl    2  -    c3       c3    4                                         
+                                                                                                                          
+                                                     1 forming bonds:                                                     
+                                       ReaType  ProType  ID - ReaType  ProType  ID                                        
+                                          br       br    3  -    c3       c3    4                                         
+                                                                                                                          
+* Info * Guessing intra-molecular constraints based on breaking bonds. This option can be turned off with mm_opt_constrain_bonds.
+* Info * Adding distance restraint for atoms (3, 4) with r0 0.443 and k 1000.0 for MM equilibration of the reactant       
+* Info * Running conformational sampling with 10000 steps and 10 snapshots at 600 K for reactant molecule.                
+* Info * This can be turned off with optimize_ff = False.                                                                 
+* Info * Found 1 conformers with energies [-47.093248637305614] during optimization of the reactant molecule.             
+* Info * Guessing intra-molecular constraints based on breaking bonds. This option can be turned off with mm_opt_constrain_bonds.
+* Info * Adding distance restraint for atoms (2, 4) with r0 0.435 and k 1000.0 for MM equilibration of the product        
+* Info * Running conformational sampling with 10000 steps and 10 snapshots at 600 K for product molecule.                 
+* Info * This can be turned off with optimize_ff = False.                                                                 
+* Info * Found 1 conformers with energies [-49.92731064316766] during optimization of the product molecule.               
+* Info * Built force fields for 2 states (1 steps) with 2 reacting bonds in total.                                        
+* Info * Using default lambda vector: [np.float64(0.0), np.float64(0.02), np.float64(0.04), np.float64(0.06), np.float64(0.08), np.float64(0.1), np.float64(0.14), np.float64(0.18), np.float64(0.22), np.float64(0.26), np.float64(0.3), np.float64(0.34), np.float64(0.38), np.float64(0.42), np.float64(0.46), np.float64(0.5), np.float64(0.54), np.float64(0.58), np.float64(0.62), np.float64(0.66), np.float64(0.7), np.float64(0.74), np.float64(0.78), np.float64(0.82), np.float64(0.86), np.float64(0.9), np.float64(0.92), np.float64(0.94), np.float64(0.96), np.float64(0.98), np.float64(1.0)]
+                                                                                                                          
+                                               Building systems for vacuum                                                
+* Info * temperature: 300                                                                                                 
+* Info * nb_cutoff: 1.0 (default)                                                                                         
+* Info * bonded_integration_bond_fac: 0.2 (default)                                                                       
+* Info * bonded_integration_angle_fac: 0.1 (default)                                                                      
+* Info * torsion_lambda_switch: 0.25 (default)                                                                            
+* Info * soft_core_coulomb_pes_static: False (default)                                                                    
+* Info * soft_core_lj_pes_static: False (default)                                                                         
+* Info * soft_core_coulomb_pes_dynamic: True (default)                                                                    
+* Info * soft_core_lj_pes_dynamic: True (default)                                                                         
+* Info * soft_core_coulomb_int: False (default)                                                                           
+* Info * soft_core_lj_int: False (default)                                                                                
+* Info * int_nb_const_exceptions: True (default)                                                                          
+* Info * dynamic_bond_tightening: 3.25 (default)                                                                          
+* Info * dynamic_bond_fc_factor: 0.8 (default)                                                                            
+* Info * pressure: 1.0 (default)                                                                                          
+* Info * solvent: None (default)                                                                                          
+* Info * water_model: tip3p (default)                                                                                     
+* Info * padding: 1.5 (default)                                                                                           
+* Info * no_reactant: False (default)                                                                                     
+* Info * E_field: [0, 0, 0] (default)                                                                                     
+* Info * neutralize: False (default)                                                                                      
+* Info * morse_D_default: 500 (default)                                                                                   
+* Info * morse_couple: 1 (default)                                                                                        
+* Info * frozen_k: 10000.0 (default)                                                                                      
+* Info * coul14_scale: 0.833 (default)                                                                                    
+* Info * lj14_scale: 0.5 (default)                                                                                        
+* Info * pdb: None (default)                                                                                              
+* Info * pdb_active_res: None (default)                                                                                   
+* Info * no_force_groups: False (default)                                                                                 
+* Info * nb_switching_function: True (default)                                                                            
+* Info * graphene: False (default)                                                                                        
+* Info * graphene_size_nm: 4 (default)                                                                                    
+* Info * CNT: False (default)                                                                                             
+* Info * CNT_radius_nm: 0.5 (default)                                                                                     
+* Info * implicit_solvent_model: None (default)                                                                           
+* Info * solute_dielectric: 1.0 (default)                                                                                 
+* Info * solvent_dielectric: 78.39 (default)                                                                              
+* Info * conformer_phi_reactant: 0.0 (default)                                                                            
+* Info * conformer_phi_product: 0.0 (default)                                                                             
+* Info * conformer_k: 200.0 (default)                                                                                     
+* Info * frozen_atoms: [] (default)                                                                                       
+* Info * reconstruct_boundary_bonds: True (default)                                                                       
+* Info * Interpolating systems for step 1 (state 1 -> state 2)                                                            
+* Info * Saving files to /home/rocky/code/Agent_work/vlxman-evb-sn2/run/vacuum_1797343787                                 
+* Info * Saving systems to /home/rocky/code/Agent_work/vlxman-evb-sn2/run/vacuum_1797343787/run                           
+* Info * Saving systems to /home/rocky/code/Agent_work/vlxman-evb-sn2/run/vacuum_1797343787/run                           
+                                                                                                                          
+                                           Building systems for water_tip3p_NVT                                           
+* Info * temperature: 300                                                                                                 
+* Info * nb_cutoff: 1.0 (default)                                                                                         
+* Info * bonded_integration_bond_fac: 0.2 (default)                                                                       
+* Info * bonded_integration_angle_fac: 0.1 (default)                                                                      
+* Info * torsion_lambda_switch: 0.25 (default)                                                                            
+* Info * soft_core_coulomb_pes_static: False (default)                                                                    
+* Info * soft_core_lj_pes_static: False (default)                                                                         
+* Info * soft_core_coulomb_pes_dynamic: True (default)                                                                    
+* Info * soft_core_lj_pes_dynamic: True (default)                                                                         
+* Info * soft_core_coulomb_int: False (default)                                                                           
+* Info * soft_core_lj_int: False (default)                                                                                
+* Info * int_nb_const_exceptions: True (default)                                                                          
+* Info * dynamic_bond_tightening: 3.25 (default)                                                                          
+* Info * dynamic_bond_fc_factor: 0.8 (default)                                                                            
+* Info * pressure: 1                                                                                                      
+* Info * solvent: tip3p                                                                                                   
+* Info * water_model: tip3p                                                                                               
+* Info * padding: 1.5                                                                                                     
+* Info * no_reactant: False (default)                                                                                     
+* Info * E_field: [0, 0, 0] (default)                                                                                     
+* Info * neutralize: False                                                                                                
+* Info * morse_D_default: 500 (default)                                                                                   
+* Info * morse_couple: 1 (default)                                                                                        
+* Info * frozen_k: 10000.0 (default)                                                                                      
+* Info * coul14_scale: 0.833 (default)                                                                                    
+* Info * lj14_scale: 0.5 (default)                                                                                        
+* Info * pdb: None (default)                                                                                              
+* Info * pdb_active_res: None (default)                                                                                   
+* Info * no_force_groups: False (default)                                                                                 
+* Info * nb_switching_function: True (default)                                                                            
+* Info * graphene: False (default)                                                                                        
+* Info * graphene_size_nm: 4 (default)                                                                                    
+* Info * CNT: False (default)                                                                                             
+* Info * CNT_radius_nm: 0.5 (default)                                                                                     
+* Info * implicit_solvent_model: None (default)                                                                           
+* Info * solute_dielectric: 1.0 (default)                                                                                 
+* Info * solvent_dielectric: 78.39 (default)                                                                              
+* Info * conformer_phi_reactant: 0.0 (default)                                                                            
+* Info * conformer_phi_product: 0.0 (default)                                                                             
+* Info * conformer_k: 200.0 (default)                                                                                     
+* Info * frozen_atoms: [] (default)                                                                                       
+* Info * reconstruct_boundary_bonds: True (default)                                                                       
+* Info * Size of the system: 3.174 x 3.496 x 3.164, padding: 1.500 nm.                                                    
+* Info * Building system in box with dimensions 3.496 x 3.496 x 3.496 nm                                                  
+* Info * Setting nonbonded cutoff to 1.000 nm                                                                             
+                                               VeloxChem Solvation Builder                                                
+                                              =============================                                               
+                                                                                                                          
+* Info * Solvating the solute with tip3p molecules                                                                        
+* Info * Padding: 1.5 nm                                                                                                  
+                                                                                                                          
+* Info * The volume of the solute is: 0.07 nm^3                                                                           
+* Info * The volume available for the solvent is: 42.66 nm^3                                                              
+* Info * The experimental density of tip3p is: 1000 kg/m^3                                                                
+* Info * The number of solvent molecules to be added to match the target density is: 1420                                 
+* Info * Solvated system with 1420 solvent molecules out of 1420 requested                                                
+* Info * Time to solvate the system: 0.11 s                                                                               
+* Info * The density of the system after packing is: 998 kg/m^3                                                           
+                                                                                                                          
+* Info * RESP calculation disabled: All partial charges are set to zero.                                                  
+* Info * Using GAFF (v2.11) parameters.                                                                                   
+         Reference: J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, D. A. Case, J. Comput. Chem. 2004,
+         25, 1157-1174.
+                                                                                                                          
+* Info * Using water model parameters for tip3p.                                                                          
+         Reference: Jorgensen W, Chandrasekhar J, Madura J, Impey R, Klein M. J Chem Phys. 1983;79:926–935.
+* Info * Rigid tip3p water: O-H 0.09572 nm, H-H 0.15139 nm constrained                                                    
+* Info * Added 4260 atoms to the nonbonded force and 4260 atoms to the system                                             
+* Info * Interpolating systems for step 1 (state 1 -> state 2)                                                            
+* Info * Saving files to /home/rocky/code/Agent_work/vlxman-evb-sn2/run/water_tip3p_NVT_1797343787                        
+* Info * Saving systems to /home/rocky/code/Agent_work/vlxman-evb-sn2/run/water_tip3p_NVT_1797343787/run                  
+* Info * Saving systems to /home/rocky/code/Agent_work/vlxman-evb-sn2/run/water_tip3p_NVT_1797343787/run                  
+                                                                                                                          
+                                                  Running FEP for vacuum                                                  
+                                                                                                                          
+* Info * langevin_friction: 1.0 (default)                                                                                 
+* Info * langevin_tolerance: 0.001 (default)                                                                              
+* Info * nhc_frequency: 1.0 (default)                                                                                     
+* Info * nhc_small_length: 3 (default)                                                                                    
+* Info * nhc_bulk_length: 1 (default)                                                                                     
+* Info * temperature: 300                                                                                                 
+* Info * pressure: -1 (default)                                                                                           
+* Info * equil_NVT_steps: 50000 (default)                                                                                 
+* Info * equil_NPT_steps: 50000 (default)                                                                                 
+* Info * initial_equil_NVT_steps: 150000 (default)                                                                        
+* Info * initial_equil_NPT_steps: 150000 (default)                                                                        
+* Info * skip_initial_equil: False (default)                                                                              
+* Info * n_replicas: 1 (default)                                                                                          
+* Info * warmup_NVT_steps: -1 (default)                                                                                   
+* Info * warmup_NPT_steps: -1 (default)                                                                                   
+* Info * sample_steps: 250000 (default)                                                                                   
+* Info * write_step: 1000 (default)                                                                                       
+* Info * step_size: 0.001 (default)                                                                                       
+* Info * equil_step_size: 0.001 (default)                                                                                 
+* Info * minimize_every_lambda: False (default)                                                                           
+* Info * crash_reporting_interval: 1 (default)                                                                            
+* Info * constrain_H: False (default)                                                                                     
+* Info * report_forces: False (default)                                                                                   
+* Info * report_velocities: False (default)                                                                               
+* Info * recalc_mode: auto (default)                                                                                      
+* Info * pes_states_to_report: all (default)                                                                              
+* Info * trajectory_format: dcd (default)                                                                                 
+* Info * report_integration_energies: True (default)                                                                      
+* Info * debug: False (default)                                                                                           
+* Info * save_frames: 1000 (default)                                                                                      
+* Info * save_crash_pdb: True (default)                                                                                   
+* Info * save_crash_xml: True (default)                                                                                   
+* Info * save_equil_traj: False (default)                                                                                 
+* Info * save_equil_pdb: False (default)                                                                                  
+* Info * save_equil_data: False (default)                                                                                 
+* Info * xml_crash_save_interval: 50 (default)                                                                            
+* Info * pdb_crash_save_interval: 1 (default)                                                                             
+* Info * NVT_integrator: Langevin (default)                                                                               
+* Info * pdb: None (default)                                                                                              
+* Info * pdb_temperatures: [] (default)                                                                                   
+* Info * isobaric: False (default)                                                                                        
+* Info * isothermal: True (default)                                                                                       
+* Info * pdb_equil_temp_step: 50 (default)                                                                                
+* Info * pdb_equil_start_temp: 10 (default)                                                                               
+* Info * safe_step: False (default)                                                                                       
+* Info * Lambda: [0.   0.02 0.04 0.06 0.08 0.1  0.14 0.18 0.22 0.26 0.3  0.34 0.38 0.42
+ 0.46 0.5  0.54 0.58 0.62 0.66 0.7  0.74 0.78 0.82 0.86 0.9  0.92 0.94
+ 0.96 0.98 1.  ]
+* Info * Replicas: 1 (forward + backward each)
+Total lambda sweeps: 2
+Total lambda points: 31
+NVT equilibration steps: 50000
+NPT equilibration steps: 50000
+Total sample steps: 250000
+Write step: 1000
+Step size: 0.001 ps
+Snapshots per lambda-frame: 250.0
+Snapshots to be recorded: 15500.0
+System time per snapshot: 1.0 ps
+System time per lambda-frame: 250.0 ps
+System time per lambda sweep: 7750.0 ps
+total system time: 15500.0 ps
+* Info * Running in deferred mode: sampling without recalculation, then re-scoring each window on the GPU from the trajectory.
+* Info * Running FEP on platform: CUDA                                                                                    
+* Info * Minimizing energy                                                                                                
+* Info * Running initial NVT equilibration for 150000 steps for total time: 150.0 ps with step size 0.001 ps              
+* Info * Replica 0 forward sweep (lambda 0.0 -> 1.0)                                                                      
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.0 rep=0 dir=0 (deferred): sampling(GPU) 6.690s (recalc batched at end of replica)            
+* Info * Replica 0 forward l=0.0: sweep 300000/9300000 steps, ETA 00:04:14 | total 450000/18750000 steps, ETA 00:08:32    
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.02 rep=0 dir=0 (deferred): sampling(GPU) 6.618s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.02: sweep 600000/9300000 steps, ETA 00:04:05 | total 750000/18750000 steps, ETA 00:08:24   
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.04 rep=0 dir=0 (deferred): sampling(GPU) 6.631s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.04: sweep 900000/9300000 steps, ETA 00:03:56 | total 1050000/18750000 steps, ETA 00:08:17  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.06 rep=0 dir=0 (deferred): sampling(GPU) 6.585s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.06: sweep 1200000/9300000 steps, ETA 00:03:48 | total 1350000/18750000 steps, ETA 00:08:08 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.08 rep=0 dir=0 (deferred): sampling(GPU) 6.587s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.08: sweep 1500000/9300000 steps, ETA 00:03:39 | total 1650000/18750000 steps, ETA 00:07:59 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.1 rep=0 dir=0 (deferred): sampling(GPU) 6.684s (recalc batched at end of replica)            
+* Info * Replica 0 forward l=0.1: sweep 1800000/9300000 steps, ETA 00:03:30 | total 1950000/18750000 steps, ETA 00:07:51  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.14 rep=0 dir=0 (deferred): sampling(GPU) 6.644s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.14: sweep 2100000/9300000 steps, ETA 00:03:22 | total 2250000/18750000 steps, ETA 00:07:42 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.18 rep=0 dir=0 (deferred): sampling(GPU) 6.590s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.18: sweep 2400000/9300000 steps, ETA 00:03:13 | total 2550000/18750000 steps, ETA 00:07:34 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.22 rep=0 dir=0 (deferred): sampling(GPU) 6.585s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.22: sweep 2700000/9300000 steps, ETA 00:03:05 | total 2850000/18750000 steps, ETA 00:07:26 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.26 rep=0 dir=0 (deferred): sampling(GPU) 6.605s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.26: sweep 3000000/9300000 steps, ETA 00:02:56 | total 3150000/18750000 steps, ETA 00:07:17 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.3 rep=0 dir=0 (deferred): sampling(GPU) 6.630s (recalc batched at end of replica)            
+* Info * Replica 0 forward l=0.3: sweep 3300000/9300000 steps, ETA 00:02:48 | total 3450000/18750000 steps, ETA 00:07:09  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.34 rep=0 dir=0 (deferred): sampling(GPU) 6.573s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.34: sweep 3600000/9300000 steps, ETA 00:02:39 | total 3750000/18750000 steps, ETA 00:07:00 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.38 rep=0 dir=0 (deferred): sampling(GPU) 6.590s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.38: sweep 3900000/9300000 steps, ETA 00:02:31 | total 4050000/18750000 steps, ETA 00:06:51 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.42 rep=0 dir=0 (deferred): sampling(GPU) 6.576s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.42: sweep 4200000/9300000 steps, ETA 00:02:22 | total 4350000/18750000 steps, ETA 00:06:43 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.46 rep=0 dir=0 (deferred): sampling(GPU) 6.582s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.46: sweep 4500000/9300000 steps, ETA 00:02:14 | total 4650000/18750000 steps, ETA 00:06:34 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.5 rep=0 dir=0 (deferred): sampling(GPU) 6.600s (recalc batched at end of replica)            
+* Info * Replica 0 forward l=0.5: sweep 4800000/9300000 steps, ETA 00:02:06 | total 4950000/18750000 steps, ETA 00:06:26  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.54 rep=0 dir=0 (deferred): sampling(GPU) 6.613s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.54: sweep 5100000/9300000 steps, ETA 00:01:57 | total 5250000/18750000 steps, ETA 00:06:18 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.58 rep=0 dir=0 (deferred): sampling(GPU) 6.582s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.58: sweep 5400000/9300000 steps, ETA 00:01:49 | total 5550000/18750000 steps, ETA 00:06:09 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.62 rep=0 dir=0 (deferred): sampling(GPU) 6.594s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.62: sweep 5700000/9300000 steps, ETA 00:01:40 | total 5850000/18750000 steps, ETA 00:06:01 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.66 rep=0 dir=0 (deferred): sampling(GPU) 6.584s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.66: sweep 6000000/9300000 steps, ETA 00:01:32 | total 6150000/18750000 steps, ETA 00:05:52 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.7 rep=0 dir=0 (deferred): sampling(GPU) 6.603s (recalc batched at end of replica)            
+* Info * Replica 0 forward l=0.7: sweep 6300000/9300000 steps, ETA 00:01:24 | total 6450000/18750000 steps, ETA 00:05:44  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.74 rep=0 dir=0 (deferred): sampling(GPU) 6.584s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.74: sweep 6600000/9300000 steps, ETA 00:01:15 | total 6750000/18750000 steps, ETA 00:05:35 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.78 rep=0 dir=0 (deferred): sampling(GPU) 6.611s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.78: sweep 6900000/9300000 steps, ETA 00:01:07 | total 7050000/18750000 steps, ETA 00:05:27 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.82 rep=0 dir=0 (deferred): sampling(GPU) 6.614s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.82: sweep 7200000/9300000 steps, ETA 00:00:58 | total 7350000/18750000 steps, ETA 00:05:19 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.86 rep=0 dir=0 (deferred): sampling(GPU) 6.606s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.86: sweep 7500000/9300000 steps, ETA 00:00:50 | total 7650000/18750000 steps, ETA 00:05:10 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.9 rep=0 dir=0 (deferred): sampling(GPU) 6.649s (recalc batched at end of replica)            
+* Info * Replica 0 forward l=0.9: sweep 7800000/9300000 steps, ETA 00:00:42 | total 7950000/18750000 steps, ETA 00:05:02  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.92 rep=0 dir=0 (deferred): sampling(GPU) 6.589s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.92: sweep 8100000/9300000 steps, ETA 00:00:33 | total 8250000/18750000 steps, ETA 00:04:54 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.94 rep=0 dir=0 (deferred): sampling(GPU) 6.613s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.94: sweep 8400000/9300000 steps, ETA 00:00:25 | total 8550000/18750000 steps, ETA 00:04:45 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.96 rep=0 dir=0 (deferred): sampling(GPU) 6.589s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.96: sweep 8700000/9300000 steps, ETA 00:00:16 | total 8850000/18750000 steps, ETA 00:04:37 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.98 rep=0 dir=0 (deferred): sampling(GPU) 6.679s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.98: sweep 9000000/9300000 steps, ETA 00:00:08 | total 9150000/18750000 steps, ETA 00:04:28 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=1.0 rep=0 dir=0 (deferred): sampling(GPU) 6.682s (recalc batched at end of replica)            
+* Info * Replica 0 forward l=1.0: sweep 9300000/9300000 steps, ETA 00:00:00 | total 9450000/18750000 steps, ETA 00:04:20  
+* Info * Replica 0 backward sweep (lambda 1.0 -> 0.0)                                                                     
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=1.0 rep=0 dir=1 (deferred): sampling(GPU) 6.582s (recalc batched at end of replica)            
+* Info * Replica 0 backward l=1.0: sweep 300000/9300000 steps, ETA 00:04:11 | total 9750000/18750000 steps, ETA 00:04:12  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.98 rep=0 dir=1 (deferred): sampling(GPU) 6.673s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.98: sweep 600000/9300000 steps, ETA 00:04:03 | total 10050000/18750000 steps, ETA 00:04:03
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.96 rep=0 dir=1 (deferred): sampling(GPU) 6.608s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.96: sweep 900000/9300000 steps, ETA 00:03:55 | total 10350000/18750000 steps, ETA 00:03:55
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.94 rep=0 dir=1 (deferred): sampling(GPU) 6.607s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.94: sweep 1200000/9300000 steps, ETA 00:03:46 | total 10650000/18750000 steps, ETA 00:03:46
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.92 rep=0 dir=1 (deferred): sampling(GPU) 6.587s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.92: sweep 1500000/9300000 steps, ETA 00:03:38 | total 10950000/18750000 steps, ETA 00:03:38
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.9 rep=0 dir=1 (deferred): sampling(GPU) 6.586s (recalc batched at end of replica)            
+* Info * Replica 0 backward l=0.9: sweep 1800000/9300000 steps, ETA 00:03:29 | total 11250000/18750000 steps, ETA 00:03:30
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.86 rep=0 dir=1 (deferred): sampling(GPU) 6.588s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.86: sweep 2100000/9300000 steps, ETA 00:03:21 | total 11550000/18750000 steps, ETA 00:03:21
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.82 rep=0 dir=1 (deferred): sampling(GPU) 6.642s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.82: sweep 2400000/9300000 steps, ETA 00:03:13 | total 11850000/18750000 steps, ETA 00:03:13
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.78 rep=0 dir=1 (deferred): sampling(GPU) 6.579s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.78: sweep 2700000/9300000 steps, ETA 00:03:04 | total 12150000/18750000 steps, ETA 00:03:04
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.74 rep=0 dir=1 (deferred): sampling(GPU) 6.586s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.74: sweep 3000000/9300000 steps, ETA 00:02:56 | total 12450000/18750000 steps, ETA 00:02:56
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.7 rep=0 dir=1 (deferred): sampling(GPU) 6.584s (recalc batched at end of replica)            
+* Info * Replica 0 backward l=0.7: sweep 3300000/9300000 steps, ETA 00:02:47 | total 12750000/18750000 steps, ETA 00:02:48
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.66 rep=0 dir=1 (deferred): sampling(GPU) 6.603s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.66: sweep 3600000/9300000 steps, ETA 00:02:39 | total 13050000/18750000 steps, ETA 00:02:39
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.62 rep=0 dir=1 (deferred): sampling(GPU) 6.615s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.62: sweep 3900000/9300000 steps, ETA 00:02:31 | total 13350000/18750000 steps, ETA 00:02:31
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.58 rep=0 dir=1 (deferred): sampling(GPU) 6.592s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.58: sweep 4200000/9300000 steps, ETA 00:02:22 | total 13650000/18750000 steps, ETA 00:02:22
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.54 rep=0 dir=1 (deferred): sampling(GPU) 6.588s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.54: sweep 4500000/9300000 steps, ETA 00:02:14 | total 13950000/18750000 steps, ETA 00:02:14
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.5 rep=0 dir=1 (deferred): sampling(GPU) 6.580s (recalc batched at end of replica)            
+* Info * Replica 0 backward l=0.5: sweep 4800000/9300000 steps, ETA 00:02:06 | total 14250000/18750000 steps, ETA 00:02:06
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.46 rep=0 dir=1 (deferred): sampling(GPU) 6.605s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.46: sweep 5100000/9300000 steps, ETA 00:01:57 | total 14550000/18750000 steps, ETA 00:01:57
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.42 rep=0 dir=1 (deferred): sampling(GPU) 6.586s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.42: sweep 5400000/9300000 steps, ETA 00:01:49 | total 14850000/18750000 steps, ETA 00:01:49
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.38 rep=0 dir=1 (deferred): sampling(GPU) 6.645s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.38: sweep 5700000/9300000 steps, ETA 00:01:40 | total 15150000/18750000 steps, ETA 00:01:40
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.34 rep=0 dir=1 (deferred): sampling(GPU) 6.652s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.34: sweep 6000000/9300000 steps, ETA 00:01:32 | total 15450000/18750000 steps, ETA 00:01:32
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.3 rep=0 dir=1 (deferred): sampling(GPU) 6.617s (recalc batched at end of replica)            
+* Info * Replica 0 backward l=0.3: sweep 6300000/9300000 steps, ETA 00:01:24 | total 15750000/18750000 steps, ETA 00:01:24
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.26 rep=0 dir=1 (deferred): sampling(GPU) 6.578s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.26: sweep 6600000/9300000 steps, ETA 00:01:15 | total 16050000/18750000 steps, ETA 00:01:15
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.22 rep=0 dir=1 (deferred): sampling(GPU) 6.577s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.22: sweep 6900000/9300000 steps, ETA 00:01:07 | total 16350000/18750000 steps, ETA 00:01:07
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.18 rep=0 dir=1 (deferred): sampling(GPU) 6.603s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.18: sweep 7200000/9300000 steps, ETA 00:00:58 | total 16650000/18750000 steps, ETA 00:00:58
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.14 rep=0 dir=1 (deferred): sampling(GPU) 6.591s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.14: sweep 7500000/9300000 steps, ETA 00:00:50 | total 16950000/18750000 steps, ETA 00:00:50
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.1 rep=0 dir=1 (deferred): sampling(GPU) 6.581s (recalc batched at end of replica)            
+* Info * Replica 0 backward l=0.1: sweep 7800000/9300000 steps, ETA 00:00:42 | total 17250000/18750000 steps, ETA 00:00:42
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.08 rep=0 dir=1 (deferred): sampling(GPU) 6.586s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.08: sweep 8100000/9300000 steps, ETA 00:00:33 | total 17550000/18750000 steps, ETA 00:00:33
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.06 rep=0 dir=1 (deferred): sampling(GPU) 6.584s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.06: sweep 8400000/9300000 steps, ETA 00:00:25 | total 17850000/18750000 steps, ETA 00:00:25
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.04 rep=0 dir=1 (deferred): sampling(GPU) 6.647s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.04: sweep 8700000/9300000 steps, ETA 00:00:16 | total 18150000/18750000 steps, ETA 00:00:16
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.02 rep=0 dir=1 (deferred): sampling(GPU) 6.601s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.02: sweep 9000000/9300000 steps, ETA 00:00:08 | total 18450000/18750000 steps, ETA 00:00:08
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.0 rep=0 dir=1 (deferred): sampling(GPU) 6.577s (recalc batched at end of replica)            
+* Info * Replica 0 backward l=0.0: sweep 9300000/9300000 steps, ETA 00:00:00 | total 18750000/18750000 steps, ETA 00:00:00
+* Info * [timing] replica 0 recalculation(GPU): 41.437s over 15500 frames (2.7 ms/frame, one GPU context per system reused across the whole replica)
+* Info * [timing] Totals (deferred): sampling(GPU)=409.591s over 62 windows + recalculation(GPU)=41.437s batched per replica = 451.027s. Sampling ran without in-loop recalculation; each replica's frames were re-scored together on the GPU, reusing one context per system across all the replica's frames.
+                                                                                                                          
+                                             Running FEP for water_tip3p_NVT                                              
+                                                                                                                          
+* Info * langevin_friction: 1.0 (default)                                                                                 
+* Info * langevin_tolerance: 0.001 (default)                                                                              
+* Info * nhc_frequency: 1.0 (default)                                                                                     
+* Info * nhc_small_length: 3 (default)                                                                                    
+* Info * nhc_bulk_length: 1 (default)                                                                                     
+* Info * temperature: 300                                                                                                 
+* Info * pressure: 1                                                                                                      
+* Info * equil_NVT_steps: 50000 (default)                                                                                 
+* Info * equil_NPT_steps: 50000 (default)                                                                                 
+* Info * initial_equil_NVT_steps: 150000 (default)                                                                        
+* Info * initial_equil_NPT_steps: 150000 (default)                                                                        
+* Info * skip_initial_equil: False (default)                                                                              
+* Info * n_replicas: 1 (default)                                                                                          
+* Info * warmup_NVT_steps: -1 (default)                                                                                   
+* Info * warmup_NPT_steps: -1 (default)                                                                                   
+* Info * sample_steps: 250000 (default)                                                                                   
+* Info * write_step: 1000 (default)                                                                                       
+* Info * step_size: 0.001 (default)                                                                                       
+* Info * equil_step_size: 0.001 (default)                                                                                 
+* Info * minimize_every_lambda: False (default)                                                                           
+* Info * crash_reporting_interval: 1 (default)                                                                            
+* Info * constrain_H: False (default)                                                                                     
+* Info * report_forces: False (default)                                                                                   
+* Info * report_velocities: False (default)                                                                               
+* Info * recalc_mode: auto (default)                                                                                      
+* Info * pes_states_to_report: all (default)                                                                              
+* Info * trajectory_format: dcd (default)                                                                                 
+* Info * report_integration_energies: True (default)                                                                      
+* Info * debug: False (default)                                                                                           
+* Info * save_frames: 1000 (default)                                                                                      
+* Info * save_crash_pdb: True (default)                                                                                   
+* Info * save_crash_xml: True (default)                                                                                   
+* Info * save_equil_traj: False (default)                                                                                 
+* Info * save_equil_pdb: False (default)                                                                                  
+* Info * save_equil_data: False (default)                                                                                 
+* Info * xml_crash_save_interval: 50 (default)                                                                            
+* Info * pdb_crash_save_interval: 1 (default)                                                                             
+* Info * NVT_integrator: Langevin (default)                                                                               
+* Info * pdb: None (default)                                                                                              
+* Info * pdb_temperatures: [] (default)                                                                                   
+* Info * isobaric: False (default)                                                                                        
+* Info * isothermal: True                                                                                                 
+* Info * pdb_equil_temp_step: 50 (default)                                                                                
+* Info * pdb_equil_start_temp: 10 (default)                                                                               
+* Info * safe_step: False (default)                                                                                       
+* Info * Lambda: [0.   0.02 0.04 0.06 0.08 0.1  0.14 0.18 0.22 0.26 0.3  0.34 0.38 0.42
+ 0.46 0.5  0.54 0.58 0.62 0.66 0.7  0.74 0.78 0.82 0.86 0.9  0.92 0.94
+ 0.96 0.98 1.  ]
+* Info * Replicas: 1 (forward + backward each)
+Total lambda sweeps: 2
+Total lambda points: 31
+NVT equilibration steps: 50000
+NPT equilibration steps: 50000
+Total sample steps: 250000
+Write step: 1000
+Step size: 0.001 ps
+Snapshots per lambda-frame: 250.0
+Snapshots to be recorded: 15500.0
+System time per snapshot: 1.0 ps
+System time per lambda-frame: 250.0 ps
+System time per lambda sweep: 7750.0 ps
+total system time: 15500.0 ps
+* Info * Running in deferred mode: sampling without recalculation, then re-scoring each window on the GPU from the trajectory.
+* Info * Running FEP on platform: CUDA                                                                                    
+* Info * Minimizing energy                                                                                                
+* Info * Running initial NVT equilibration for 150000 steps for total time: 150.0 ps with step size 0.001 ps              
+* Info * Running initial NPT equilibration for 150000 steps for total time: 150.0 ps with step size 0.001 ps              
+* Info * Replica 0 forward sweep (lambda 0.0 -> 1.0)                                                                      
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.0 rep=0 dir=0 (deferred): sampling(GPU) 56.534s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.0: sweep 300000/9300000 steps, ETA 00:34:06 | total 600000/18900000 steps, ETA 01:12:57    
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.02 rep=0 dir=0 (deferred): sampling(GPU) 56.549s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.02: sweep 600000/9300000 steps, ETA 00:32:59 | total 900000/18900000 steps, ETA 01:10:37   
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.04 rep=0 dir=0 (deferred): sampling(GPU) 56.607s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.04: sweep 900000/9300000 steps, ETA 00:31:51 | total 1200000/18900000 steps, ETA 01:08:52  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.06 rep=0 dir=0 (deferred): sampling(GPU) 56.510s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.06: sweep 1200000/9300000 steps, ETA 00:30:42 | total 1500000/18900000 steps, ETA 01:07:20 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.08 rep=0 dir=0 (deferred): sampling(GPU) 56.608s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.08: sweep 1500000/9300000 steps, ETA 00:29:34 | total 1800000/18900000 steps, ETA 01:05:58 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.1 rep=0 dir=0 (deferred): sampling(GPU) 56.752s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.1: sweep 1800000/9300000 steps, ETA 00:28:27 | total 2100000/18900000 steps, ETA 01:04:40  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.14 rep=0 dir=0 (deferred): sampling(GPU) 56.636s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.14: sweep 2100000/9300000 steps, ETA 00:27:18 | total 2400000/18900000 steps, ETA 01:03:24 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.18 rep=0 dir=0 (deferred): sampling(GPU) 56.559s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.18: sweep 2400000/9300000 steps, ETA 00:26:10 | total 2700000/18900000 steps, ETA 01:02:09 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.22 rep=0 dir=0 (deferred): sampling(GPU) 56.532s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.22: sweep 2700000/9300000 steps, ETA 00:25:01 | total 3000000/18900000 steps, ETA 01:00:55 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.26 rep=0 dir=0 (deferred): sampling(GPU) 56.687s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.26: sweep 3000000/9300000 steps, ETA 00:23:53 | total 3300000/18900000 steps, ETA 00:59:43 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.3 rep=0 dir=0 (deferred): sampling(GPU) 56.666s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.3: sweep 3300000/9300000 steps, ETA 00:22:45 | total 3600000/18900000 steps, ETA 00:58:32  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.34 rep=0 dir=0 (deferred): sampling(GPU) 56.642s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.34: sweep 3600000/9300000 steps, ETA 00:21:37 | total 3900000/18900000 steps, ETA 00:57:21 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.38 rep=0 dir=0 (deferred): sampling(GPU) 56.603s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.38: sweep 3900000/9300000 steps, ETA 00:20:29 | total 4200000/18900000 steps, ETA 00:56:10 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.42 rep=0 dir=0 (deferred): sampling(GPU) 56.580s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.42: sweep 4200000/9300000 steps, ETA 00:19:20 | total 4500000/18900000 steps, ETA 00:54:59 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.46 rep=0 dir=0 (deferred): sampling(GPU) 56.657s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.46: sweep 4500000/9300000 steps, ETA 00:18:12 | total 4800000/18900000 steps, ETA 00:53:49 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.5 rep=0 dir=0 (deferred): sampling(GPU) 56.750s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.5: sweep 4800000/9300000 steps, ETA 00:17:04 | total 5100000/18900000 steps, ETA 00:52:40  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.54 rep=0 dir=0 (deferred): sampling(GPU) 56.757s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.54: sweep 5100000/9300000 steps, ETA 00:15:56 | total 5400000/18900000 steps, ETA 00:51:31 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.58 rep=0 dir=0 (deferred): sampling(GPU) 56.642s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.58: sweep 5400000/9300000 steps, ETA 00:14:47 | total 5700000/18900000 steps, ETA 00:50:21 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.62 rep=0 dir=0 (deferred): sampling(GPU) 56.687s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.62: sweep 5700000/9300000 steps, ETA 00:13:39 | total 6000000/18900000 steps, ETA 00:49:12 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.66 rep=0 dir=0 (deferred): sampling(GPU) 56.590s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.66: sweep 6000000/9300000 steps, ETA 00:12:31 | total 6300000/18900000 steps, ETA 00:48:02 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.7 rep=0 dir=0 (deferred): sampling(GPU) 56.657s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.7: sweep 6300000/9300000 steps, ETA 00:11:23 | total 6600000/18900000 steps, ETA 00:46:53  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.74 rep=0 dir=0 (deferred): sampling(GPU) 56.568s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.74: sweep 6600000/9300000 steps, ETA 00:10:14 | total 6900000/18900000 steps, ETA 00:45:44 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.78 rep=0 dir=0 (deferred): sampling(GPU) 56.654s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.78: sweep 6900000/9300000 steps, ETA 00:09:06 | total 7200000/18900000 steps, ETA 00:44:35 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.82 rep=0 dir=0 (deferred): sampling(GPU) 56.567s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.82: sweep 7200000/9300000 steps, ETA 00:07:58 | total 7500000/18900000 steps, ETA 00:43:26 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.86 rep=0 dir=0 (deferred): sampling(GPU) 56.540s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.86: sweep 7500000/9300000 steps, ETA 00:06:49 | total 7800000/18900000 steps, ETA 00:42:16 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.9 rep=0 dir=0 (deferred): sampling(GPU) 56.648s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=0.9: sweep 7800000/9300000 steps, ETA 00:05:41 | total 8100000/18900000 steps, ETA 00:41:08  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.92 rep=0 dir=0 (deferred): sampling(GPU) 56.666s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.92: sweep 8100000/9300000 steps, ETA 00:04:33 | total 8400000/18900000 steps, ETA 00:39:59 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.94 rep=0 dir=0 (deferred): sampling(GPU) 56.573s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.94: sweep 8400000/9300000 steps, ETA 00:03:24 | total 8700000/18900000 steps, ETA 00:38:50 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.96 rep=0 dir=0 (deferred): sampling(GPU) 56.657s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.96: sweep 8700000/9300000 steps, ETA 00:02:16 | total 9000000/18900000 steps, ETA 00:37:41 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.98 rep=0 dir=0 (deferred): sampling(GPU) 56.737s (recalc batched at end of replica)          
+* Info * Replica 0 forward l=0.98: sweep 9000000/9300000 steps, ETA 00:01:08 | total 9300000/18900000 steps, ETA 00:36:32 
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=1.0 rep=0 dir=0 (deferred): sampling(GPU) 56.603s (recalc batched at end of replica)           
+* Info * Replica 0 forward l=1.0: sweep 9300000/9300000 steps, ETA 00:00:00 | total 9600000/18900000 steps, ETA 00:35:24  
+* Info * Replica 0 backward sweep (lambda 1.0 -> 0.0)                                                                     
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=1.0 rep=0 dir=1 (deferred): sampling(GPU) 56.738s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=1.0: sweep 300000/9300000 steps, ETA 00:34:12 | total 9900000/18900000 steps, ETA 00:34:15  
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.98 rep=0 dir=1 (deferred): sampling(GPU) 56.671s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.98: sweep 600000/9300000 steps, ETA 00:33:04 | total 10200000/18900000 steps, ETA 00:33:06
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.96 rep=0 dir=1 (deferred): sampling(GPU) 56.672s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.96: sweep 900000/9300000 steps, ETA 00:31:55 | total 10500000/18900000 steps, ETA 00:31:58
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.94 rep=0 dir=1 (deferred): sampling(GPU) 56.601s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.94: sweep 1200000/9300000 steps, ETA 00:30:46 | total 10800000/18900000 steps, ETA 00:30:49
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.92 rep=0 dir=1 (deferred): sampling(GPU) 56.625s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.92: sweep 1500000/9300000 steps, ETA 00:29:37 | total 11100000/18900000 steps, ETA 00:29:41
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.9 rep=0 dir=1 (deferred): sampling(GPU) 56.815s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.9: sweep 1800000/9300000 steps, ETA 00:28:29 | total 11400000/18900000 steps, ETA 00:28:32
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.86 rep=0 dir=1 (deferred): sampling(GPU) 56.760s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.86: sweep 2100000/9300000 steps, ETA 00:27:21 | total 11700000/18900000 steps, ETA 00:27:23
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.82 rep=0 dir=1 (deferred): sampling(GPU) 56.747s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.82: sweep 2400000/9300000 steps, ETA 00:26:13 | total 12000000/18900000 steps, ETA 00:26:15
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.78 rep=0 dir=1 (deferred): sampling(GPU) 56.708s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.78: sweep 2700000/9300000 steps, ETA 00:25:04 | total 12300000/18900000 steps, ETA 00:25:06
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.74 rep=0 dir=1 (deferred): sampling(GPU) 56.726s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.74: sweep 3000000/9300000 steps, ETA 00:23:56 | total 12600000/18900000 steps, ETA 00:23:58
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.7 rep=0 dir=1 (deferred): sampling(GPU) 56.732s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.7: sweep 3300000/9300000 steps, ETA 00:22:48 | total 12900000/18900000 steps, ETA 00:22:49
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.66 rep=0 dir=1 (deferred): sampling(GPU) 56.925s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.66: sweep 3600000/9300000 steps, ETA 00:21:40 | total 13200000/18900000 steps, ETA 00:21:41
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.62 rep=0 dir=1 (deferred): sampling(GPU) 57.068s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.62: sweep 3900000/9300000 steps, ETA 00:20:32 | total 13500000/18900000 steps, ETA 00:20:33
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.58 rep=0 dir=1 (deferred): sampling(GPU) 56.832s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.58: sweep 4200000/9300000 steps, ETA 00:19:24 | total 13800000/18900000 steps, ETA 00:19:24
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.54 rep=0 dir=1 (deferred): sampling(GPU) 56.876s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.54: sweep 4500000/9300000 steps, ETA 00:18:15 | total 14100000/18900000 steps, ETA 00:18:16
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.5 rep=0 dir=1 (deferred): sampling(GPU) 56.837s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.5: sweep 4800000/9300000 steps, ETA 00:17:07 | total 14400000/18900000 steps, ETA 00:17:07
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.46 rep=0 dir=1 (deferred): sampling(GPU) 56.691s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.46: sweep 5100000/9300000 steps, ETA 00:15:58 | total 14700000/18900000 steps, ETA 00:15:59
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.42 rep=0 dir=1 (deferred): sampling(GPU) 56.672s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.42: sweep 5400000/9300000 steps, ETA 00:14:50 | total 15000000/18900000 steps, ETA 00:14:50
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.38 rep=0 dir=1 (deferred): sampling(GPU) 56.701s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.38: sweep 5700000/9300000 steps, ETA 00:13:41 | total 15300000/18900000 steps, ETA 00:13:42
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.34 rep=0 dir=1 (deferred): sampling(GPU) 56.758s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.34: sweep 6000000/9300000 steps, ETA 00:12:33 | total 15600000/18900000 steps, ETA 00:12:33
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.3 rep=0 dir=1 (deferred): sampling(GPU) 56.622s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.3: sweep 6300000/9300000 steps, ETA 00:11:24 | total 15900000/18900000 steps, ETA 00:11:25
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.26 rep=0 dir=1 (deferred): sampling(GPU) 56.671s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.26: sweep 6600000/9300000 steps, ETA 00:10:16 | total 16200000/18900000 steps, ETA 00:10:16
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.22 rep=0 dir=1 (deferred): sampling(GPU) 56.560s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.22: sweep 6900000/9300000 steps, ETA 00:09:07 | total 16500000/18900000 steps, ETA 00:09:07
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.18 rep=0 dir=1 (deferred): sampling(GPU) 56.572s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.18: sweep 7200000/9300000 steps, ETA 00:07:59 | total 16800000/18900000 steps, ETA 00:07:59
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.14 rep=0 dir=1 (deferred): sampling(GPU) 56.522s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.14: sweep 7500000/9300000 steps, ETA 00:06:50 | total 17100000/18900000 steps, ETA 00:06:50
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.1 rep=0 dir=1 (deferred): sampling(GPU) 56.651s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.1: sweep 7800000/9300000 steps, ETA 00:05:42 | total 17400000/18900000 steps, ETA 00:05:42
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.08 rep=0 dir=1 (deferred): sampling(GPU) 56.547s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.08: sweep 8100000/9300000 steps, ETA 00:04:33 | total 17700000/18900000 steps, ETA 00:04:33
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.06 rep=0 dir=1 (deferred): sampling(GPU) 56.581s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.06: sweep 8400000/9300000 steps, ETA 00:03:25 | total 18000000/18900000 steps, ETA 00:03:25
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.04 rep=0 dir=1 (deferred): sampling(GPU) 56.655s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.04: sweep 8700000/9300000 steps, ETA 00:02:16 | total 18300000/18900000 steps, ETA 00:02:16
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.02 rep=0 dir=1 (deferred): sampling(GPU) 56.588s (recalc batched at end of replica)          
+* Info * Replica 0 backward l=0.02: sweep 9000000/9300000 steps, ETA 00:01:08 | total 18600000/18900000 steps, ETA 00:01:08
+* Info * Running NVT equilibration for 50000 steps for total time: 50.0 ps with step size 0.001 ps                        
+* Info * Running sampling for 250000 steps for total time: 250.0 ps with step size 0.001 ps                               
+* Info * [timing] window l=0.0 rep=0 dir=1 (deferred): sampling(GPU) 56.594s (recalc batched at end of replica)           
+* Info * Replica 0 backward l=0.0: sweep 9300000/9300000 steps, ETA 00:00:00 | total 18900000/18900000 steps, ETA 00:00:00
+* Info * [timing] replica 0 recalculation(GPU): 275.263s over 15500 frames (17.8 ms/frame, one GPU context per system reused across the whole replica)
+* Info * [timing] Totals (deferred): sampling(GPU)=3513.138s over 62 windows + recalculation(GPU)=275.263s batched per replica = 3788.401s. Sampling ran without in-loop recalculation; each replica's frames were re-scored together on the GPU, reusing one context per system across all the replica's frames.
+* Info * Starting data processing                                                                                         
+* Info * Fitting H12 and alpha                                                                                            
+
+******* JAX 64-bit mode is now on! *******
+*     JAX is now set to 64-bit mode!     *
+*   This MAY cause problems with other   *
+*      uses of JAX in the same code.     *
+******************************************
+
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+* Info * Configuration with key vacuum is used as reference for fitting                                                   
+* Info * Fitted alpha: 16.093598956382174, H12: 159.0515040295891 (residual 0.00073 kJ/mol)                               
+* Info * Calculating FEP and EVB curves                                                                                   
+* Info * Subsampling 15500 frames to 8000 for the coordinate-bin density estimate                                         
+* Info * Subsampling 15500 frames to 8000 for the coordinate-bin density estimate                                         
+* Info * Configuration vacuum: the reactant-side and product-side reorganization energies (572.32 and 628.01 kJ/mol) differ by 9% of lambda_r, so linear response does not hold; quote lambda_r = 600.17 kJ/mol with both one-sided values.
+* Info * Calculating analytical EVB curve for configuration vacuum                                                        
+* Info * Calculating binless EVB curve for configuration vacuum                                                           
+* Info * Calculating per-replica FEP/EVB curves for configuration vacuum                                                  
+* Info * Calculating per-replica hysteresis for configuration vacuum                                                      
+* Info * Calculating analytical EVB curve for configuration water_tip3p_NVT                                               
+* Info * Calculating binless EVB curve for configuration water_tip3p_NVT                                                  
+***********                                                                                                               
+* Warning * Configuration water_tip3p_NVT: 1 of 31 reweighted mapping states have a Kish effective sample size below 50 frames, the lowest 14.3 at lambda 1.0. Their free energies rest on a few frames, because the integration systems rarely visit where the PES puts these states.
+***********                                                                                                               
+***********                                                                                                               
+* Warning * Configuration water_tip3p_NVT: the binless EVB profile has a Kish effective sample size below 50 frames at the reactant 29.1, so its barrier or reaction free energy rests on a few frames.
+***********                                                                                                               
+* Info * Calculating per-replica FEP/EVB curves for configuration water_tip3p_NVT                                         
+* Info * Calculating per-replica hysteresis for configuration water_tip3p_NVT                                             
+* Info * Analytical                              Barrier (kJ/mol)      Free Energy (kJ/mol)                               
+* Info * vacuum                                    41.94 +/- 0.50            13.50 +/- 0.67                               
+* Info * water_tip3p_NVT                           86.00 +/- 0.64            -7.44 +/- 0.90                               
+* Info * Binless (reweighted)                    Barrier (kJ/mol)      Free Energy (kJ/mol)                               
+* Info * vacuum                                             42.68                     13.78                               
+* Info * water_tip3p_NVT                                    85.46                     -7.04                               
+* Info * Reorganization energy                  lambda_r (kJ/mol)                     Split                               
+* Info * vacuum                                   600.17 +/- 1.38                     0.093                               
+* Info * water_tip3p_NVT                          947.03 +/- 2.72                     0.031                               
+* Info * Saving results to /home/rocky/code/Agent_work/vlxman-evb-sn2/run/sn2-evb.h5                                      
+***********                                                                                                               
+* Warning * Key 'steps': no native HDF5 representation for object dtype, stored list as string repr                       
+***********                                                                                                               
+***********                                                                                                               
+* Warning * Key 'steps': no native HDF5 representation for object dtype, stored list as string repr                       
+***********                                                                                                               

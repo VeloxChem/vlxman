@@ -981,15 +981,18 @@
     </tr>
     <tr style="background-color: #fff;">
       <td style="padding: 8px; padding-left: 24px; border: 1px solid #ddd;">
-        Example pending
+        <a href="#sec:evb-sn2">S<sub>N</sub>2 in water</a>
+      </td>
+      <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
+        <a href="../input_files/sn2-evb.py" download>sn2-evb.py</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
+        <a href="../output_files/sn2-evb.out" download>sn2-evb.out</a>
       </td>
       <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
-      </td>
-      <td style="padding: 8px; text-align: center; border: 1px solid #ddd;">
+        <a href="../output_files/sn2-evb.h5" download>sn2-evb.h5</a>
       </td>
     </tr>
   </tbody>
