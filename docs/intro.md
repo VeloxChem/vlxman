@@ -2,6 +2,11 @@
 
 [![VeloxChem logo](../images/logo/vlx-logo-blacktext-halo.png)](https://www.veloxchem.org)
 
+:::{admonition} VeloxChem 1.0 released (9 December 2026)
+:class: tip
+VeloxChem 1.0 is out, with analytical gradients and Hessians, nonlinear response up to cubic order, solvation models, and new workflow tools connecting quantum chemistry with molecular mechanics and dynamics. See the [release notes](https://github.com/VeloxChem/VeloxChem/releases/tag/v1.0.0).
+:::
+
 VeloxChem {cite}`veloxchem` is a Python-based open source quantum chemistry software for contemporary and future hardware architectures. It features interactive program access through Jupyter notebooks as well as massively parallel calculations in high-performance computing (HPC) environments. 
 ```{margin}
 [![LinkedIn](../images/LinkedIn.png)](https://www.linkedin.com/company/veloxchem/)
@@ -22,6 +27,7 @@ This manual gives a description of the installation process and basic usage of V
 ## Selected functionalities
 
 - Kohn–Sham Density Functional Theory (DFT)
+- [Effective core potentials](hamiltonian.ipynb#effective-core-potentials) (ECPs)
 - Time-dependent DFT (TDDFT)
 - Complex polarization propagator (CPP)
     - [linear response functions](#sec:cpp_lrf)
@@ -31,6 +37,7 @@ This manual gives a description of the installation process and basic usage of V
 - [Optical](#sec:uv_vis) (UV/vis) and [X-ray absorption](#sec:xray) (XAS, XPS)
 - [Two-photon absorption](#sec:tpa) (TPA)
 - [Electronic circular dichroism](#sec:ecd) (ECD)
+- [Solvation models](#sec:solvation) ([CPCM](#sec:cpcm), [SMD](#sec:smd), [explicit](#sec:explicit_solvation))
 - [Polarizabilities](#sec:alpha) and [dispersion coefficients](#sec:c6)
 - [Vibrational spectroscopies](#sec:vib_spect)
     - [Infrared absorption](#sec:ir) (IR)
@@ -44,3 +51,4 @@ This manual gives a description of the installation process and basic usage of V
     - [Polarizable embedding](#sec:pe) (PE)
     - [Localized properties](#sec:loc_prop) (LoProp, RESP)
     - [Empirical valence bond](#sec:evb) (EVB)
+    - [MOF builder](#sec:mof_builder)
